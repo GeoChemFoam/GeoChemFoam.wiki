@@ -10,3 +10,4 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 3. Using terminal launch the docker in interactive mode:
 `docker run –it jcmaes/geochemfoam`
 
+That's it! GeoChemFoam is now ready to run simulations. 
