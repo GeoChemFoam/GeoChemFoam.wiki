@@ -7,9 +7,10 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 2. Open terminal or command prompt and pull the latest version of GeoChemFoam from the docker hub: 
 `docker pull jcmaes/geochemfoam`
 
-3. Docker does not keep changes to data once it is closed. Therefore we need to specify an external repository for all of our input and output files. For example my data is stored in '/Users/hm/Geochemfoam/data'. 
+3. Docker does not keep changes to data once it is closed. Therefore we need to specify an external repository for all of our input and output files. 
+'docker volume create geochemfoam_data'
 
 4. Using terminal launch the docker in interactive mode and mount the external data repository:
-`docker run -v data:/Users/hm/Geochemfoam/data -it jcmaes/geochemfoam`
+`docker run --mount source=geochemfoam_data,target=/data -it jcmaes/geochemfoam`
 
 That's it! GeoChemFoam is now ready to run simulations. 
