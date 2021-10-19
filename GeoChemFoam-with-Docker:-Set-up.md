@@ -8,11 +8,9 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 `docker pull jcmaes/geochemfoam`
 
 3. Docker does not keep changes to data once it is closed. Therefore we need to specify an external repository for all of our input and output files: 
-***
-
-`docker volume create geochemfoam_data`
+`docker volume create geochemfoam_data`. 
 The location of the volume can be found using:
-`docker volume inspect --format '{{ .Mountpoint }}' geochemfoam_data`
+`docker volume inspect --format '{{ .Mountpoint }}' geochemfoam_data`. 
 
 4. Using terminal launch the docker in interactive mode and mount the external data repository:
 `docker run --mount source=geochemfoam_data,target=/data -it jcmaes/geochemfoam`
