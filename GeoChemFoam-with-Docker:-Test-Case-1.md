@@ -3,11 +3,11 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a small test cas
 The first test case will be a multi-species transport in a Ketton Micro-CT image and corresponds to section 5.1 in the users manual. This test case simulate the transport of components in a Ketton micro-CT image. Two components are considered, Na+, with a diffusion coefficient D = 10^-8 m^2/s, and Cl-, with a diffusion coefficient D = 10^-11 m^2. The aim is to compare a diffusion dominated transport and an advection dominated transport.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-'docker run --mount type=bind,source=/Users/hm/geochemfoam,target=/data -it jcmaes/geochemfoam-4.5'
+`docker run --mount type=bind,source=/Users/hm/geochemfoam,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: 'cd ~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton'.
+2. Navigate to the correct tutorial folder: cd `~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
 
-3. Define the domain and mesh it by running the initCase.sh script: './initCase.sh'. 
+3. Define the domain and mesh it by running the initCase.sh script: `./initCase.sh`. 
 
 A 512^3 voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300^3 box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using re nementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution if the mesh 10.6 microns).
 
