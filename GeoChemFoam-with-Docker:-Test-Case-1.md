@@ -16,7 +16,8 @@ A 512^3 voxel raw micro-CT image with resolution of 5.3 microns is included in '
 The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam
 solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
  
+5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`
 
-4. Move the results back to your desktop
+6. Move the results back to your hard drive
 
-5. Exit the docker
+7. Visualise them in paraview: see Paraview tutorial 
