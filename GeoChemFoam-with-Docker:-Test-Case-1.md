@@ -1,6 +1,6 @@
 So you've just set up GeoChemFoam with Docker? Great! Let's run a small test case to learn how to move and image into docker, run it with GeoChemFoam and then move the results back to your hard drive for analysis. This is very important as the docker will not automatically save the results! _If you close the docker without moving the results onto your hard drive they will be automatically deleted._ 
 
-The first test case will be a multi-species transport in a Ketton Micro-CT image and corresponds to section 5.1 in the users manual. This test case simulate the transport of components in a Ketton micro-CT image. Two components are considered, Na+, with a diffusion coefficient D = 10􀀀8 m^2/s, and Cl􀀀, with a diffusion coefficient D = 10􀀀11 m^2. The aim is to compare a diffusion dominated transport and an advection dominated transport.
+The first test case will be a multi-species transport in a Ketton Micro-CT image and corresponds to section 5.1 in the users manual. This test case simulate the transport of components in a Ketton micro-CT image. Two components are considered, Na+, with a diffusion coefficient D = 10^-8 m^2/s, and Cl-, with a diffusion coefficient D = 10^-11 m^2. The aim is to compare a diffusion dominated transport and an advection dominated transport.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 'docker run --mount type=bind,source=/Users/hm/geochemfoam,target=/data -it jcmaes/geochemfoam-4.5'
