@@ -11,7 +11,8 @@ The first test case will be a multi-species transport in a Ketton Micro-CT image
 
 A 512^3 voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300^3 box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using re nementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution if the mesh 10.6 microns).
 
-4. Run it with GeoChemFoam. 
+4. Calculate the flow field using the runCaseFlow.sh script: './runCaseFlow.sh'
+ 
 
 4. Move the results back to your desktop
 
