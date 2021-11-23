@@ -3,7 +3,7 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: cd `~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
+2. Navigate to the correct tutorial folder: cd `~/works/GeoChemFoam-4.5/tutorials/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular/`.
 
 3. Run the 'initCase.sh' script `./initCase.sh`
 
