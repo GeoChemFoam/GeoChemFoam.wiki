@@ -1,6 +1,6 @@
 # Welcome to the GeoChemFoam wiki! Here we have tutorials of how to use each module of GeoChemFoam and common workflows. 
 
-GeoChemFoam with Docker:
+## GeoChemFoam with Docker:
 * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
 * [Tutorial 1: Transport in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-1----Multi-species-reactive-transport)
 * [Tutorial 2: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-2---Bimolecular-reaction-in-a-grainstone-micromodel)
