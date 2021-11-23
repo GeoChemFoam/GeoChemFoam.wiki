@@ -16,6 +16,8 @@ solver, and then calculates the porosity and permeability using the processPoroP
  
 5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`
 
-6. Move the results back to your hard drive
+6. Save the results in your docker data volume `cp -r ../ ~/data/`
+
+7. **Open another terminal** and run the command `docker ps' to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
 
 7. Visualise them in paraview: see Paraview tutorial 
