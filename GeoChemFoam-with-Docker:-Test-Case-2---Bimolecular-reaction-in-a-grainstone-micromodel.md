@@ -17,7 +17,7 @@ results are written in a 'poroPerm.csv' file.
 
 Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive transport problem from 0 to 4 s, and the average concentration in the domain are calculated and written in 'A conc.csv', 'T conc.csv' and 'AT conc.csv'.
 
-5. `./runCaseTransport.sh`
+5. `./runCaseReactiveTransport.sh`
 
 6. Save the results in your docker data volume `cp -r ../ ~/data/`
 
