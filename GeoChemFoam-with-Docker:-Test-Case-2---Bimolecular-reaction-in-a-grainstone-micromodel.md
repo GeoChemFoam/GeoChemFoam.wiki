@@ -1,4 +1,4 @@
-This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction  A+T→AT  in  a  2D grainstone micromodel.  The chemical system is described in ’constant/phreeqcReactions’.  The geometry is defined in an stl image in ’constant/triSurface’, and the pore-space is meshed using the OpenFOAM snappyHexMesh  bu running the ’initCase.sh’ script.
+This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction  A+T→AT  in  a  2D grainstone micromodel and corresponds section 5.2 of the users manual.  The chemical system is described in ’constant/phreeqcReactions’.  The geometry is defined in an stl image in ’constant/triSurface’, and the pore-space is meshed using the OpenFOAM snappyHexMesh  bu running the ’initCase.sh’ script.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
