@@ -11,5 +11,11 @@ law proposed h/R = (1.34Ca^(2/3))/(1+3.35Ca^2/3), where R is the radius of the m
 
 3. Run the case with `./runCase.sh`
 
+4. Save the results in your docker data volume `cp -r ../ ~/data/`
+
+5. **Open another terminal** and run the command `docker ps` to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
+
+6. Visualise them in paraview: see Paraview tutorial 
+
 
 
