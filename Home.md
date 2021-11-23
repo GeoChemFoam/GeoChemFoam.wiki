@@ -1,4 +1,4 @@
-Welcome to the GeoChemFoam wiki! Here we have tutorials of how to use each module of GeoChemFoam and common workflows. 
+# Welcome to the GeoChemFoam wiki! Here we have tutorials of how to use each module of GeoChemFoam and common workflows. 
 
 GeoChemFoam with Docker:
 * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
