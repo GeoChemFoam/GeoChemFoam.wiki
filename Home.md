@@ -6,5 +6,5 @@
 ### * [Tutorial 2: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-2---Bimolecular-reaction-in-a-grainstone-micromodel)
 ### * [Tutorial 3: 3D Calcite post dissolution ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-3---dissolution-of-a-3D-calcite-post)
 ### * [Tutorial 4: Injection of oil and water through a 2D pore throat](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-4---Injection-of-oil-and-water-through-a-2D-pore-throat)
-### * [Tutorial 5: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Editing-GeoChemFoam-with-Docker:-Test-Case-5---Bubble-in-a-straight-channel)
+### * [Tutorial 5: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-5---Bubble-in-a-straight-channel)
 
