@@ -3,7 +3,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a small test cas
 The first test case will be a multi-species transport in a Ketton Micro-CT image and corresponds to section 5.1 in the users manual. This test case simulate the transport of components in a Ketton micro-CT image. Two components are considered, Na+, with a diffusion coefficient D = 10^-8 m^2/s, and Cl-, with a diffusion coefficient D = 10^-11 m^2. The aim is to compare a diffusion dominated transport and an advection dominated transport.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-`docker run --mount type=bind,source=/Users/hm/geochemfoam,target=/data -it jcmaes/geochemfoam-4.5`
+`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
 2. Navigate to the correct tutorial folder: cd `~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
 
