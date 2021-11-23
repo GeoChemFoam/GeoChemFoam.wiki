@@ -21,7 +21,7 @@ Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive tran
 
 6. Save the results in your docker data volume `cp -r ../ ~/data/`
 
-7. **Open another terminal** and run the command `docker ps' to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
+7. **Open another terminal** and run the command `docker ps` to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
 
 8. Visualise them in paraview: see Paraview tutorial 
 
