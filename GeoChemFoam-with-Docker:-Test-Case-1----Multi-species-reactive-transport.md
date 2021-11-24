@@ -9,15 +9,22 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 A 512^3 voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300^3 box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using re nementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution if the mesh 10.6 microns).
 
+![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonMesh.jpg)
+
+Figure: Ketton Mesh 
+
 4. Calculate the flow field using the runCaseFlow.sh script: `./runCaseFlow.sh`.
 
-The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam
-solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
+The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
  
 5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`
+
+![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonC.jpg)
+
+Figure: Ketton Transport
 
 6. Save the results in your docker data volume `cp -r ../ ~/data/`
 
 7. **Open another terminal** and run the command `docker ps' to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
 
-7. Visualise them in paraview: see Paraview tutorial 
+8. Visualise them in paraview: see Paraview tutorial 
