@@ -15,8 +15,8 @@ the gas bubble in the water creates a carbonic acid.
 Figure: Numerical simulation of multiphase reactive transport during dissolution of a CO2
 gas bubble in a pore cavity
 
-5. Save the results in your docker data volume `cp -r ../ ~/data/`
+4. Save the results in your docker data volume `cp -r ../ ~/data/`
 
-6. **Open another terminal** and run the command `docker ps` to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
+5. **Open another terminal** and run the command `docker ps` to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
 
-7. Visualise them in paraview: see Paraview tutorial 
+6. Visualise them in paraview: see Paraview tutorial 
