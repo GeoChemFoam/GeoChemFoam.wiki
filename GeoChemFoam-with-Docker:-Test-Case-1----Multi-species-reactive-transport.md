@@ -11,7 +11,7 @@ A 512^3 voxel raw micro-CT image with resolution of 5.3 microns is included in '
 
 ![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonMesh.jpg)
 
-Figure: Ketton Mesh 
+Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
 4. Calculate the flow field using the runCaseFlow.sh script: `./runCaseFlow.sh`.
 
