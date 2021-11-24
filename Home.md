@@ -8,4 +8,10 @@
 ### * [Tutorial 4: Injection of oil and water through a 2D pore throat](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-4---Injection-of-oil-and-water-through-a-2D-pore-throat)
 ### * [Tutorial 5: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-5---Bubble-in-a-straight-channel)
 ### * [Tutorial 6: 2D throat multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-6-2D-throat-multiphase-transport)
+### * [Tutorial 7: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-7-Rising-bubble)
+### * [Tutorial 8:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-8-Pore-space-reactive-transport)
+### * [Tutorial 9: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-9-CO2-dissolution-in-a-cavity)
+### * [Tutorial 10: Estaillades permeability with microporosity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-10-Estaillades-with-microporosity)
+### * [Tutorial 11: Bentheimer heat transfer](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-11-Bentheimer-heat-transfer)
+
 
