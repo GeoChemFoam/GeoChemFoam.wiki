@@ -7,7 +7,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 3. Define the domain and mesh it by running the initCase.sh script: `./initCase.sh`. 
 
-A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using re nementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution if the mesh 10.6 microns).
+A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
 ![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonMesh.jpg)
 
