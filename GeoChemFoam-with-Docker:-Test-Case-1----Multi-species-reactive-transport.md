@@ -21,7 +21,7 @@ The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleF
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonC.jpg)
 
-Figure: Ketton Transport
+Figure 2: Evolution of average concentration of two components in a Ketton micro-CT image
 
 6. Save the results in your docker data volume `cp -r ../ ~/data/`
 
