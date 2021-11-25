@@ -3,7 +3,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: cd `~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
+2. Navigate to the correct tutorial folder: `cd ~/home/gcfoam/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
 
 3. Define the domain and mesh it by running the initCase.sh script: `./initCase.sh`. 
 
