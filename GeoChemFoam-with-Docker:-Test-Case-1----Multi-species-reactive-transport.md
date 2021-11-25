@@ -9,11 +9,15 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
-![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonMesh.jpg)
+![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
 4. Calculate the flow field using the runCaseFlow.sh script: `./runCaseFlow.sh`.
+
+![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_VelocityStreamlines_300s.png)
+
+Figure 2: The velocity streamlines inside the pore space of Ketton at time = 300s. 
 
 The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
  
@@ -21,7 +25,15 @@ The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleF
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonC.jpg)
 
-Figure 2: Evolution of average concentration of two components in a Ketton micro-CT image
+Figure 3: Evolution of average concentration of two components in a Ketton micro-CT image
+
+![Cl- Concentration at 300s](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Cl-_300s.png)
+
+Figure 4: The concentration of Cl- at 300s.
+
+![Na+ concentration at 300s.](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Na_300s.png)
+
+Figure 5: The concentration of Na+ at 300s.
 
 6. Save the results in your docker data volume `cp -r ../ ~/data/`
 
