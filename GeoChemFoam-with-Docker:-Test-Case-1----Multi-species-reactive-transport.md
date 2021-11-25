@@ -3,9 +3,9 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`.
+2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`. This is the base directory for this tutorial. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'constant/triSurface' directory with the name Ketton.raw.tar.gz. 
 
-3. Define the domain and mesh it by running the initCase.sh script: `./initCase.sh`. 
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script: `./initCase.sh`. 
 
 A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
