@@ -13,7 +13,7 @@ A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is inc
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
-4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. 
+4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. The lines that must be changed are shown underlined [here](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/SwapXandZ.png).
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_VelocityStreamlines_300s.png)
 
