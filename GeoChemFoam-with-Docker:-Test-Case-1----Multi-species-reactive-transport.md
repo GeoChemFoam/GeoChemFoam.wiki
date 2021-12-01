@@ -3,9 +3,9 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Choose the correct tutorial and copy it into /runs.... Navigate to the correct tutorial folder: `cp -r ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton .`. This is the base directory for this tutorial. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'constant/triSurface' directory with the name Ketton.raw.tar.gz. 
+2. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton ~/works/GeoChemFoam-4.5/runs/`. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'Ketton/constant/triSurface' directory with the name Ketton.raw.tar.gz. 
 
-3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script: `./initCase.sh`. 
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script in the Ketton folder: `./initCase.sh`. 
 
 A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
@@ -13,7 +13,7 @@ A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is inc
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
-4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`.
+4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. 
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_VelocityStreamlines_300s.png)
 
