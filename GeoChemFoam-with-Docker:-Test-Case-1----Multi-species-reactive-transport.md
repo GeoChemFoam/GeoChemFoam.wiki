@@ -3,7 +3,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton`. This is the base directory for this tutorial. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'constant/triSurface' directory with the name Ketton.raw.tar.gz. 
+2. Choose the correct tutorial and copy it into /runs.... Navigate to the correct tutorial folder: `cp -r ~/works/GeoChemFoam-4.5/tutorials/transport/multiSpeciesTransportFoam/Ketton .`. This is the base directory for this tutorial. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'constant/triSurface' directory with the name Ketton.raw.tar.gz. 
 
 3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script: `./initCase.sh`. 
 
