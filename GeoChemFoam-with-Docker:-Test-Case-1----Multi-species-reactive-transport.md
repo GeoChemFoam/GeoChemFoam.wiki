@@ -14,7 +14,7 @@ A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is inc
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
-4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. The lines that must be changed are shown underlined in white [here](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/SwapXandZ.png).
+4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space and then the mesh is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. The lines that must be changed are shown underlined in white [here](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/SwapXandZ.png).
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_VelocityStreamlines_300s.png)
 
@@ -22,7 +22,7 @@ Figure 2: The velocity streamlines inside the pore space of Ketton at time = 300
 
 The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
  
-5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`
+5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. This shell script decomposes the mesh for transport using 'decomposePar'. Then multispecies transport is run using 'multiSpeciesTransportFoam'. The mesh is then reconstructed using 'reconstructPar' and the concentrations are processed using 'processConcentration'.
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonC.jpg)
 
