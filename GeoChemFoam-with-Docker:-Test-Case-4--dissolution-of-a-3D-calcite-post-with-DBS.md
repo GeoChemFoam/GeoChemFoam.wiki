@@ -15,7 +15,12 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 7. The scripts 'runCase.sh' and 'runCaseAMR.sh' run the simulation until t=4000 s and calculate the evolution of porosity and permeability using the processPoroPerm utility, for the cases with and without AMR. `./runCase.sh` OR `./runCaseAMR.sh`
 
-8. The evolution of the mineral shape and acid concentration can be observed using paraview (see paraview tutorial). We observe that the mesh deforms as the calcite dissolves.
+8. The evolution of the mineral shape and acid concentration can be observed using paraview (see paraview tutorial). We observe that the mesh deforms as the calcite dissolves (Fig 1).
+
+![Calcite Dissolution](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/CalcitePostDissolution.png)
+
+Fig. 1: Numerical simulation of the dissolution of a calcite post in acidic water using the
+DBS method
 
 9. Save the results in your docker data volume `cp -r ../ ~/data/`
 
