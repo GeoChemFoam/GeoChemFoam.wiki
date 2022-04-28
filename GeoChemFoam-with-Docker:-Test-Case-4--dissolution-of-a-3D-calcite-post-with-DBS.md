@@ -9,7 +9,7 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 4. Navigate to 'runs/3DcalcitePost'. `cd ~/works/GeoChemFoam-4.6/runs/3DcalcitePost`
 
-5. The script './initCase.sh' set and mesh the domain with a uniform grid of size (268 150 20). The value of the epsilon fields describing the solid phase are then extracted from the h5 file calcitePost.h5 present in the folder. The script './initCaseAMR.sh' creates the same geometry but using an adaptive mesh based on the solid surface. A (134 75 10) grid is created, the epsilon field is extracted from the h5 file, with values average in each grid blocks. Then, every cell for which epsilon has a value between 0.01 and 1 is refined. Run `initCase.sh` for a uniform grid without an adaptive mesh OR `./initCaseAMR.sh` for a domain with an adaptive mesh. 
+5. The script './initCase.sh' set and mesh the domain with a uniform grid of size (268 150 20). The value of the epsilon fields describing the solid phase are then extracted from the h5 file calcitePost.h5 present in the folder. The script './initCaseAMR.sh' creates the same geometry but using an adaptive mesh based on the solid surface. A (134 75 10) grid is created, the epsilon field is extracted from the h5 file, with values average in each grid blocks. Then, every cell for which epsilon has a value between 0.01 and 1 is refined. Run `./initCase.sh` for a uniform grid without an adaptive mesh OR `./initCaseAMR.sh` for a domain with an adaptive mesh. 
 
 6. The scripts 'runCase0.sh' and 'runCaseAMR0.sh' calculate the initial steady-state velocity and concentration in the domain for the cases with and without AMR. `./runCase0.sh` OR `./runCaseAMR0.sh`
 
