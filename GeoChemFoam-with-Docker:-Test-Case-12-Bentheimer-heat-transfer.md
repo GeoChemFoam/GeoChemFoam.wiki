@@ -1,9 +1,9 @@
 In this test case, which corresponds to section 5.12 of the users manual, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
+`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.6`
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/heatTransfer/heatTransportSimpleFoam/Bentheimer`.
+2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/heatTransfer/heatTransportSimpleFoam/Bentheimer`.
 
 3. The domain is meshed using the 'initCaseLMR.sh' script. `./initCaseLMR`.
 
