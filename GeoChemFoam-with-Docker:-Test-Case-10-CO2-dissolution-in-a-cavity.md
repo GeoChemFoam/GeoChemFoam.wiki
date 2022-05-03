@@ -3,9 +3,9 @@ grid with resolution of 100 microns. Initially, CO2 gas is trapped in the cavity
 with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-). Each species with the exception of H2O is dilute in the aqueous phase. The gas phase is pure CO2. At t=0, we inject pure water at pH=7 from the left boundary at a flow rate of 1 mL/min. In order to save on computational time, this example is done with diffusion coefficient two orders of magnitude larger than typical for species in water. The script runCase.sh runs the case for 0.5 s with a report interval of 40 microseconds.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
+`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.6`
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity`.
+2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity`.
 
 3. Run the case with `./runCase.sh`
 
