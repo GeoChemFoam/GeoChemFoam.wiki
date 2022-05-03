@@ -3,9 +3,9 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
 `docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
 
-2. Navigate to the correct tutorial folder: cd `~/works/GeoChemFoam-4.5/tutorials/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular/`.
+2. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.6/tutorials/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular ~/works/GeoChemFoam-4.6/runs/`. 
 
-3. Run the 'initCase.sh' script `./initCase.sh`
+3. `cd ~/works/GeoChemFoam-4.6/runs/2DGrainstoneBimolecular` Run the 'initCase.sh' script `./initCase.sh`
 
 Initially, the domain is filled with species A with concentration c0=1 kmol/m^3. At t=0, we
 introduce from the left boundary the species T with concentration c0 and constant velocity u=
