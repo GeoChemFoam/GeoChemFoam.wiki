@@ -3,9 +3,9 @@ In this test case, which corresponds to section 5.8 of the users manual, we simu
 dissolves. The script 'runCase.sh' runs the case for 0.04 s with a report interval of 0.02 s.
 
 1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.5`
+`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.6`
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.5/tutorials/multiphaseTransport/interTransferFoam/risingBubble`.
+2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/multiphaseTransport/interTransferFoam/risingBubble`.
 
 3. Run the case with `./runCase.sh`
 
