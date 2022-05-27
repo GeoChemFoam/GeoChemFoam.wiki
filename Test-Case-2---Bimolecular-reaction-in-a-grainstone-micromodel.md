@@ -15,3 +15,4 @@ Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive tran
 
 5. `./runCaseReactiveTransport.sh`
 
+(https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
