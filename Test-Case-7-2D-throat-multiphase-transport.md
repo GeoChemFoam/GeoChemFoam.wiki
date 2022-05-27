@@ -4,18 +4,6 @@ boundaries are wall conditions with a fixed contact angle of 20 degrees. The dom
 The thickness h of the deposited film on the walls is given by the semi-empirical Taylor's
 law proposed h/R = (1.34Ca^(2/3))/(1+3.35Ca^2/3), where R is the radius of the microchannel. This corresponds to h = 4.5 micron. To capture accurately the thin film, we use a grid with constant size  x = 4 micron in the x-direction and local refinement in the y-direction near the wall with  ymin = 0.6 micron on the wall and  ymax = 4 micron at the center of the channel. The full grid includes 200x40 cells. The script runCase.sh runs the case for 2 ms with a report interval of 0.01 ms. 
 
-1. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: 
-`docker run --mount source=geochemfoamdata,target=/data -it jcmaes/geochemfoam-4.6`
+1. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/multiphaseTransport/interTransportFoam/2DthroatMultiphaseTransport`.
 
-2. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/multiphaseTransport/interTransportFoam/2DthroatMultiphaseTransport`.
-
-3. Run the case with `./runCase.sh`
-
-4. Save the results in your docker data volume `cp -r ../ ~/data/`
-
-5. **Open another terminal** and run the command `docker ps` to find your container id. Then run `docker cp [CONTAINERID]:/home/gcfoam/data [PATH/TO/YOUR/GEOCHEMFOAM/DATA/FOLDER]`
-
-6. Visualise them in paraview: see Paraview tutorial 
-
-
-
+2. Run the case with `./runCase.sh`
