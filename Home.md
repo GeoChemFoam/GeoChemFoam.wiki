@@ -16,6 +16,6 @@
 ### * [Tutorial 9:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-9-Pore-space-reactive-transport)
 ### * [Tutorial 10: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-10-CO2-dissolution-in-a-cavity)
 ### * [Tutorial 11: Estaillades permeability with microporosity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Estaillades-with-microporosity)
-### * [Tutorial 12: Bentheimer heat transfer](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-12-Bentheimer-heat-transfer)
+### * [Tutorial 12: Bentheimer heat transfer](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-Bentheimer-heat-transfer)
 
 
