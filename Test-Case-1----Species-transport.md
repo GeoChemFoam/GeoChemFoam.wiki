@@ -7,13 +7,13 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns is included in 'constant/triSurface'. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
-![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
+![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonMesh.png)
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
 3. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space and then the mesh is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. Note: To change the direction of flow to the Z direction the 'p' and 'U' files in the 0_orig folder must be edited by switching the left and right boundaries to top and bottom and the 'system/postProcessDict' file to direction 2 so that the permeability is calculated in the Z direction. The lines that must be changed are shown underlined in white [here](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/SwapXandZ.png).
 
-![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_VelocityStreamlines_300s.png)
+![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/kettonStreamlines.png)
 
 Figure 2: The velocity streamlines inside the pore space of Ketton at time = 300s. 
 
@@ -21,7 +21,7 @@ The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleF
  
 4. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. This shell script first copies the relevant files defining the concentration of Na- and Cl+ at the boundaries and then decomposes the mesh for transport using 'decomposePar'. Then multispecies transport is run using 'multiSpeciesTransportFoam'. The mesh is then reconstructed using 'reconstructPar' and the concentrations are processed using 'processConcentration'.
 
-![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonC.jpg)
+![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/UsersGuidefigures/KettonTransport.gif)
 
 Figure 3: Evolution of average concentration of two components in a Ketton micro-CT image
 
