@@ -29,8 +29,4 @@ Figure 3: Evolution of average concentration of two components in a Ketton micro
 
 Figure 4: The concentration of Cl- at 300s.
 
-![Na+ concentration at 300s.](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Na_300s.png)
-
-Figure 5: The concentration of Na+ at 300s.
-
 5. Visualise them in paraview: see Paraview tutorial 
