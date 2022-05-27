@@ -1,8 +1,5 @@
 # Prerequisite:
-GeoChemFoam-4.7 uses the community extended OpenFoam foam-extend-4.0. It is recom-
-mended to use the standard OpenFoam-4.x for meshing of complex domain such as micro-CT
-images. The mesh can then be converted to foam-extend format using the compactFaceToFace
-utility. Installation instruction for these package can be obtained at:
+GeoChemFoam-4.7 uses the community extended OpenFoam foam-extend-4.0. It is recommended to use the standard OpenFoam-4.x for meshing of complex domain such as micro-CT images. The mesh can then be converted to foam-extend format using the compactFaceToFace utility. Installation instruction for these package can be obtained at:
 
 https://openfoamwiki.net/index.php/Installation/Linux/foam-extend-4.0.
 
