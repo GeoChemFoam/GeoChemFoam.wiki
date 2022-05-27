@@ -5,7 +5,7 @@
 ## GeoChemFoam with Docker:
 ### * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
 ## Tutorials
-### * [Tutorial 1: Flow, Transport, and Permeability in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Multi-species-reactive-transport)
+### * [Tutorial 1: Flow, Transport, and Permeability in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Species-transport)
 ### * [Tutorial 2: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-2---Bimolecular-reaction-in-a-grainstone-micromodel)
 ### * [Tutorial 3: 3D Calcite post dissolution with ALE ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-3---dissolution-of-a-3D-calcite-post-with-ALE)
 ### * [Tutorial 4: 3D Calcite post dissolution with DBS ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Test-Case-4--dissolution-of-a-3D-calcite-post-with-DBS)
