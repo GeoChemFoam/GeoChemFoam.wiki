@@ -1,6 +1,6 @@
 Welcome to the GeoChemFoam wiki!
 
-First things first, let's get GeoChemFoam working on your system. These instructions will be for using GeoChemFoam from docker. For a native GeoChemFoam install please refer to the [users manual](https://github.com/GeoChemFoam/GeoChemFoam-4.6/blob/main/doc/GeoChemFoam-User-Guide.pdf). 
+First things first, let's get GeoChemFoam working on your system. These instructions will be for using GeoChemFoam from docker. For a native GeoChemFoam install please refer to [Install GeoChemFoam from source code]()
 
 1. Download the [docker desktop](https://hub.docker.com) version appropriate for your system. 
 
