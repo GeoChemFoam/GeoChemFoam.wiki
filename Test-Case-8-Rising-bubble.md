@@ -2,7 +2,9 @@ In this test case, we simulate the dissolution of a rising gas bubble immersed i
 0 cm). As the bubble rises due to buoyancy, interfacial mass transfer occurs and the gas slowly
 dissolves. The script 'runCase.sh' runs the case for 0.04 s with a report interval of 0.02 s.
 
-1. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.7/tutorials/multiphaseTransport/interTransferFoam/risingBubble`.
+1. Choose the correct tutorial and copy it into 'runs': `cp -r ~/works/GeoChemFoam-4.7/tutorials/multiphaseTransport/interTransferFoam/risingBubble ~/works/GeoChemFoam-4.7/runs/.`
+
+2. Navigate to the correct folder: `cd ~/works/GeoChemFoam-4.7/runs/risingBubble`.
 
 2. Run the case with `./runCase.sh`
 
