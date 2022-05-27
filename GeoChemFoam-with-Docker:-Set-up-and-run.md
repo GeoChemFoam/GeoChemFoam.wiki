@@ -19,7 +19,7 @@ That's it! GeoChemFoam is now ready to run simulations.
 
 # Run
 
-1. Choose a tutorial from list in [HOME]() and run it 
+1. Choose a tutorial from list in [HOME](https://github.com/GeoChemFoam/GeoChemFoam/wiki) and run it 
 
 2. Save the results in your docker data volume `cp -r ../ ~/data/`
 
