@@ -1,4 +1,4 @@
-This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction  A+T→AT  in  a  2D grainstone micromodel.  The chemical system is described in ’constant/phreeqcReactions’.  The geometry is defined in an stl image in ’constant/triSurface’, and the pore-space is meshed using the OpenFOAM snappyHexMesh  by running the ’initCase.sh’ script.
+This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction  A+B→AB  in  a  2D grainstone micromodel.  The chemical system is described in ’constant/phreeqcReactions’.  The geometry is defined in an stl image in ’constant/triSurface’, and the pore-space is meshed using the OpenFOAM snappyHexMesh  by running the ’initCase.sh’ script.
 
 1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.6/tutorials/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular ~/works/GeoChemFoam-4.6/runs/`. 
 
@@ -15,4 +15,6 @@ Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive tran
 
 5. `./runCaseReactiveTransport.sh`
 
-(https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
+![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
+
+Figure 1: Evolution of concentration of AB during Bimolecular reaction in a 2D micromodel
