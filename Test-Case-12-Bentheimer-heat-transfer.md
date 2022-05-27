@@ -1,4 +1,4 @@
-In this test case, which corresponds to section 5.12 of the users manual, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
+In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
 1. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/heatTransfer/heatTransportSimpleFoam/Bentheimer`.
 
