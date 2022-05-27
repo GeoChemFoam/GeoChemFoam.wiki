@@ -1,6 +1,6 @@
 Welcome to the GeoChemFoam wiki!
 
-First things first, let's get GeoChemFoam working on your system. These instructions will be for using GeoChemFoam Native version. For GeoChemFoam with Docker, please refer to the [GeoChemFoam with Docker: Set up]()
+First things first, let's get GeoChemFoam working on your system. These instructions will be for using GeoChemFoam Native version. For GeoChemFoam with Docker, please refer to the [GeoChemFoam with Docker: Set up](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
 
 # Prerequisite:
 GeoChemFoam-4.7 uses the community extended OpenFoam foam-extend-4.0. It is recommended to use the standard OpenFoam-4.x for meshing of complex domain such as micro-CT images. The mesh can then be converted to foam-extend format using the compactFaceToFace utility. Installation instruction for these package can be obtained at:
