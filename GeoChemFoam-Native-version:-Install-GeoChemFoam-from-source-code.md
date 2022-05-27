@@ -3,7 +3,7 @@ Welcome to the GeoChemFoam wiki!
 First things first, let's get GeoChemFoam working on your system. These instructions will be for using GeoChemFoam Native version. For GeoChemFoam with Docker, please refer to the [GeoChemFoam with Docker: Set up](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
 
 # Prerequisite:
-GeoChemFoam-4.7 uses the community extended OpenFoam foam-extend-4.0. It is recommended to use the standard OpenFoam-4.x for meshing of complex domain such as micro-CT images. The mesh can then be converted to foam-extend format using the compactFaceToFace utility. Installation instruction for these package can be obtained at:
+GeoChemFoam-4.6 uses the community extended OpenFoam foam-extend-4.0. It is recommended to use the standard OpenFoam-4.x for meshing of complex domain such as micro-CT images. The mesh can then be converted to foam-extend format using the compactFaceToFace utility. Installation instruction for these package can be obtained at:
 
 https://openfoamwiki.net/index.php/Installation/Linux/foam-extend-4.0.
 
@@ -19,32 +19,32 @@ results.
 
 Create a directory in your home folder named 'works':
 
-mkdir $HOME/works
+`mkdir $HOME/works`
 
-cd $HOME/works
+`cd $HOME/works`
 
 # Clone GeoChemFoam:
 
-git clone https://github.com/GeoChemFoam/GeoChemFoam-4.7
+`git clone https://github.com/GeoChemFoam/GeoChemFoam-4.6`
 
 # Set-up the bashrc script:
 
 The bashrc file gives the path to the foam-extend-4.0 directory, as well as a few aliases that are used during compilation. It is localted in the 'etc' directory. To set-it up to your system, change line \#10, \#11 and \#12 according to your foam-extend-4.0 and OpenFoam-4.x installation directories. Then source the bashrc file.
 
-source etc/bashrc
+`source etc/bashrc`
 
 # Compiling:
 
 The following command compile the code:
 	
-./Allwmake
+`./Allwmake`
 		
 # Checks
 
 To check that the code has correctly compiled, one can run the checkInstall command:
 
-./checkInstall.sh
+`./checkInstall.sh`
 
 If the code has compiled correctly, the final line should be:
 
-Installation successful
+`Installation successful`
