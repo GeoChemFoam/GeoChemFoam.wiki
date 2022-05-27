@@ -2,11 +2,13 @@ In this example, we investigate interface transfer and chemical reactions during
 grid with resolution of 100 microns. Initially, CO2 gas is trapped in the cavity and the rest is filled
 with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-). Each species with the exception of H2O is dilute in the aqueous phase. The gas phase is pure CO2. At t=0, we inject pure water at pH=7 from the left boundary at a flow rate of 1 mL/min. In order to save on computational time, this example is done with diffusion coefficient two orders of magnitude larger than typical for species in water. The script runCase.sh runs the case for 0.5 s with a report interval of 40 microseconds.
 
-1. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.7/tutorials/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity`.
+1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.7/tutorials/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity ~/works/GeoChemFoam-4.7/runs/`. 
 
-2. Run the case with `./runCase.sh`
+2. Navigate to the correct folder `cd ~/works/GeoChemFoam-4.7/runs/2DCavity`.
 
-3. The figure below shows the concentration map of CO2 and H+ at t=0.5 s. We see the dissolution of
+3. Run the case with `./runCase.sh`
+
+4. The figure below shows the concentration map of CO2 and H+ at t=0.5 s. We see the dissolution of
 the gas bubble in the water creates a carbonic acid.
 
 Figure: Numerical simulation of multiphase reactive transport during dissolution of a CO2
