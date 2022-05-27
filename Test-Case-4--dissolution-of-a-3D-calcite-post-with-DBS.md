@@ -1,8 +1,8 @@
 This test case simulates the dissolution of a calcite post by injection of acidic water in a microchannel using the Darcy-Brinkman-Stokes method. The case is presented with and without adaptive mesh refinement (AMR). The geometry and fluid properties are described in Maes et al 2022.
 
-1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.6/tutorials/reactiveTransport/reactiveTransportDBSFoam/3DcalcitePost ~/works/GeoChemFoam-4.6/runs/`
+1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.7/tutorials/reactiveTransport/reactiveTransportDBSFoam/3DcalcitePost ~/works/GeoChemFoam-4.7/runs/`
 
-2. Navigate to 'runs/3DcalcitePost'. `cd ~/works/GeoChemFoam-4.6/runs/3DcalcitePost`
+2. Navigate to 'runs/3DcalcitePost'. `cd ~/works/GeoChemFoam-4.7/runs/3DcalcitePost`
 
 5. The script './initCase.sh' set and mesh the domain  using an adaptive mesh based on the solid surface. A (134 75 10) grid is created, the epsilon field is extracted from the h5 file, with values average in each grid blocks. Then, every cell for which epsilon has a value between 0.01 and 1 is refined. `./initCase.sh`
 
