@@ -1,6 +1,6 @@
 So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The first test case will be a multi-species transport in a Ketton Micro-CT image. This test case will first mesh a microCT image, then calculate the flow fields and permeability, and finally simulate the transport of a species in a Ketton micro-CT image. 
 
-1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.7/tutorials/transport/multiSpeciesTransportFoam/Ketton ~/works/GeoChemFoam-4.7/runs/`. 
+1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.7/tutorials/transport/multiSpeciesTransportFoam/Ketton ~/works/GeoChemFoam-4.7/runs/Ketton`. 
 
 2. Navigate to the correct folder `cd ~/works/GeoChemFoam-4.7/runs`. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the 'Ketton/constant/triSurface' directory with the name Ketton.raw.tar.gz. 
 
