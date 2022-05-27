@@ -1,7 +1,7 @@
 # Welcome to the GeoChemFoam wiki! Here we have tutorials of how to use each module of GeoChemFoam and common workflows. 
 
 ## GeoChemFoam native version:
-### * [Download and install GeoChemFoam from source code](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Install-GeoChemFoam-native-version)
+### * [Download and install GeoChemFoam from source code](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-Native-version:-Install-GeoChemFoam-from-source-code)
 ## GeoChemFoam with Docker:
 ### * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up-and-run)
 ## Tutorials
