@@ -1,11 +1,14 @@
 This test case simulates the dissolution of a calcite post by injection of acidic water in a microchannel using the ALE method. The geometry and fluid properties are described in Maes et al 2022.
 
-1. Navigate to the correct tutorial folder: `cd ~/works/GeoChemFoam-4.6/tutorials/reactiveTransport/dissolTransportDyMFoam/3DcalcitePost`.
+1. Choose the correct tutorial and copy it into 'runs': `cp -r ~/works/GeoChemFoam-4.6/tutorials/reactiveTransport/reactiveTransportALE/3DcalcitePost works/GeoChemFoam-4.6/runs/.`
 
-2. The script 'runCase.sh' run the simulation until t=1800 s and calculate the evolution of
-porosity and permeability using the processPoroPerm utility. `./runCaseAMR.sh`
+2. The script 'initCase.sh' creates the initial mesh from a stl image locate in 'constant/triSurface'. `./initCase.sh`
+
+3. The script 'runCase0.sh' initialises flow and concentration fields using a steady-state solver. `./runCase0.sh`
+
+4. The script 'runCase.sh' run the simulation until t=4000 s and calculate the evolution of porosity and permeability using the processPoroPerm utility. `./runCase.sh`
+
+5. Visualize them in paraview: see Paraview tutorial 
 
 The evolution of the mineral shape and acid concentration can be observed using paraview (see
 paraview tutorial). We observe that the mesh deforms as the calcite dissolves.
-
-3. Visualise them in paraview: see Paraview tutorial 
