@@ -3,7 +3,7 @@
 ## GeoChemFoam native version:
 ### * [Download and install GeoChemFoam from source code](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Install-GeoChemFoam-native-version)
 ## GeoChemFoam with Docker:
-### * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up)
+### * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up-and-run)
 ## Tutorials
 ### * [Tutorial 1: Flow, Transport, and Permeability in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Species-transport)
 ### * [Tutorial 2: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-2---Bimolecular-reaction-in-a-grainstone-micromodel)
