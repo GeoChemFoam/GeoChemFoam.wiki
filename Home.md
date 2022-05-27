@@ -9,7 +9,7 @@
 ### * [Tutorial 2: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-2---Bimolecular-reaction-in-a-grainstone-micromodel)
 ### * [Tutorial 3: 3D Calcite post dissolution with ALE ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-3---dissolution-of-a-3D-calcite-post-with-ALE)
 ### * [Tutorial 4: 3D Calcite post dissolution with DBS ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-4--dissolution-of-a-3D-calcite-post-with-DBS)
-### * [Tutorial 5: Injection of oil and water through a 2D pore throat](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-5---Injection-of-oil-and-water-through-a-2D-pore-throat)
+### * [Tutorial 5: Injection of oil and water through a 2D micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-5---Injection-of-water-through-oil-a-2D-micromodel)
 ### * [Tutorial 6: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-6---Bubble-in-a-straight-channel)
 ### * [Tutorial 7: 2D throat multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-7-2D-throat-multiphase-transport)
 ### * [Tutorial 8: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-8-Rising-bubble)
