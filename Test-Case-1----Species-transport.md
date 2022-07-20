@@ -27,18 +27,34 @@ time poro perm Lpore Re UD
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.gif)
 
-Figure 3: Evolution of species concentration in a Ketton micro-CT image
+Figure 3: Evolution of species concentration map in a Ketton micro-CT image
 
 `cat Species_con.csv`
+
 time C
+
 0 0
+
 0.01 0.316186
+
 0.02 0.461107
+
 0.03 0.57284
+
 0.04 0.662512
+
 0.05 0.734088
+
 0.06 0.790738
+
 0.07 0.83534
+
 0.08 0.870353
+
 0.09 0.897811
+
 0.1 0.919347
+
+![Ketton Species(https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Species.png)
+
+Figure 5: Evolution of species concentration in a Ketton micro-CT image
