@@ -25,13 +25,16 @@ Create a directory in your home folder named 'works':
 
 # Clone GeoChemFoam:
 
-`git clone https://github.com/GeoChemFoam/GeoChemFoam-4.7`
+`git clone https://github.com/GeoChemFoam/GeoChemFoam-4.8`
 
 # Set-up the bashrc script:
 
-The bashrc file gives the path to the foam-extend-4.0 directory, as well as a few aliases that are used during compilation. It is localted in the 'etc' directory. To set-it up to your system, change line \#10, \#11 and \#12 according to your foam-extend-4.0 and OpenFoam-4.x installation directories. Then source the bashrc file.
+The bashrc file gives the path to the foam-extend-4.0 directory, as well as a few aliases that are used during compilation. It is located in the 'etc' directory. To set-it up to your system, change line \#10, \#11 and \#12 according to your foam-extend-4.0 and OpenFoam-4.x installation directories. Then source the bashrc file.
 
 `source etc/bashrc`
+
+# Creata an alias
+echo "alias gf48 'source $HOME/works/GeoChemFoam/GeoChemFoam-4.8/foam-extend-4.0/etc/bashrc'" >> $HOME/.bashrc
 
 # Compiling:
 
