@@ -14,8 +14,12 @@ Figure 1: The meshed pore space of HM12_2_4 micromodel
 
 ![Micromodel mesh zoom](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMeshZoom.png)
 
-Figure 1: The meshed pore space of HM12_2_4 micromodel
+Figure 2: The meshed pore space of HM12_2_4 micromodel
 
-3. The 'runCaseSPFlow.sh' runs a single-phase flow simulation and calculate absolute permeability. `runCaseSPFlow.sh
+4. The `runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. This shell script decomposes the mesh for flow using decomposePar. simpleFoam is then run to compute the flow in the pore space, then the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. 25% of the image in the flow direction and 5% in the other direction are cropped on each sides for permeability calculation, in order to avoid boundary effects when calculating relative permeability in step 5.
 
-4. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
+![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
+
+Figure 2: Streamlines in HM12_2_4 micromodel
+
+5. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
