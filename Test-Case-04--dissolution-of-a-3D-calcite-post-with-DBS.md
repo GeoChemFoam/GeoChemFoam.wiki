@@ -30,4 +30,8 @@ Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Con
 
 ```
 cat solidArea.csv
+time poro A
+0 0.947227 3.31641e-07
+800 0.952697 3.1214e-07
+1600 0.957943 2.9418e-07
 ``
