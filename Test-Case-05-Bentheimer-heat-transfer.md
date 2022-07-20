@@ -1,17 +1,19 @@
 In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
-1. Choose the correct tutorial and copy it into 'runs' `cp -r ~/works/GeoChemFoam-4.7/tutorials/heatTransfer/heatTransportSimpleFoam/Bentheimer ~/works/GeoChemFoam-4.7/runs/.`. 
+1. Go to your run directory by typing `cd $GCFOAM_RUNS`.
 
-2. Navigate to the correct folder `cd ~/works/GeoChemFoam-4.7/runs/Bentheimer`.
+2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer .`  and go into it `cd Bentheimer`
 
-3. The domain is meshed using the 'initCaseLMR.sh' script. `./initCaseLMR`.
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 400<sup>3</sup> voxels with resolution 5 microns. A 200<sup>3</sup> is selected. The image is padded by 4 voxels at the inlet and outlet. First a background mesh of size 100<sup>3</sup>+padding is created (resolution 10 microns). The image is read and field eps for local porosity and Kinv for inverse of permeability are created by binning their higher resolution values. Then, the mesh is refined around the interface between two different porous phase (i.e solid, pores and micro-porous phases). The centers of each cell is calculated so that the value of eps and Kinv for the cells that have been refined can be obtained from the higher resolution image.
 
-The image is 412x400x400 voxels with a resolution of 5 microns and is located in the 'constant/triSurface' folder, The first 12 voxels in the x direction corresponds to the injection zone. To save on computational time, we consider a maximum resolution of 10 microns for these tutorials. The image is meshed with a two-level grid with local refinement around the solid surface.
+![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estMesh.png)
 
-4. Flow and heat transfer are then solved using the 'runCase.sh' script. `./runCase.sh`.
+4. The 'runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility
 
-First, the velocity field is solved using simpleDBSFoam, and then the temperature using heatTransportSimpleFoam. The new velocity, pressure and temperature are copied in the '0' folder. The temperature in the domain can be observed using paraview.
+![Estaillades streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estStream.png)
 
-Figure: The temperature map during conjugate heat transfer in Bentheimer micro-CT image. The image has been cropped to exclude the injection zone and the temperature is shown on two clips located in the middle of the image in the y and z direction.
-
-The 'runCase.sh' script also uses the 'processHeatTransfer' utilities to calculate the heat transfer coefficient between solid and fluid. The coefficient is written in 'HT.csv' and we find 2.6x10^-3 m/s.
+```
+cat poroPerm.csv
+time poro perm Lpore Re UD
+0 0.253313 6.07285e-15 4.37938e-07 1.0499e-05 6.07285e-06
+```
