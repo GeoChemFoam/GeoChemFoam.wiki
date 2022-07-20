@@ -51,3 +51,8 @@ Sw krw kwo
 0.661119 0.353892 0.633517 
 0.627744 0.323784 0.706309 
 ```
+![Micromodel relative permeability](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/relperm.png)
+
+Figure 4: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3)
+
+Note that this relative permeability is strongly viscous dominated due to the large capillary number. Divide the flow rate by a factor 10 or 100 and increase the total time by the same to obtain a less viscous dominated relative permeability.
