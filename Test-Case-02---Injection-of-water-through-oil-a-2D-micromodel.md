@@ -28,4 +28,5 @@ time poro perm Lpore Re UD
 0 0.426359 1.47837e-09 0.000166552 5.03652 0.0128931
 ```
 
-5. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
+5. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability. This shell script first copies the relevant files defining the flow and phase fraction alpha1 of water  at the boundaries. The script 'setFields' is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. Then, the mesh is decomposed using 'decomposePar' and two-phase flow is run using 'interGCFoam'. The mesh is then reconstructed using 'reconstructPar' and the relative permeabiltity are processed using 'processRelPerm'. The transport of species can be visualized using paraview
+
