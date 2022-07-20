@@ -15,6 +15,7 @@ In this test case, supercritical CO2 is injected through a Bentheimer micro-CT i
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
+0 0.269499 1.65943e-12 7.01853e-06 1.32981 0.00418711
 ```
 
 5. The 'runCaseHeat.sh' solves the a steady-state temperature equation. A transfer coefficient HT between the fluid and solid is calculated by the processHeatTransfer utility
@@ -23,4 +24,5 @@ time poro perm Lpore Re UD
 
 ```
 cat HT.csv
+0 0.00709586
 ```
