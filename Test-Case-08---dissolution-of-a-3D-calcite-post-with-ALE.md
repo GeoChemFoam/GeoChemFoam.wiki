@@ -1,8 +1,8 @@
 This test case simulates the dissolution of a calcite post by injection of acidic water in a microchannel using the ALE method. The geometry and fluid properties are described in Maes et al 2022.
 
-1. Choose the correct tutorial and copy it into 'runs': `cp -r ~/works/GeoChemFoam-4.7/tutorials/reactiveTransport/reactiveTransportALE/3DcalcitePost ~/works/GeoChemFoam-4.7/runs/.`
+1. Choose the correct tutorial and copy it into 'runs': `cp -r ~/works/GeoChemFoam-4.8/tutorials/reactiveTransport/reactiveTransportALE/3DcalcitePost ~/works/GeoChemFoam-4.8/runs/.`
 
-2. Navigate to the correct folder: `cd ~/works/GeoChemFoam-4.7/runs/3DcalcitePost`.
+2. Navigate to the correct folder: `cd ~/works/GeoChemFoam-4.8/runs/3DcalcitePost`.
 
 3. The script 'initCase.sh' creates the initial mesh from a stl image locate in 'constant/triSurface'. `./initCase.sh`
 
