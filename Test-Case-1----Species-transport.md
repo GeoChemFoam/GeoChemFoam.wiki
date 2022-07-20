@@ -18,41 +18,33 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonStreamlines.png)
 
 Figure 2: The velocity streamlines inside the pore space of Ketton.
-
-`cat poroPerm.csv`
+```
+cat poroPerm.csv
 time poro perm Lpore Re UD
 0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667
- 
+```
+
 5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. This shell script first copies the relevant files defining the concentration of species at the boundaries and then decomposes the mesh for transport using 'decomposePar'. Then multispecies transport is run using 'multiSpeciesTransportFoam'. The mesh is then reconstructed using 'reconstructPar' and the concentrations are processed using 'processConcentration'. The transport of species can be visualized using paraview
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.gif)
 
 Figure 3: Evolution of species concentration map in a Ketton micro-CT image
 
-`cat Species_con.csv`
-
+```
+cat Species_con.csv
 time C
 0 0
-
 0.01 0.316186
-
 0.02 0.461107
-
 0.03 0.57284
-
 0.04 0.662512
-
 0.05 0.734088
-
 0.06 0.790738
-
 0.07 0.83534
-
 0.08 0.870353
-
 0.09 0.897811
-
 0.1 0.919347
+```
 
 ![Ketton Species](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Species.png)
 
