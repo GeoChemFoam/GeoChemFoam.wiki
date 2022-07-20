@@ -20,6 +20,7 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 Figure 2: The velocity streamlines inside the pore space of Ketton.
 
 poroPerm.csv:
+
 time poro perm Lpore Re UD
 0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667
 
