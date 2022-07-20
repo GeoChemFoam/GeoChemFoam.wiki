@@ -6,7 +6,7 @@ In this test case, simpleDBSFoam is used to calculate the permeability of a 150^
 
 3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 500<sup>3</sup> voxels with resolution 4 microns and with 3 different phase (1, 2 and 3) corresponding to three different porosities (1, 0.35, 0.0001) and three different permeability (1e13 1.82e-15 1e-20). Note that the porosity and permeability of the solid cannot be zero (division by 0), so they are replaced by small numbers. The permeability of the pores (Stoke phase) is defined as a large number.  A 150<sup>3</sup> is selected. The image is padded by 4 voxels at the inlet and outlet to apply cyclic boundary condition. First a background mesh of size 75<sup>3</sup>+padding is created (resolution 8 microns). The image is read and field eps for local porosity and Kinv for inverse of permeability are created by binning their higher resolution values. Then, the mesh is refined around the interface between two different porous phase (i.e solid, pores and micro-porous phases). The maximum resolution is the 4 microns.The centers of each cell is calculated so that the value of eps and Kinv for the cells that have been refined can be obtained from the higher resolution image.
 
-![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estMesh.png)
+![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/EstMesh.png)
 
 4. The 'runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility
 
