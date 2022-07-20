@@ -6,12 +6,15 @@ This test case considers multiphase flow in a 2D micromodel. The image can be fo
 
 3. We first need to define the domain, unpack the image and mesh it by running the `initCase.sh` script. Note: This is a similar script than the one use in [Test case 1](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Species-transport), but this test case is defined in 2D. First the number of processors is defined. Then the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. A background mesh is created using 'blockMesh' which is a cubic cartesian mesh of the size equal to the image with the number of cells defined in system/blockMeshDict. That mesh is then decomposed among the processors using 'decomposePar'. 'SnappyHexMesh' is then run, which snaps the stl to the background mesh. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality checks. 'reconstructParMesh' is then run to decompose the new mesh cleanly, and finally the mesh is scaled to the image resolution using 'transformPoints'.
 
-The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. The 'raw2stl.py' python script in the constant/triSurface folder create the corresponding stl image. A 300x300x1 box is meshed using a 300x300  2D mesh, with . The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
+The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. The 'raw2stl.py' python script in the constant/triSurface folder create the corresponding stl image. A 600x600x1 box is meshed using a 300x300  2D mesh, (making the resolution 60 microns). The pore-space is then meshed using the OpenFOAM snappyHexMesh.
 
-![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
+![Micromodel Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMesh.png)
 
-Figure 1: The meshed pore space of a Ketton micro-CT image. 
+Figure 1: The meshed pore space of HM12_2_4 micromodel
 
+![Micromodel mesh zoom](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMeshZoom.png)
+
+Figure 1: The meshed pore space of HM12_2_4 micromodel
 3. The 'runCaseSPFlow.sh' runs a single-phase flow simulation and calculate absolute permeability. `runCaseSPFlow.sh
 
 4. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
