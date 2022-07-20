@@ -20,6 +20,12 @@ Figure 2: The meshed pore space of HM12_2_4 micromodel
 
 ![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
 
-Figure 2: Streamlines in HM12_2_4 micromodel
+Figure 3: Streamlines in HM12_2_4 micromodel
+
+```
+cat poroPerm.csv
+time poro perm Lpore Re UD
+0 0.426359 1.47837e-09 0.000166552 5.03652 0.0128931
+```
 
 5. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
