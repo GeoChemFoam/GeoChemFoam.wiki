@@ -2,7 +2,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 1. Go to your run directory by typing `cd $GCFOAM_RUNS`.
 
-2. Choose the correct tutorial and copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton .` 
+2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton .` and go into it `cd Ketton`
 
 3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script in the Ketton folder: `./initCase.sh`. Note: This is a shell script that runs various openfoam and python modules to create a mesh from the input image and splits it among 8 processors. First the number of processors is defined. Then the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. A background mesh is created using 'blockMesh' which is a cubic cartesian mesh of the size equal to the image with the number of cells defined in system/blockMeshDict. That mesh is then decomposed among the processors using 'decomposePar'. 'SnappyHexMesh' is then run, which snaps the stl to the background mesh. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality checks. 'reconstructParMesh' is then run to decompose the new mesh cleanly, and finally the mesh is scaled to the image resolution using 'transformPoints'. 
 
