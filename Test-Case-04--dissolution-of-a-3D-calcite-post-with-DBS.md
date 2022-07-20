@@ -4,7 +4,7 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/3DcalcitePost .`  and go into it `cd 3DcalitePost`
 
-3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 536x300x40 voxels. First a background mesh of size 134x75x10 is created (resolution 8 microns). The image is read and the field eps for local porosity is created by binning their higher resolution values. Then, the mesh is refined around the interface between pores and solid. The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 536x300x40 voxels with a resolution of 5 microns. First a background mesh of size 134x75x10 is created (resolution 20 microns). The image is read and the field eps for local porosity is created by binning their higher resolution values. Then, the mesh is refined around the interface between pores and solid (so the maximum resolution is 10 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMesh.png)
 
