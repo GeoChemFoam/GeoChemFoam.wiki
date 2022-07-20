@@ -33,3 +33,21 @@ time poro perm Lpore Re UD
 ![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelTP.gif)
 
 Figure 4: Multiphase flow in HM12_2_4 micromodel
+
+```
+cat relPerm.csv
+poro 0.426359 
+perm 1.47837e-09 m2
+Ca1 0.00104305 Ca2 0.0148698
+Sw krw kwo 
+0.959342 0.824737 0.0660105 
+0.921721 0.744826 0.146022 
+0.883404 0.735785 0.214102 
+0.844064 0.584134 0.349033 
+0.805586 0.56143 0.395072 
+0.767953 0.453681 0.510941 
+0.733414 0.414749 0.61464 
+0.697104 0.301374 0.602365 
+0.661119 0.353892 0.633517 
+0.627744 0.323784 0.706309 
+```
