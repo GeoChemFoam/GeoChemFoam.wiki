@@ -19,10 +19,10 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 
 Figure 2: The velocity streamlines inside the pore space of Ketton.
 
-poroPerm.csv:
+`cat poroPerm.csv:
 
 time poro perm Lpore Re UD
-0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667
+0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667`
 
 The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleFoam solver, and then calculates the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
  
