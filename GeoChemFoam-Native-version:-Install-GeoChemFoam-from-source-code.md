@@ -33,8 +33,13 @@ The bashrc file gives the path to the foam-extend-4.0 directory, as well as a fe
 
 `source etc/bashrc`
 
-# Creata an alias
-echo "alias gf48 'source $HOME/works/GeoChemFoam/GeoChemFoam-4.8/foam-extend-4.0/etc/bashrc'" >> $HOME/.bashrc
+# Create an alias
+
+'echo "alias gf48 'source $HOME/works/GeoChemFoam/GeoChemFoam-4.8/foam-extend-4.0/etc/bashrc'" >> $HOME/.bashrc'
+
+This line means that whenever you start a new terminal window or tab, you should run the alias command associated to GeoChemFoam-4.8. In other words, whenever you start a new terminal, you should run:
+
+'gf48 
 
 # Compiling:
 
