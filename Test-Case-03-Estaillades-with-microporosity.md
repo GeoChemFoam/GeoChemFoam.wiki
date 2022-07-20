@@ -4,4 +4,5 @@ In this test case, simpleDBSFoam is used to calculate the permeability of a 150^
 
 2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/incrompressible/simpleDBSFoam/estsubvolDBS .`  and go into it `cd estsuvolDBS`
 
-3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. Note: This is a shell script that runs various openfoam and python modules to create a mesh from the input image. First 
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. Note: This is a shell script that runs various openfoam and python modules to create a mesh from the input image. First a background mesh with a lower resolution is created. The mesh is padded on each at the inlet and outlet to apply cyclic boundary condition. The image is read and field eps and Kinv are created by binning their higher resolution values. Then, the mesh is refined around the interface between two different porous phase (i.e solid, pores and micro-porous phases). The centers of each cell is calculated so that the value of eps and Kinv for the cells that have been refined can be obtain from the higher resolution image.
+
