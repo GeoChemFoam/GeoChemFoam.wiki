@@ -15,7 +15,7 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 
 4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space from a pressure drop of 10 Pa defined in the runCaseFlow.sh script. Then, the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'.
 
-![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.png)
+![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Streamlines.png)
 
 Figure 2: The velocity streamlines inside the pore space of Ketton.
 
@@ -23,6 +23,6 @@ The script 'runCaseFlow.sh' calculates the flow field using the OpenFOAM simpleF
  
 5. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. This shell script first copies the relevant files defining the concentration of species at the boundaries and then decomposes the mesh for transport using 'decomposePar'. Then multispecies transport is run using 'multiSpeciesTransportFoam'. The mesh is then reconstructed using 'reconstructPar' and the concentrations are processed using 'processConcentration'. The transport of species can be visualized using paraview
 
-![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonTransport.gif)
+![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.gif)
 
 Figure 3: Evolution of species concentration in a Ketton micro-CT image
