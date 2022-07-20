@@ -10,10 +10,17 @@ In this test case, supercritical CO2 is injected through a Bentheimer micro-CT i
 
 4. The 'runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility
 
-![Estaillades streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estStream.png)
+![Bentheimer streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerStream.png)
 
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
-0 0.253313 6.07285e-15 4.37938e-07 1.0499e-05 6.07285e-06
+```
+
+5. The 'runCaseHeat.sh' solves the a steady-state temperature equation. A transfer coefficient HT between the fluid and solid is calculated by the processHeatTransfer utility
+
+![Bentheimer temp](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerTemp.png)
+
+```
+cat HT.csv
 ```
