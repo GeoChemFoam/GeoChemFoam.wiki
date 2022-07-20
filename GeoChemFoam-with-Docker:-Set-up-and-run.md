@@ -10,6 +10,6 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 
 3. Docker does not keep changes to data once it is closed. Therefore we need to specify an external repository for all of our input and output files. For this we create a volume on docker `docker volume create geochemfoamdata`. The location of this volume on your system can be found using the `docker volume inspect geochemfoamdata` command.
 
-4. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: `docker run --mount type=bind,source="insert_your_folder",target="/home/gcfoam/works/GeoChemFoam-4.8/runs" -it jcmaes/geochemfoam-4.8`
+4. Start the GeoChemFoam docker in interactive mode with your data directory mounted to the data folder using the terminal application: `docker run --mount type=bind,source="insert_your_folder",target="/home/gcfoam/works/GeoChemFoam-4.8/runs" -it jcmaes/geochemfoam-4.8:latest`
 
 That's it! GeoChemFoam is now ready to run simulations. 
