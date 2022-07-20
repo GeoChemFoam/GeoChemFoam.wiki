@@ -15,6 +15,7 @@ Figure 1: The meshed pore space of HM12_2_4 micromodel
 ![Micromodel mesh zoom](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMeshZoom.png)
 
 Figure 1: The meshed pore space of HM12_2_4 micromodel
+
 3. The 'runCaseSPFlow.sh' runs a single-phase flow simulation and calculate absolute permeability. `runCaseSPFlow.sh
 
 4. The 'runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability
