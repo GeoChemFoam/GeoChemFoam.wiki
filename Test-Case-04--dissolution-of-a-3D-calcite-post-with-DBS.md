@@ -6,14 +6,28 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 5??x??x?? voxels. First a background mesh of size ??xx??xx?? is created (resolution 8 microns). The image is read and the field eps for local porosity is created by binning their higher resolution values. Then, the mesh is refined around the interface between pores and solid. The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
 
-![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estMesh.png)
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMesh.png)
 
-4. The scripts 'runCase0.sh' calculates the initial steady-state velocity and concentration in the domain. `./runCase0.sh`
+Fig. 1: Dissolution of a calcite post in acidic water using the DBS method - Mesh
 
-5. The scripts 'runCase.sh' runs the simulation until t=4000 s and calculate the evolution of porosity and permeability using the processPoroPerm utility `./runCase.sh`
+4. The scripts 'runCase0.sh' calculates the initial steady-state velocity and concentration in the domain. The flow rate, fluid properties and reaction constant are defined. The Kozeny-Carman constant to calculate the permeability of each voxel as a function of porosity is also defined. One time-step (dt=1e-06) is performed and the velocity and concentration profile are solved with a steady-state solver. This is correct providing that the displacement of the solid surface is slow compared to the flow and transport in the system (see Maes et al., frontier in Earth Science, 2022).
 
-6. The evolution of the mineral shape and acid concentration can be observed using paraview (see paraview tutorial). We observe that the mesh deforms as the calcite dissolves (Fig 1).
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite0.png)
 
-![Calcite Dissolution](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/CalcitePostDissolution.png)
+Fig. 2: Dissolution of a calcite post in acidic water using the DBS method - Initial concentration
 
-Fig. 1: Numerical simulation of the dissolution of a calcite post in acidic water using the DBS method
+5. The scripts 'runCase.sh' runs the simulation until t=800 s and calculate the evolution of porosity and solid surface using the processSolidArea utility `./runCase.sh'
+
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite1.png)
+
+Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=800 s
+
+6. The scripts 'restartCase.sh' runs the simulation until t=1600 s and calculate the evolution of porosity and solid surface using the processSolidArea utility `./runCase.sh'
+
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite1.png)
+
+Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
+
+```
+cat solidArea.csv
+``
