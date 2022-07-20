@@ -7,15 +7,14 @@
 ## Tutorials
 ### * [Tutorial 01: Flow, Transport, and Permeability in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport)
 ### * [Tutorial 02: Injection of oil and water through a 2D micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-02---Injection-of-water-through-oil-a-2D-micromodel)
-### * [Tutorial 03: 3D Calcite post dissolution with ALE ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-03---dissolution-of-a-3D-calcite-post-with-ALE)
+### * [Tutorial 03: Estaillades permeability with microporosity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Estaillades-with-microporosity)
 ### * [Tutorial 04: 3D Calcite post dissolution with DBS ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-04--dissolution-of-a-3D-calcite-post-with-DBS)
-### * [Tutorial 05: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-05---Bimolecular-reaction-in-a-grainstone-micromodel)
+### * [Tutorial 05: Bentheimer heat transfer](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-Bentheimer-heat-transfer)
 ### * [Tutorial 06: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-06---Bubble-in-a-straight-channel)
-### * [Tutorial 07: 2D throat multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-07-2D-throat-multiphase-transport)
-### * [Tutorial 08: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-08-Rising-bubble)
-### * [Tutorial 09:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-09-Pore-space-reactive-transport)
-### * [Tutorial 10: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-10-CO2-dissolution-in-a-cavity)
-### * [Tutorial 11: Estaillades permeability with microporosity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Estaillades-with-microporosity)
-### * [Tutorial 12: Bentheimer heat transfer](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-Bentheimer-heat-transfer)
-
+### * [Tutorial 07: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-05---Bimolecular-reaction-in-a-grainstone-micromodel)
+### * [Tutorial 08: 3D Calcite post dissolution with ALE ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-03---dissolution-of-a-3D-calcite-post-with-ALE)
+### * [Tutorial 09: 2D throat multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-07-2D-throat-multiphase-transport)
+### * [Tutorial 10: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-08-Rising-bubble)
+### * [Tutorial 11:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-09-Pore-space-reactive-transport)
+### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-10-CO2-dissolution-in-a-cavity)
 
