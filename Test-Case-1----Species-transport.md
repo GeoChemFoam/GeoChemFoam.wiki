@@ -9,7 +9,7 @@ So you've just set up GeoChemFoam with Docker? Great! Let's run a test case. The
 
 The image is a A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns. The 'raw2stl.py' python script in the same folder create the corresponding stl image. A 300<sup>3</sup> box is meshed using a 75x75x75 mesh. The pore-space is then meshed using the OpenFOAM snappyHexMesh utility using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns).
 
-![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonMesh.png)
+![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
