@@ -4,4 +4,4 @@ In this test case, simpleDBSFoam is used to calculate the permeability of a 150^
 
 2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/incrompressible/simpleDBSFoam/estsubvolDBS .`  and go into it `cd estsuvolDBS`
 
-3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script
+3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. Note: This is a shell script that runs various openfoam and python modules to create a mesh from the input image. First 
