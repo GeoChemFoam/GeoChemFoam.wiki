@@ -55,6 +55,6 @@ time C
 
 0.1 0.919347
 
-![Ketton Species(https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Species.png)
+![Ketton Species](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Species.png)
 
 Figure 5: Evolution of species concentration in a Ketton micro-CT image
