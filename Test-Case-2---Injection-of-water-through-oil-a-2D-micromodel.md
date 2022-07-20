@@ -4,7 +4,7 @@ This test case considers multiphase flow in a 2D micromodel. The image can be fo
 
 2. Choose the correct tutorial and copy it into 'runs': `cp -r ~/works/GeoChemFoam-4.8/tutorials/multiphase/interFoam/2Dmicromodel .`
 
-3. The 'initCase.sh' script meshes the domain with a 500 by 300 uniform grid, which is then snapped onto the pore surface using snappyHexMesh. `initCase.sh`
+3. The 'initCase.sh' script meshes the domain with a 300 by 300 uniform grid, which is then snapped onto the pore surface using snappyHexMesh. `initCase.sh`
 
 3. The 'runCaseSPFlow.sh' runs a single-phase flow simulation and calculate absolute permeability. `runCaseSPFlow.sh
 
