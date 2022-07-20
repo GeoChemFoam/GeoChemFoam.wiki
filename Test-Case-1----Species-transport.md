@@ -15,7 +15,7 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 
 4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space from a pressure drop of 10 Pa defined in the runCaseFlow.sh script. Then, the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'.
 
-![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/kettonStreamlines.png)
+![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/ketton_Streamlines.png)
 
 Figure 2: The velocity streamlines inside the pore space of Ketton.
 
