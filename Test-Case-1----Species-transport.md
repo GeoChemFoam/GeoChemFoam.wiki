@@ -32,7 +32,6 @@ Figure 3: Evolution of species concentration map in a Ketton micro-CT image
 `cat Species_con.csv`
 
 time C
-
 0 0
 
 0.01 0.316186
