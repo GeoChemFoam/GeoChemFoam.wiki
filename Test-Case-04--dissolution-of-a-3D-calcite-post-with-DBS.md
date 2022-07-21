@@ -35,3 +35,9 @@ time poro A
 800 0.952697 3.1214e-07
 1600 0.957943 2.9418e-07
 ``
+
+7. You can modify the script 'restartCase.sh' to run it up to 12000 s. You can then use paraview to observe the dissolution of the post:
+
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcitePost.gif)
+
+Fig. 5: Dissolution of a calcite post in acidic water using the DBS method
