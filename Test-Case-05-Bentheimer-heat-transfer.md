@@ -1,14 +1,14 @@
 In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
-1. Go to your run directory by typing `cd $GCFOAM_RUNS`.
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer $GCFOAM_RUNS/.`
 
-2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer .`  and go into it `cd Bentheimer`
+2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/Bentheimer`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer `. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 400<sup>3</sup> voxels with resolution 5 microns. A 200<sup>3</sup> is selected. The image is padded by 4 voxels at the inlet and outlet. First a background mesh of size 50<sup>3</sup>+padding is created (resolution 20 microns). The image is read and the field eps for local porosity is created by binning the higher resolution values. Then, the mesh is refined around the interface between solid and pores (maximum resolution 10 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
+3. We first need to define the domain, unpack the image and mesh it by running the `./initCase.sh` script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 400<sup>3</sup> voxels with resolution 5 microns. A 200<sup>3</sup> is selected. The image is padded by 4 voxels at the inlet and outlet. First a background mesh of size 50<sup>3</sup>+padding is created (resolution 20 microns). The image is read and the field eps for local porosity is created by binning the higher resolution values. Then, the mesh is refined around the interface between solid and pores (maximum resolution 10 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
 
 ![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bentheimer_Mesh.png)
 
-4. The 'runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility
+4. The `./runCaseFlow.sh` solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility
 
 ![Bentheimer streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerStreamlines.png)
 
@@ -18,7 +18,7 @@ time poro perm Lpore Re UD
 0 0.269499 1.65943e-12 7.01853e-06 1.32981 0.00418711
 ```
 
-5. The 'runCaseHeat.sh' solves the a steady-state temperature equation. A transfer coefficient HT between the fluid and solid is calculated by the processHeatTransfer utility
+5. The `./runCaseHeat.sh` solves the a steady-state temperature equation. A transfer coefficient HT between the fluid and solid is calculated by the processHeatTransfer utility
 
 ![Bentheimer temp](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerT.png)
 
