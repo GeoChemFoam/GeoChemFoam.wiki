@@ -8,7 +8,7 @@ In this test case, simpleDBSFoam is used to calculate the permeability of a 150^
 
 ![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Estmesh.png)
 
-4. The 'runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../estsubvolDBS/* $GCFOAM_RUNS/estsubvolDBS/.`
+4. The './runCaseFlow.sh' solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../estsubvolDBS/* $GCFOAM_RUNS/estsubvolDBS/.`
 
 ![Estaillades streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/estStream.png)
 
