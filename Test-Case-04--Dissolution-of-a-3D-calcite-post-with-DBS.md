@@ -1,8 +1,8 @@
 This test case simulates the dissolution of a calcite post by injection of acidic water in a microchannel using the Darcy-Brinkman-Stokes method. The case is presented with and without adaptive mesh refinement (AMR). The geometry and fluid properties are described in Maes et al, frontier in Earth Science, 2022.
 
-1. Go to your run directory by typing `cd $GCFOAM_RUNS`.
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/incompressible/simpleDBSFoam/estsubvolDBS $GCFOAM_RUNS/.`
 
-2. Choose the correct tutorial, copy it into 'runs' `cp -r $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/3DcalcitePost .`  and go into it `cd 3DcalitePost`
+2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/estsubvolDBS`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/incompressible/simpleDBSFoam/estsubvolDBS`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
 3. We first need to define the domain, unpack the image and mesh it by running the initCase.sh script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 536x300x40 voxels with a resolution of 5 microns. First a background mesh of size 134x75x10 is created (resolution 20 microns). The image is read and the field eps for local porosity is created by binning the higher resolution values. Then, the mesh is refined around the interface between pores and solid (so the maximum resolution is 10 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image.
 
