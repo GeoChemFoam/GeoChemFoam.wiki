@@ -9,6 +9,16 @@ Step 3: Load the results into Paraview by dragging the Paraview_loader.foam file
 <img width="400" alt="Screenshot 2022-09-17 at 07 41 24" src="https://user-images.githubusercontent.com/42167513/190844237-42632f72-c26e-4e8d-b740-d7a3a3f1ea6d.png">
 <img width="400" alt="Screenshot 2022-09-17 at 07 42 09" src="https://user-images.githubusercontent.com/42167513/190844245-5878f75a-73cb-4b36-ab67-e114c46d4a0c.png">
 
+Step 4: Uncheck 'Skip Zero Time', then press 'Apply' and 'Refresh'.
 
-Step 4: Uncheck 'Skip Zero Time', then press 'Apply' and 'Refresh'
+<img width="400" alt="Screenshot 2022-09-17 at 07 45 05" src="https://user-images.githubusercontent.com/42167513/190844334-ac72f310-cd26-4bf1-8b6b-208824a2001b.png">
+
+Step 5: Select 'wireframe' from the drop down menu.
+<img width="400" alt="Screenshot 2022-09-17 at 07 47 36" src="https://user-images.githubusercontent.com/42167513/190844460-d9b0db0c-ceaf-4da6-8619-858c1d370a36.png">
+
+
+Step 6: Search for and uncheck 'Decompose Polyhedra'
+<img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
+
+
 
