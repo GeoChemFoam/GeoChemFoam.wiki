@@ -14,11 +14,14 @@ Step 4: Uncheck 'Skip Zero Time', then press 'Apply' and 'Refresh'.
 <img width="400" alt="Screenshot 2022-09-17 at 07 45 05" src="https://user-images.githubusercontent.com/42167513/190844334-ac72f310-cd26-4bf1-8b6b-208824a2001b.png">
 
 Step 5: Select 'wireframe' from the drop down menu.
+
 <img width="400" alt="Screenshot 2022-09-17 at 07 47 36" src="https://user-images.githubusercontent.com/42167513/190844460-d9b0db0c-ceaf-4da6-8619-858c1d370a36.png">
 
+Step 6: Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
 
-Step 6: Search for and uncheck 'Decompose Polyhedra'
 <img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
+
+
 
 
 
