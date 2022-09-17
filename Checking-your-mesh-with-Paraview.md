@@ -21,6 +21,10 @@ Step 6: Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
 
+You should now see something like this:
+
+<img width="784" alt="Screenshot 2022-09-17 at 07 51 06" src="https://user-images.githubusercontent.com/42167513/190844651-b8564470-d020-44de-a0db-94bb12070402.png">
+
 
 
 
