@@ -10,7 +10,7 @@ So you've just set up GeoChemFoam? Great! Let's run a test case. The first test 
 
 Figure 1: The meshed pore space of a Ketton micro-CT image. 
 
-4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space from a pressure drop of 10 Pa defined in the runCaseFlow.sh script. Then, the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.`
+4. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. This shell script decomposes the mesh for flow using decomposePar. Simple foam is then run to compute the flow in the pore space from a pressure drop of 10 Pa defined in the runCaseFlow.sh script. Then, the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [plotted your flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)!!!
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonStreamlines.png)
 
