@@ -24,6 +24,31 @@ Step 7: Paraview will now default to 'p', so reselect 'U' from the dropdown menu
 
 <img width="912" alt="Screenshot 2022-09-17 at 08 32 41" src="https://user-images.githubusercontent.com/42167513/190845937-89c037d5-da9a-4409-9b82-2298a5e5d0e1.png">
 
+Step 8 (optional): Uncheck 'show sphere'. Change the background color to black by searching for background in the properties pane and selecting black. 
+
+<img width="457" alt="Screenshot 2022-09-17 at 08 36 47" src="https://user-images.githubusercontent.com/42167513/190846063-6d1c6293-4718-4aad-b887-d39c205a35e8.png">
+
+Step 9 (optional): Change the color map to Jet with log scaling. First select the edit color map button if the colormap editor is not already displayed: <img width="37" alt="Screenshot 2022-09-17 at 08 37 45" src="https://user-images.githubusercontent.com/42167513/190846131-6e5d2792-aef9-460a-a35b-54a27c67b285.png">. Click the 'choose a preset button' in the colormap editor <img width="25" alt="Screenshot 2022-09-17 at 08 39 12" src="https://user-images.githubusercontent.com/42167513/190846163-b9fa434c-67b5-4582-8953-1a12ac5bd8da.png"> and then select 'Jet' and click Apply. Then check 'Use logscale when mapping data to colors'. You will get an error associated with having zero values in logspace. This is irrelevant and can be ignored. 
+
+<img width="363" alt="Screenshot 2022-09-17 at 08 40 39" src="https://user-images.githubusercontent.com/42167513/190846200-d8b86586-5454-4442-bab2-065d5db94d56.png">
+
+You can then click the rescale data to custom range button 
+<img width="47" alt="Screenshot 2022-09-17 at 08 43 04" src="https://user-images.githubusercontent.com/42167513/190846290-01fcd6f8-7bbd-4e04-b587-71e2eb772ce7.png"> and rescale it to whatever range you wish. The appearance of the legend can be edited with this: 
+<img width="24" alt="Screenshot 2022-09-17 at 08 44 22" src="https://user-images.githubusercontent.com/42167513/190846323-6c5f7e5b-0644-4dcf-a463-2a3c42e1d1de.png">
+
+You should now have a figure that looks something like this: 
+
+<img width="831" alt="Screenshot 2022-09-17 at 08 45 08" src="https://user-images.githubusercontent.com/42167513/190846337-d097025f-1175-4d25-89bb-955a6ce07042.png">
+
+This figure can be exported using File-> Save Screenshot or File-> Save Animation if your simulation has multiple timesteps. 
+
+
+
+
+
+
+
+
 
 
 
