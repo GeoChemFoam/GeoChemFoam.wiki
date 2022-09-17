@@ -1,6 +1,6 @@
-This tutorial will use the results of running the initCase.sh script in GeoChemFoam Tutorial 1. 
+This tutorial will use the results of running the initCase.sh script in GeoChemFoam [Tutorial 01](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport). 
 
-Step 1: Download, install, and open Paraview. 
+Step 1: Download, install, and open [Paraview](https://www.paraview.org). 
 
 Step 2: Run the tutorial 1 initCase.sh script and copy the results into a local directory by following steps 1-3 in Tutorial 1. 
 
