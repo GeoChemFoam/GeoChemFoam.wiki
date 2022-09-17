@@ -4,7 +4,7 @@
 ### * [Download and install GeoChemFoam from source code](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-Native-version:-Install-GeoChemFoam-from-source-code)
 ## GeoChemFoam with Docker:
 ### * [Install Docker with GeoChemFoam precompiled](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-with-Docker:-Set-up-and-run)
-## Tutorials
+## GeoChemFoam Tutorials
 ### * [Tutorial 01: Flow, Transport, and Permeability in a microCT image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport)
 ### * [Tutorial 02: Injection of oil and water through a 2D micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-02---Injection-of-water-through-oil-a-2D-micromodel)
 ### * [Tutorial 03: Estaillades permeability with microporosity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-03-Estaillades-with-microporosity)
@@ -18,3 +18,5 @@
 ### * [Tutorial 11:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Pore-space-reactive-transport)
 ### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-CO2-dissolution-in-a-cavity)
 
+## Paraview Tutorials
+### * [Checking your mesh with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)
