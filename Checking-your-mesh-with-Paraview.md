@@ -22,9 +22,11 @@ Step 6: Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
 <img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
 
 You should now see something like this:
+
 <img width="500" alt="Screenshot 2022-09-17 at 07 59 21" src="https://user-images.githubusercontent.com/42167513/190844918-16ffc7e4-a23a-4b9b-9c6a-b1dd1ee9d68c.png">
 
 Step 7: Check that it looks like what you would expect, that it has an inlet and outlet.
+
 <img width="400" alt="Screenshot 2022-09-17 at 08 04 24" src="https://user-images.githubusercontent.com/42167513/190845021-9e120f81-792c-4a60-b203-6cc64c10bc05.png">
 
 Step 8: Check that it hasn't cut off bits of the pore-space that were too small to mesh. You can zoom in to examine the individual mesh components:
