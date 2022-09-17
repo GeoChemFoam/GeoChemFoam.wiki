@@ -13,17 +13,27 @@ Step 4: Uncheck 'Skip Zero Time', then press 'Apply' and 'Refresh'.
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 45 05" src="https://user-images.githubusercontent.com/42167513/190844334-ac72f310-cd26-4bf1-8b6b-208824a2001b.png">
 
-Step 5: Select 'wireframe' from the drop down menu.
+Step 5: Select 'Surface with Edges' from the drop down menu.
 
-<img width="400" alt="Screenshot 2022-09-17 at 07 47 36" src="https://user-images.githubusercontent.com/42167513/190844460-d9b0db0c-ceaf-4da6-8619-858c1d370a36.png">
+<img width="400" alt="Screenshot 2022-09-17 at 07 58 53" src="https://user-images.githubusercontent.com/42167513/190844892-1f0ff249-93b9-41e1-af2a-a87f4359feb2.png">
 
 Step 6: Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
 
 You should now see something like this:
+<img width="500" alt="Screenshot 2022-09-17 at 07 59 21" src="https://user-images.githubusercontent.com/42167513/190844918-16ffc7e4-a23a-4b9b-9c6a-b1dd1ee9d68c.png">
 
-<img width="784" alt="Screenshot 2022-09-17 at 07 51 06" src="https://user-images.githubusercontent.com/42167513/190844651-b8564470-d020-44de-a0db-94bb12070402.png">
+Step 7: Check that it looks like what you would expect, that it has an inlet and outlet.
+<img width="400" alt="Screenshot 2022-09-17 at 08 04 24" src="https://user-images.githubusercontent.com/42167513/190845021-9e120f81-792c-4a60-b203-6cc64c10bc05.png">
+
+Step 8: Check that it hasn't cut off bits of the pore-space that were too small to mesh. You can zoom in to examine the individual mesh components:
+
+<img width="500" alt="Screenshot 2022-09-17 at 08 00 38" src="https://user-images.githubusercontent.com/42167513/190844982-53e0fc46-9ebb-4f05-9767-b01a14367e1b.png">
+
+
+
+
 
 
 
