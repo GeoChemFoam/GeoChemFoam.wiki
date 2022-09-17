@@ -20,3 +20,4 @@
 
 ## Paraview Tutorials
 ### * [Checking your mesh with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)
+### * [Plotting flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)
