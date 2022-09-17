@@ -1,0 +1,1 @@
+This tutorial will use the results of running the initCase.sh script in GeoChemFoam Tutorial 1. 
