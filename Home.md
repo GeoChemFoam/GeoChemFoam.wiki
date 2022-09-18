@@ -17,7 +17,7 @@
 ### * [Tutorial 10: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-10-Rising-bubble)
 ### * [Tutorial 11:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Pore-space-reactive-transport)
 ### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-CO2-dissolution-in-a-cavity)
-### * [Solving permeability on an open access segmented image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Solving-permeability-on-an-open-access-segmented-image)
+### * [Solving permeability on an open access segmented image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Solving-permeability-on-an-open-access-binary-image)
 ## Paraview Tutorials
 ### * [Checking your mesh with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)
 ### * [Plotting flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)
