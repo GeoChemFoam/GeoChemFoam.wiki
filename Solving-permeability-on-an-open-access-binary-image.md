@@ -1,4 +1,4 @@
-In this tutorial we are going to solve permeability using the on a segmented image downloaded from the digital rocks portal. 
+In this tutorial we are going to solve permeability with water as the fluid using the on a segmented image downloaded from the digital rocks portal. 
 
 Step 1: Download [this image](https://www.digitalrocksportal.org/projects/317/origin_data/1360/) from the digital rocks portal. Note down the resolution. In this case the resolution is 2.25 microns as stated in the image information on the digital rocks portal. Also note down the dimensions of the image. In this case the dimensions are 1000 x 1000 x 1000 voxels as written on the digital rocks portal.
 
@@ -20,14 +20,43 @@ Step 7: Navigate to the tutorial 1 directory. `cd $GCFOAM_TUTORIALS/transport/mu
 
 <img width="512" alt="Screenshot 2022-09-18 at 08 47 43" src="https://user-images.githubusercontent.com/42167513/190891520-845100fe-269e-4428-9809-144232310166.png">
 
-Step 8: Press `i` to go into insertion mode and edit these values to the ones you have noted down previously. Then press esc to leave insert mode and wq enter to save the changes and quit the editor. 
+Step 8: Press `i` to go into insertion mode and edit these values to the ones you have noted down previously. Then press esc to leave insert mode and then `:wq` enter to save the changes and quit the editor. 
 
 <img width="551" alt="Screenshot 2022-09-18 at 08 50 39" src="https://user-images.githubusercontent.com/42167513/190891779-92a693f4-234b-4e0b-9f30-17b04f7a3ff5.png">
 
 Step 9: Run `./initCase.sh` to initialise the image mesh. If it ran the output should be: 
 <img width="874" alt="Screenshot 2022-09-18 at 08 54 57" src="https://user-images.githubusercontent.com/42167513/190891831-7f0cbbfa-ee0d-4209-9e87-b9c05e2d4e3d.png">
 
-Step 10: Copy the results into your runs folder and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is not correct, the flow will also be incorrect. 
+Step 10: Make a new directory for these simulations in your runs folder `mkdir $GCFOAM_RUNS/Bentheimer/` and then copy in your results  `cp -r ../Ketton/* $GCFOAM_RUNS/Bentheimer/` and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is incorrect or incomplete, the flow will also be incorrect. 
+
+<img width="1246" alt="Screenshot 2022-09-18 at 09 06 07" src="https://user-images.githubusercontent.com/42167513/190892250-4cb0d4ce-eb9a-47c7-a568-998ef61f9608.png">
+
+Step 11: Open the runCaseFlow.sh script `vi runCaseFlow.sh`. Here we need to change the viscosity value to that of water. Press `i` to go into insertion mode and edit the Visc value to 1e-6. Then press esc to leave insert mode and `:wq` enter to save the changes and quit the editor. 
+
+Step 12: Run `./runCaseFlow.sh` to compute the flow fields and permeability. 
+
+<img width="869" alt="Screenshot 2022-09-18 at 09 17 07" src="https://user-images.githubusercontent.com/42167513/190892656-9ca1a64a-3678-4926-acf8-2da563da92bf.png">
+
+Step 13: Check that the flow solver has converged. `tail simpleFoamFlow.out`. In my case, it converged in 373 iterations. 
+
+<img width="854" alt="Screenshot 2022-09-18 at 09 16 53" src="https://user-images.githubusercontent.com/42167513/190892649-12bf499e-d2ea-4810-80a8-fd9e4c4cdb53.png">
+
+Step 14: Look at the poroPerm.csv results file `cat poroPerm.csv`. Note that the reynolds number is great than 1. This means that the permeability results are invalid! To fix this we must decrease the pressure drop and rerun the flow. 
+
+<img width="814" alt="Screenshot 2022-09-18 at 09 19 11" src="https://user-images.githubusercontent.com/42167513/190892727-79fe35d4-7eed-4fe6-95eb-ce742f6becbc.png">
+
+Step 15: First delete the flow results `./deleteFlow.sh`.
+
+Step 16: Edit runCaseFlow.sh and change the deltaP to a lower value. I have chose 0.1. 
+
+Step 17: Check that the flow solver has converged `tail simpleFoamFlow.out` and look at the poroPerm file `cat poroPerm.csv`. In this case the flow solver converged in 194 iterations and the Reynolds number is much less than 1. These permeability results are valid. 
+
+<img width="807" alt="Screenshot 2022-09-18 at 09 40 50" src="https://user-images.githubusercontent.com/42167513/190893520-f1424810-7da7-4d8b-a2b3-31add561c9db.png">
+
+Step 18: Copy your results into your runs folder  `cp -r ../Ketton/* $GCFOAM_RUNS/Bentheimer/` and [plot the flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview).
+
+<img width="899" alt="Screenshot 2022-09-18 at 09 48 56" src="https://user-images.githubusercontent.com/42167513/190893822-3155e1ac-6c6e-4dcd-a471-859cbd07aaf1.png">
+
 
 
 
