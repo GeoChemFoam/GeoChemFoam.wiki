@@ -8,6 +8,8 @@ This test case is an example of the speed-up that can be obtained when using int
 
 3. Look at the interOSFoam.out file to confirm that the parallel run has been finalised: `tail interOSFoam.out`.
 
+<img width="832" alt="Screenshot 2022-09-18 at 11 33 37" src="https://user-images.githubusercontent.com/42167513/190897778-17faee1d-93c0-4e93-826b-334e52d6bdca.png">
+
 4. Create a .foam file for Paraview: `touch Paraview_Loader.foam` . Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
 
 5. Load the results into Paraview and [examine the mesh](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview) and the change in alpha1 with time. 
