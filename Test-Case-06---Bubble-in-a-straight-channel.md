@@ -4,6 +4,23 @@ This test case is an example of the speed-up that can be obtained when using int
 
 2. Run the case with `./runCase.sh`. 
 
-4. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The number of relaxation steps can be extracted from the log file using `./writeStep` and plotted using MATLAB or matplotlib. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
+<img width="848" alt="Screenshot 2022-09-18 at 11 12 08" src="https://user-images.githubusercontent.com/42167513/190897028-7218fdff-94da-4ae8-bdba-be5b4e35f46f.png">
 
+3. Look at the interOSFoam.out file to confirm that the parallel run has been finalised: `tail interOSFoam.out`.
+
+4. Create a .foam file for Paraview: `touch Paraview_Loader.foam` . Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
+
+5. Load the results into Paraview and [examine the mesh](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview) and the change in alpha1 with time. 
+
+![Screenshot 2022-09-18 at 11 23 24](https://user-images.githubusercontent.com/42167513/190897420-3e6e8d34-668e-46fb-bd39-52ae36d01ae6.png)
 Figure: Air bubble in a 2D straight channel at t=0.04s.
+
+Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. 
+
+The number of relaxation steps required for each timestep can be extracted from the log file `steps.out` and plotted using MATLAB or matplotlib. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
+
+
+![Screenshot 2022-09-18 at 11 32 09](https://user-images.githubusercontent.com/42167513/190897718-a4e3d82a-1203-4e33-80b9-269d2a0ff417.png)
+
+
+
