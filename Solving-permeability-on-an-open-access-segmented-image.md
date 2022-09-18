@@ -12,6 +12,23 @@ Step 4: Note down the value of the pores and the value of the grains. These can 
 
 <img width="408" alt="Screenshot 2022-09-18 at 08 28 51" src="https://user-images.githubusercontent.com/42167513/190890874-2f2814c7-1844-4dc8-9ad5-f1fe50ec8d15.png">
 
-Step 5: Close the image and open the GeoChemFoam Docker. *Note: All images used in this tutorial must be 8-bit. If your image was not 8-bit, you can convert it using fiji by Image->Type->8-bit. Then repeat steps 2-4 on the 8-bit image. 
+Step 5: Close the image and open the GeoChemFoam Docker. Copy the image into your $GCFOAM_RUNS directory. *Note: All images used in this tutorial must be 8-bit. If your image was not 8-bit, you can convert it using fiji by Image->Type->8-bit. Then repeat steps 2-4 on the 8-bit image. 
 
-Step 6: 
+Step 6: Compress the image into .tar.gz using the command `tar -czf Bentheimer_2d25um_binary.raw.tar.gz Bentheimer_2d25um_binary.raw`. Then copy the tarball into the $GCFOAM_IMG/raw/ directory. `cp Bentheimer_2d25um_binary.raw.tar.gz $GCFOAM_IMG/raw/`
+
+Step 7: Navigate to the tutorial 1 directory. `cd $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton` and open the initCase.sh script `vi initCase.sh`. Here there are several values that we need to change: the image name, dimensions, resolution, and value of the pores and grains. 
+
+<img width="512" alt="Screenshot 2022-09-18 at 08 47 43" src="https://user-images.githubusercontent.com/42167513/190891520-845100fe-269e-4428-9809-144232310166.png">
+
+Step 8: Press `i` to go into insertion mode and edit these values to the ones you have noted down previously. Then press esc to leave insert mode and wq enter to save the changes and quit the editor. 
+
+<img width="551" alt="Screenshot 2022-09-18 at 08 50 39" src="https://user-images.githubusercontent.com/42167513/190891779-92a693f4-234b-4e0b-9f30-17b04f7a3ff5.png">
+
+Step 9: Run `./initCase.sh` to initialise the image mesh. If it ran the output should be: 
+<img width="874" alt="Screenshot 2022-09-18 at 08 54 57" src="https://user-images.githubusercontent.com/42167513/190891831-7f0cbbfa-ee0d-4209-9e87-b9c05e2d4e3d.png">
+
+Step 10: Copy the results into your runs folder and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is not correct, the flow will also be incorrect. 
+
+
+
+
