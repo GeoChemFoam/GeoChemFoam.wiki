@@ -14,9 +14,10 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 <img width="953" alt="Screenshot 2022-09-19 at 15 30 38" src="https://user-images.githubusercontent.com/42167513/191042129-d0602356-a27f-431c-980a-dbae32680080.png">
 
-5. The script 'runCase.sh' run the simulation until t=4000 s and calculates the evolution of porosity and permeability using the processPoroPerm utility. `./runCase.sh`
+5. The script 'runCase.sh' run the simulation until t=1600 s and calculates the evolution of porosity and permeability using the processPoroPerm utility. `./runCase.sh`
 
 6. Visualize the results in Paraview:
 
-The evolution of the mineral shape and acid concentration can be observed using paraview (see
-paraview tutorial). We observe that the mesh deforms as the calcite dissolves.
+![3DCalcitePostALE](https://user-images.githubusercontent.com/42167513/191047551-53eb6bd3-a4e1-4057-a762-f778c719f27a.gif)
+
+The evolution of the mineral shape and acid concentration. The mesh deforms as the calcite dissolves.
