@@ -6,7 +6,7 @@ with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-)
 
 2. This tutorial is already meshed and initialised. Future releases will include a meshing and initialisation script. 
 
-3. Run the case with `./runCase.sh`. Then copy the results into the runs directory `cp -r ..`
+3. Run the case with `./runCase.sh`. Then copy the results into the runs directory `cp -r ../2DCavity/ $GCFOAM_RUNS/`
 
 4. The figure below shows the concentration map of CO2 and H+ at t=0.5 s. We see the dissolution of
 the gas bubble in the water creates a carbonic acid.
