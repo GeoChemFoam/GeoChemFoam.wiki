@@ -12,3 +12,5 @@ H+. The pH increases accordingly.
 
 Figure: Numerical simulation of multiphase reactive transport in porous media with surface
 complexation.
+
+*Note: This test case is broken in the GeoChemFoam 4.8 Docker. It will be fixed in future releases. 
