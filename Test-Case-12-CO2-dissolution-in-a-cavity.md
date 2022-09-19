@@ -8,8 +8,8 @@ with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-)
 
 3. Run the case with `./runCase.sh`. Then copy the results into the runs directory `cp -r ../2DCavity/ $GCFOAM_RUNS/`
 
-4. The figure below shows the concentration map of CO2 and H+ at t=0.5 s. We see the dissolution of
-the gas bubble in the water creates a carbonic acid.
+4. The figure below shows the concentration map of H+ until t=0.5 s. We see the dissolution of the gas bubble in the water creates a carbonic acid.
 
-Figure: Numerical simulation of multiphase reactive transport during dissolution of a CO2
-gas bubble in a pore cavity
+![2DCavity](https://user-images.githubusercontent.com/42167513/191079367-fe7af304-dc8b-4673-a057-5ddefd5923c0.gif)
+
+Figure: Numerical simulation of multiphase reactive transport during dissolution of a CO2 gas bubble in a pore cavity
