@@ -8,6 +8,6 @@ In this test case, we simulate the dissolution of a rising gas bubble immersed i
 
 3. Paraview can be used to visualise the evolution of the concentration field. The colours represent the concentration of gas component and the white line the gas/liquid interface. As it dissolves, the bubble slows down and become more circular. The simulation was stopped at t=0.04 s, but can be run for longer to observe the bubble disappearing.
 
-![RisingBubble](https://user-images.githubusercontent.com/42167513/191073612-f334e71c-cf61-4319-9d55-3e986395805d.gif)
+![RisingBubble](https://user-images.githubusercontent.com/42167513/191073924-f34db3db-4bc3-4898-b19a-b128ac36fa32.gif)
 
 Figure: Numerical simulation of dissolution of a rising gas bubble.
