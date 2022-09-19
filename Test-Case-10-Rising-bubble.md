@@ -4,8 +4,10 @@ In this test case, we simulate the dissolution of a rising gas bubble immersed i
 
 2. This case is already initialised. Future releases will include meshing with an initialisation script. 
 
-2. Run the case with `./runCase.sh`
+2. Run the case with `./runCase.sh`. Then copy the results into your runs directory `cp -r ../risingBubble/ $GCFOAM_RUNS/`
 
 3. Paraview can be used to visualise the evolution of the concentration field. The colours represent the concentration of gas component and the white line the gas/liquid interface. As it dissolves, the bubble slows down and become more circular. The simulation was stopped at t=0.04 s, but can be run for longer to observe the bubble disappearing.
+
+![RisingBubble](https://user-images.githubusercontent.com/42167513/191073612-f334e71c-cf61-4319-9d55-3e986395805d.gif)
 
 Figure: Numerical simulation of dissolution of a rising gas bubble.
