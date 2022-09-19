@@ -6,7 +6,7 @@ law proposed h/R = (1.34Ca^(2/3))/(1+3.35Ca^2/3), where R is the radius of the m
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransportFoam/2DthroatMultiphaseTransport/`
 
-2. Run the case with `./runCase.sh`
+2. Run the case with `./runCase.sh`. 
 
 3. Visualize results in paraview
 
