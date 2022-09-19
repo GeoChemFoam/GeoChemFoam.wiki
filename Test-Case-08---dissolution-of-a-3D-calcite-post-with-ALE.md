@@ -10,12 +10,13 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 3. The script 'runCase0.sh' initializes flow and concentration fields using a steady-state solver. `./runCase0.sh`
 
-4. Copy the initial velocity field into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Plot your flow streamlines with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)
+4. Copy the initial velocity field into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Plot your flow streamlines with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview).
 
+<img width="953" alt="Screenshot 2022-09-19 at 15 30 38" src="https://user-images.githubusercontent.com/42167513/191042129-d0602356-a27f-431c-980a-dbae32680080.png">
 
 5. The script 'runCase.sh' run the simulation until t=4000 s and calculates the evolution of porosity and permeability using the processPoroPerm utility. `./runCase.sh`
 
-6. Visualize them in paraview: see Paraview tutorial 
+6. Visualize the results in Paraview:
 
 The evolution of the mineral shape and acid concentration can be observed using paraview (see
 paraview tutorial). We observe that the mesh deforms as the calcite dissolves.
