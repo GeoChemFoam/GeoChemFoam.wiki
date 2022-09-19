@@ -14,7 +14,7 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 <img width="953" alt="Screenshot 2022-09-19 at 15 30 38" src="https://user-images.githubusercontent.com/42167513/191042129-d0602356-a27f-431c-980a-dbae32680080.png">
 
-5. The script 'runCase.sh' run the simulation until t=1600 s and calculates the evolution of porosity and permeability using the processPoroPerm utility. `./runCase.sh`
+5. The script 'runCase.sh' run the simulation until t=1600 s and calculates the evolution of porosity. `./runCase.sh`
 
 6. Visualize the results in Paraview:
 
