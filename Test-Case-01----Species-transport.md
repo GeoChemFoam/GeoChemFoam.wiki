@@ -10,13 +10,13 @@ So you've just set up GeoChemFoam? Great! Let's run a test case. The first test 
 
 ![Ketton STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSTL.png)
 
-Figure 1: The meshed pore space of a Ketton micro-CT image. 
+Figure 2: STL image and blockMesh outline for Ketton micro-CT image. 
 
 4. A mesh of the pore-space is then extracted using the './runSnappyHexMesh.sh' script. The 'SnappyHexMesh' utility snaps the background mesh to the stl surfaces, using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns). First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality checks. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [checked your mesh in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)!!!!
 
 ![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
 
-Figure 1: The meshed pore space of a Ketton micro-CT image. 
+Figure 2: The meshed pore space of a Ketton micro-CT image. 
 
 5. The next step is to prepare the flow field calculation using the './initCaseFlow.sh' script. The pressure drop (10 Pa) and fluid viscosity (1.5e-5 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
 
@@ -24,14 +24,14 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonStreamlines.png)
 
-Figure 2: The velocity streamlines inside the pore space of Ketton.
+Figure 3: The velocity streamlines inside the pore space of Ketton.
 
 7. The script './processFlow.sh' move the results of simpleFoam to the '0' folder and calculate oermeability using 'processPoroPerm'.
 
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
-0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667
+0 0.133986 5.71129e-12 1.84664e-05 0.0220027 0.00239467
 ```
 
 8. The './initCaseTransport.sh' script is then run to prepare the case to run species transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseTransport.sh'). The number of species (2), their names ('A' and 'B') and their molecular diffusion coefficient (2.42e-5 and 2.42e-7 m^2/s) are defined in the script. The initial concentration field for each species is created and decomposed in the processors if the mesh was created in parallel
@@ -40,24 +40,37 @@ time poro perm Lpore Re UD
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.gif)
 
-Figure 3: Evolution of species concentration map in a Ketton micro-CT image
+Figure 4: Evolution of species concentration map in a Ketton micro-CT image
 
 10 Finally, the concentrations are processed using the './processConcentration.sh' script
 
 ```
-cat Species_con.csv
+cat A_conc.csv B_conc.csv
 time C
 0 0
-0.01 0.316186
-0.02 0.461107
-0.03 0.57284
-0.04 0.662512
-0.05 0.734088
-0.06 0.790738
-0.07 0.83534
-0.08 0.870353
-0.09 0.897811
-0.1 0.919347
+0.01 0.274137
+0.02 0.432351
+0.03 0.554637
+0.04 0.652788
+0.05 0.730438
+0.06 0.791012
+0.07 0.838068
+0.08 0.87449
+0.09 0.90264
+0.1 0.924441
+time C
+0 0
+0.01 0.126229
+0.02 0.239035
+0.03 0.345767
+0.04 0.443858
+0.05 0.533867
+0.06 0.613993
+0.07 0.681486
+0.08 0.737184
+0.09 0.782178
+0.1 0.818111
+
 ```
 
 ![Ketton Species](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Species.png)
