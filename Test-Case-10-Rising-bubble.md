@@ -1,3 +1,5 @@
+** Not updated for latest version GeoChemFoam-5.0 **
+
 In this test case, we simulate the dissolution of a rising gas bubble immersed in liquid water. We consider a domain of size 1.2 cm x 2.4 cm x 1.2 cm. A gas bubble of radius R = 2 mm is immersed in liquid water. The gas is assumed to be pure, and dissolving in water with Henry's constant H = 2. The bubble is initially at equilibrium with the center positioned at (0 cm, 0.3 cm, 0 cm). As the bubble rises due to buoyancy, interfacial mass transfer occurs and the gas slowly dissolves. The script 'runCase.sh' runs the case for 0.04 s with a report interval of 0.02 s.
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble/`
