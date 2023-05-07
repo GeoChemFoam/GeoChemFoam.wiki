@@ -16,24 +16,29 @@ Figure 1: The meshed pore space of a Ketton micro-CT image.
 
 5. The next step is to prepare the flow field calculation using the './initCaseFlow.sh' script. The pressure drop (10 Pa) and fluid viscosity (1.5e-5 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
 
-6. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Simple foam is run to compute the flow in the pore space from the pressure drop defined in the initCaseFlow.sh script.
-
-7. The Then, the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [plotted your flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)!!!
+6. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Simple foam is run to compute the flow in the pore space from the pressure drop defined in the initCaseFlow.sh script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [plotted your flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)!!!
 
 ![Velocity Streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonStreamlines.png)
 
 Figure 2: The velocity streamlines inside the pore space of Ketton.
+
+7. The script './processFlow.sh' move the results of simpleFoam to the '0' folder and calculate oermeability using 'processPoroPerm'.
+
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
 0 0.131522 5.19781e-12 1.7781e-05 0.0197082 0.00218667
 ```
 
-6. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. This shell script first copies the relevant files defining the concentration of species at the boundaries and then decomposes the mesh for transport using 'decomposePar'. Then multispecies transport is run using 'multiSpeciesTransportFoam'. The mesh is then reconstructed using 'reconstructPar' and the concentrations are processed using 'processConcentration'. The transport of species can be visualized using paraview. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.`
+8. The './initCaseTransport.sh' script is then run to prepare the case to run species transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseTransport.sh'). The number of species (2), their names ('A' and 'B') and their molecular diffusion coefficient (2.42e-5 and 2.42e-7 m^2/s) are defined in the script. The initial concentration field for each species is created and decomposed in the processors if the mesh was created in parallel
+
+9. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. The script uses the 'multiSpeciesTransportFoam' solver. The transport of species can be visualized using paraview. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.`
 
 ![Ketton Trasport](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSpecies.gif)
 
 Figure 3: Evolution of species concentration map in a Ketton micro-CT image
+
+10 Finally, the concentrations are processed using the './processConcentration.sh' script
 
 ```
 cat Species_con.csv
