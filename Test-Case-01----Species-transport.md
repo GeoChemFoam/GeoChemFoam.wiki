@@ -8,6 +8,10 @@ So you've just set up GeoChemFoam? Great! Let's run a test case. The first test 
 
 3. We first need to define the domain, unpack the image and create a mesh by running the createMesh.sh script in the Ketton folder: `./createMesh.sh`. This is a shell script that runs various openfoam and python modules to create prepare the input image and create a cartesian block mesh of the domain (in order to run snappyHexMesh during step 4). The image is a A 512<sup>3</sup> voxel raw micro-CT image with resolution of 5.3 microns. A 300<sup>3</sup> cropped image is meshed using a 75x75x75 mesh (resolution 21.2 microns). First the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. Then, a background mesh is created using 'blockMesh'. That mesh is then decomposed among the processors using 'decomposePar'.
 
+![Ketton STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KettonSTL.png)
+
+Figure 1: The meshed pore space of a Ketton micro-CT image. 
+
 4. A mesh of the pore-space is then extracted using the './runSnappyHexMesh.sh' script. The 'SnappyHexMesh' utility snaps the background mesh to the stl surfaces, using refinementSurface, so that each of the cells crossed by a solid face is refined twice in each direction (making the resolution of the mesh 10.6 microns). First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality checks. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [checked your mesh in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)!!!!
 
 ![Ketton Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Ketton_Mesh.png)
