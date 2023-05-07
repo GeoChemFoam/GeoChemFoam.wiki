@@ -1,5 +1,3 @@
-*** Not updated for latest version GeoChemFoam-5.0 ***
-
 So you've just set up GeoChemFoam? Great! Let's run a test case. The first test case will be a multi-species transport in a Ketton Micro-CT image. This test case will first mesh a microCT image, then calculate the flow fields and permeability, and finally simulate the transport of a species in a Ketton micro-CT image. The image we will be working with is a 3D micro-CT image of Ketton Limestone. It can be found in the '$GCFOAM_IMG/raw directory with the name Ketton.raw.tar.gz. 
 
 1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.`
