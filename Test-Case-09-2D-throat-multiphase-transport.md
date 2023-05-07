@@ -1,3 +1,5 @@
+** Not updated for latest version GeoChemFoam-5.0 **
+
 This test case is an example of how to compute an interface transfer coefficient at phase equilibrium. For this, we consider a 2D microchannel of size 800x100 microns with thin film deposition.
 The fluids considered here are air (density = 1 kg/m^3,  viscosity = 18 microPa.s) and ethanol (density = 789 kg/m3, viscosity = 1.2 mPa.s), and the interfacial tension is equal to 20 mN/m. The top and bottom
 boundaries are wall conditions with a fixed contact angle of 20 degrees. The domain is initially filled with ethanol and we inject air from the left boundary with a constant velocity U = 0:4 m/s while fixing the pressure on the right boundary. These flow parameters correspond to a capillary number of 2.4x10^-2. In addition to this, the gas phase carries a species T with a concentration C = 1 kg/m^3. The diffusivity of T in the gas and liquid phases is Dg = Dl = 2x10-7 m^2/s, which corresponds to Pe = 100, and the Henry coefficient H is assumed to be equal to 0.1. The initial concentration of contaminant in the liquid phase is set to zero.
