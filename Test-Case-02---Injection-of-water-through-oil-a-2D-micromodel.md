@@ -12,8 +12,7 @@ This test case considers multiphase flow in a 2D micromodel. The image can be fo
 
 Figure 1: STL image and mesh outline of HM12_2_4 micromodel
 
-4. That mesh is then decomposed among the processors using 'decomposePar'. 'SnappyHexMesh' is then run, which snaps the stl to the background mesh. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality checks. 'reconstructParMesh' is then run to decompose the new mesh cleanly, and finally the mesh is scaled to the image resolution using 'transformPoints'. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
-
+4. Then the './runSnappyHexMesh.sh' script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the srtl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMesh.png)
 
