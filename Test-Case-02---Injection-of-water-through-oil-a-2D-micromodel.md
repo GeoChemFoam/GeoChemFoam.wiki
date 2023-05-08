@@ -38,40 +38,39 @@ time poro perm Lpore Re UD
 0 0.427063 1.47315e-09 0.00016612 5.01433 0.0128909
 ```
 
-8. The './initCaseTPFlow.sh' prepares the case for two-phase flow simulation. This shell script first copies the relevant files defining the flow and phase fraction alpha1 of water  at the boundaries. The script 'setFields' is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. If more than one processor is used, the mesh is decomposed using 'decomposePar'
+8. The './initCaseTPFlow.sh' prepares the case for two-phase flow simulation. This script defines the fluid properties and flow conditions. The 'setFields' utility is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. If more than one processor is used, the mesh is decomposed using 'decomposePar'
 
 ![Micromodel 0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodel0.png)
 
 Figure 5: Initial phase volume fraction in HM12_2_4 micromodel
 
-9. and two-phase flow is run using 'interGCFoam'. The mesh is then reconstructed using 'reconstructPar' 
-
-The '.\runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability.
-and the relative permeabiltity are processed using 'processRelPerm'. The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+9. The script './runCaseTPFlow.sh' simulate two-phase flow (oil drainage) in the domain with the fluid properties and flow conditions defined in the 'initCaseTPflow.sh' script. The two-phase flow is run using 'interGCFoam'. 
+The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelTP.gif)
 
-Figure 5: Multiphase flow in HM12_2_4 micromodel
+Figure 6: Multiphase flow in HM12_2_4 micromodel
 
+10. Finally, the script './processTPFlow.sh' calculates the relative permeability using the 'processRelPerm' utility
 ```
 cat relPerm.csv
-poro 0.426359 
-perm 1.47837e-09 m2
-Ca1 0.00104305 Ca2 0.0148698
+poro 0.427063 
+perm 1.47315e-09 m2
+Ca1 0.0010385 Ca2 0.0148048
 Sw krw kwo 
-0.959342 0.824737 0.0660105 
-0.921721 0.744826 0.146022 
-0.883404 0.735785 0.214102 
-0.844064 0.584134 0.349033 
-0.805586 0.56143 0.395072 
-0.767953 0.453681 0.510941 
-0.733414 0.414749 0.61464 
-0.697104 0.301374 0.602365 
-0.661119 0.353892 0.633517 
-0.627744 0.323784 0.706309 
+0.959307 0.844567 0.0691922 
+0.921809 0.75983 0.149957 
+0.883564 0.738252 0.220144 
+0.844295 0.599248 0.362069 
+0.805749 0.566116 0.411392 
+0.767937 0.466014 0.515282 
+0.733278 0.42268 0.620667 
+0.697546 0.313546 0.616037 
+0.661387 0.371392 0.644819 
+0.628166 0.317848 0.732641  
 ```
 ![Micromodel relative permeability](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/relPerm.png)
 
-Figure 6: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3)
+Figure 7: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3)
 
 Note that this relative permeability is strongly viscous dominated due to the large capillary number. Divide the flow rate by a factor 10 or 100 and increase the total time by the same to obtain a less viscous dominated relative permeability.
