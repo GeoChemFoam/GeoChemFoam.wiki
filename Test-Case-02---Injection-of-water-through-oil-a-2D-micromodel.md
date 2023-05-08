@@ -22,7 +22,11 @@ Figure 2: The meshed pore space of HM12_2_4 micromodel
 
 Figure 3: The meshed pore space of HM12_2_4 micromodel
 
-5. The `.\runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. This shell script decomposes the mesh for flow using decomposePar. simpleFoam is then run to compute the flow in the pore space, then the solution is reconstructed using 'reconstructPar'. Permeability is then calculated using 'processPoroPerm'. 25% of the image in the flow direction and 5% in the other direction are cropped on each sides for permeability calculation, in order to avoid boundary effects when calculating relative permeability in step 5. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+5. The next step is to prepare the flow field calculation using the './initCaseFlow.sh' script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
+
+6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. SimpleFoam is run to compute the flow in the pore space
+
+7. Permeability is then calculated using 'processPoroPerm'. 25% of the image in the flow direction and 5% in the other direction are cropped on each sides for permeability calculation, in order to avoid boundary effects when calculating relative permeability in step 5. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
 
@@ -34,7 +38,7 @@ time poro perm Lpore Re UD
 0 0.426359 1.47837e-09 0.000166552 5.03652 0.0128931
 ```
 
-6. The '.\runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability. This shell script first copies the relevant files defining the flow and phase fraction alpha1 of water  at the boundaries. The script 'setFields' is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. Then, the mesh is decomposed using 'decomposePar' and two-phase flow is run using 'interGCFoam'. The mesh is then reconstructed using 'reconstructPar' and the relative permeabiltity are processed using 'processRelPerm'. The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+7. The '.\runcaseTPFlow.sh' script runs a two-phase flow simulation and calculate relative permeability. This shell script first copies the relevant files defining the flow and phase fraction alpha1 of water  at the boundaries. The script 'setFields' is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. Then, the mesh is decomposed using 'decomposePar' and two-phase flow is run using 'interGCFoam'. The mesh is then reconstructed using 'reconstructPar' and the relative permeabiltity are processed using 'processRelPerm'. The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelTP.gif)
 
