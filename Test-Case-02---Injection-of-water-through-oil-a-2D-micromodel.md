@@ -6,7 +6,7 @@ This test case considers multiphase flow in a 2D micromodel. The image can be fo
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/micromodel`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphase/interFoam/micromodel`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-3. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. This is a similar script than the one use in [Test case 1](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Species-transport), but this test case is defined in 2D. The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. A 600x600x5 box is meshed using a 300x300  2D mesh, (making the resolution 60 microns). First the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. A 300x300 background cartesian mesh is created and decomposed if using more than 1 processor. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check that the outline of the blockMesh matches the image boundary (Fig. 1)
+3. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. This is a similar script than the one use in [Test case 1](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-1----Species-transport), but this test case is defined in 2D. The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. A 600x600x5 box is meshed using a 300x300  2D mesh, (making the resolution 60 microns). First the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. A 300x300 background cartesian mesh is created and decomposed if using more than 1 processor. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check that the outline of the blockMesh matches the image boundary (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.
 
 ![Micromodel STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelSTL.png)
 
@@ -24,11 +24,11 @@ Figure 3: The meshed pore space of HM12_2_4 micromodel
 
 5. The next step is to prepare the flow field calculation using the './initCaseFlow.sh' script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
 
-6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. SimpleFoam is run to compute the flow in the pore space
-
-7. Permeability is then calculated using 'processPoroPerm'. 25% of the image in the flow direction and 5% in the other direction are cropped on each sides for permeability calculation, in order to avoid boundary effects when calculating relative permeability in step 5. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. SimpleFoam is run to compute the flow in the pore space from the constant flow rate and viscosity defined in the './initCaseFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
+
+7. Permeability is then calculated using 'processPoroPerm'. 25% of the image in the flow direction and 5% in the other direction are cropped on each sides for permeability calculation, in order to avoid boundary effects when calculating relative permeability in step 5. 
 
 Figure 4: Streamlines in HM12_2_4 micromodel
 
