@@ -40,6 +40,9 @@ time poro perm Lpore Re UD
 
 8. The './initCaseTPFlow.sh' prepares the case for two-phase flow simulation. This shell script first copies the relevant files defining the flow and phase fraction alpha1 of water  at the boundaries. The script 'setFields' is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. If more than one processor is used, the mesh is decomposed using 'decomposePar'
 
+![Micromodel 0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodel0.png)
+
+Figure 5: Initial phase volume fraction in HM12_2_4 micromodel
 
 9. and two-phase flow is run using 'interGCFoam'. The mesh is then reconstructed using 'reconstructPar' 
 
