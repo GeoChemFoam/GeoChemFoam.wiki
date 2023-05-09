@@ -24,7 +24,7 @@ Figure 2: The meshed pore space of a Ketton micro-CT image.
 
 Figure 3: The velocity streamlines inside the pore space of Ketton.
 
-7. The script './processFlow.sh' move the results of simpleFoam to the '0' folder and calculate permeability using 'processPoroPerm'.
+7. The script `./processFlow.sh` move the results of simpleFoam to the '0' folder and calculate permeability using 'processPoroPerm'.
 
 ```
 cat poroPerm.csv
@@ -32,7 +32,7 @@ time poro perm Lpore Re UD
 0 0.133986 5.71129e-12 1.84664e-05 0.0220027 0.00239467
 ```
 
-8. The './initCaseTransport.sh' script is then run to prepare the case to run species transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseTransport.sh'). The number of species (2), their names ('A' and 'B') and their molecular diffusion coefficient (2.42e-5 and 2.42e-7 m^2/s) are defined in the script. The initial concentration field for each species is created and decomposed in the processors if the mesh was created in parallel
+8. The `./initCaseTransport.sh` script is then run to prepare the case to run species transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseTransport.sh'). The number of species (2), their names ('A' and 'B') and their molecular diffusion coefficient (2.42e-5 and 2.42e-7 m^2/s) are defined in the script. The initial concentration field for each species is created and decomposed in the processors if the mesh was created in parallel
 
 9. Calculate the transport using the runCaseTransport.sh script: `./runCaseTransport.sh`. The script uses the 'multiSpeciesTransportFoam' solver. The transport of species can be visualized using paraview. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.`
 
@@ -40,7 +40,7 @@ time poro perm Lpore Re UD
 
 Figure 4: Evolution of species concentration map in a Ketton micro-CT image
 
-10 Finally, the concentrations are processed using the './processConcentration.sh' script
+10 Finally, the concentrations are processed using the `./processConcentration.sh` script
 
 ```
 cat A_conc.csv B_conc.csv
