@@ -8,13 +8,19 @@ This test case is an example of the speed-up that can be obtained when using int
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleCreateMesh.png)
 
-3. Run the case with `./runCase.sh`. 
+3. Run `./initCase0.sh` to define the fluid properties and the initialise the bubble as a rectangle
 
-3. Look at the interOSFoam.out file to confirm that the parallel run has been finalised: `tail interOSFoam.out`.
+![Bubble Init](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInit.png)
+ 
+4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out. If the bubble is at equilibrium, the capillary relaxation step will have converged.
 
-<img width="832" alt="Screenshot 2022-09-18 at 11 33 37" src="https://user-images.githubusercontent.com/42167513/190897778-17faee1d-93c0-4e93-826b-334e52d6bdca.png">
+![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleTail0.png)  
 
-4. Create a .foam file for Paraview: `touch Paraview_Loader.foam` . Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
+![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
+
+5. Run `./initCaseTP.sh` to define the fluid properties and the initialise the bubble as a rectangle
+
+4. Create a .foam file for Paraview: `touch Paraview_Loader.foam`. Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
 
 5. Load the results into Paraview and [examine the mesh](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview) and the change in alpha1 with time. 
 
