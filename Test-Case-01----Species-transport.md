@@ -16,7 +16,7 @@ Figure 2: STL image and blockMesh outline for Ketton micro-CT image.
 
 Figure 2: The meshed pore space of a Ketton micro-CT image. 
 
-5. The next step is to prepare the flow field calculation using the './initCaseFlow.sh' script. The pressure drop (10 Pa) and fluid viscosity (1.5e-5 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
+5. The next step is to prepare the flow field calculation using the `./initCaseFlow.sh` script. The pressure drop (10 Pa) and fluid viscosity (1.5e-5 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
 
 6. Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: `./runCaseFlow.sh`. Simple foam is run to compute the flow in the pore space from the pressure drop defined in the initCaseFlow.sh script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Ketton/* $GCFOAM_RUNS/Ketton/.` Do not move on from this step until you have [plotted your flow streamlines in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview)!!!
 
