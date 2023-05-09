@@ -32,7 +32,7 @@ time poro perm Lpore Re UD
 
 9. The `./runCaseHeat.sh` solves the temperature equation based on the velocity field calculated in step 6 and the properties defined in step 7. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
 
-![Bentheimer temp](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerT.png)
+![Bentheimer temp](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerT.gif)
 Figure 3: Temperature map for Bentheimer micro-CT image (the injection and production zones have been clipped on paraview)
 
 10. The `./processHeat.sh` calculate the average temperature in fluid and solid and the transfer coefficient HT between the fluid and solid using the processHeatTransfer utility
