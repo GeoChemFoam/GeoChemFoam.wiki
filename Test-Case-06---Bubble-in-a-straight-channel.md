@@ -18,9 +18,9 @@ This test case is an example of the speed-up that can be obtained when using int
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
 
-5. Run `./initCaseTP.sh` to define the fluid properties and the initialise the bubble as a rectangle
+5. Run `./initCaseTP.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
-4. Create a .foam file for Paraview: `touch Paraview_Loader.foam`. Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
+6. Run `./runCaseTPFlow.sh' to run the simulation until T=0.01 s. Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
 
 5. Load the results into Paraview and [examine the mesh](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview) and the change in alpha1 with time. 
 
