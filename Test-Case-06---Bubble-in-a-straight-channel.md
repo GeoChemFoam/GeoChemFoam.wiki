@@ -12,7 +12,7 @@ This test case is an example of the speed-up that can be obtained when using int
 
 ![Bubble Init](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInit.png)
  
-4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out. If the bubble is at equilibrium, the capillary relaxation step will have converged.
+4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out. If the bubble is at equilibrium, the capillary relaxation step will have finished before reaching the maximum iteration
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInitTailpng.png)  
 
