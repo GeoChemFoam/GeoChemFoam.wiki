@@ -26,7 +26,7 @@ If you are using docker you must first copy the run into your mounted docker dir
 
 ![Bubble gif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.gif)  
 
-8. Run `./processTPFlow.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
+8. Run `./processCase.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleStep.png) 
 
