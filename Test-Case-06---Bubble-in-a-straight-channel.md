@@ -4,9 +4,11 @@ This test case is an example of the speed-up that can be obtained when using int
 
 1. Navigate to the tutorial directory `cd $GCFOAM_TUTORIALS/multiphase/interOSFoam/BubbleChannelCa10-5/`. In this tutorial the case is already initialised so there is no initCase.sh script. This will be updated in future versions to include the initialisation step. 
 
-2. Run the case with `./runCase.sh`. 
+2. Create the mesh using `./createMesh.sh`
 
-<img width="848" alt="Screenshot 2022-09-18 at 11 12 08" src="https://user-images.githubusercontent.com/42167513/190897028-7218fdff-94da-4ae8-bdba-be5b4e35f46f.png">
+![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleCreateMesh.png)
+
+3. Run the case with `./runCase.sh`. 
 
 3. Look at the interOSFoam.out file to confirm that the parallel run has been finalised: `tail interOSFoam.out`.
 
