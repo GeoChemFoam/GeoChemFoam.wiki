@@ -12,7 +12,11 @@ In this test case, supercritical CO2 is injected through a Bentheimer micro-CT i
 
 Figure 1: Mesh and local porosity field for Bentheimer micro-CT image (the injection and production zones have been clipped on paraview). 
 
-4. The `./runCaseFlow.sh` solves the Darcy-Stokes-Brinkman equation to calculate the streamlines. The permeability is then calculated using the 'processPoroPerm' utility. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
+4. The `./runSmoothSolidSurface.sh` script applies a laplace smoother to smooth the solid surface. Two parameters are defined. 'nSmooth' defines the number of times the smoother is applied and 'cSmooth' the smoothing coefficient applied (0 means no smoothing, 1 means full laplace smoothing).
+
+5. The `./initCaseFlow.sh` prepares the case for flow simultation. This script defines the flow rate (4.2e-9 m^3/s), the fluid viscosity (8.2e-9 m^2/s) and the Kozeny-Carman constant (1.8e12 m^(-2)). If more than one processor is used, the pressure and velocity field are decomposed on the processors.
+
+4. The `./runCaseFlow.sh` calculates the velocity field. 'SimpleDBSFoam' is used to solve the Darcy-Stokes-Brinkman equation and calculate the streamlines based on the pressure gradient and boundary conditions defined in the 'initCaseFlow.sh' script.If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
 
 ![Bentheimer streamlines](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerStreamlines.png)
 
