@@ -14,17 +14,17 @@ This test case is an example of the speed-up that can be obtained when using int
  
 4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out. If the bubble is at equilibrium, the capillary relaxation step will have finished before reaching the maximum iteration
 
-![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInitTailpng.png)  
+![Bubble tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInitTailpng.png)  
 
 If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
 
-![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
+![Bubble0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
 
 5. Run `./initCaseTP.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
 7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s. If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
 
-![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.giff)  
+![Bubble gif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.gif)  
 
 8. Run `./processTPFlow.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
 
