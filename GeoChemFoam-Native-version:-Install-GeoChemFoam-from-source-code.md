@@ -22,7 +22,7 @@ Create a directory in your home folder named 'works':
 
 # Set-up the bashrc script:
 
-The bashrc file gives the path to the foam-extend-4.0 directory, as well as a few aliases that are used during compilation. It is located in the 'etc' directory. To set-it up to your system, change line \#13, \#14 and \#15 according to your foam-extend-4.0 and OpenFoam-4.x installation directories. Then source the bashrc file.
+The bashrc file gives the path to the foam-extend-4.0 directory, as well as a few aliases that are used during compilation. It is located in the 'etc' directory. To set-it up to your system, change line \#13 and \#14 according to your openfoam installation directories (nothing to do if in /usr/lib/openfoam). Then source the bashrc file.
 
 `source etc/bashrc`
 
