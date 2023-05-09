@@ -1,10 +1,8 @@
-** Not updated for latest version GeoChemFoam-5.0 **
+In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
-In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportSimpleFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportFoam/Bentheimer $GCFOAM_RUNS/.`
 
-1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer $GCFOAM_RUNS/.`
-
-2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/Bentheimer`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/heatTransfer/heatTransportSimpleFoam/Bentheimer `. You will then need to copy the case in the result in the runs directory after each step for visualisation.
+2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/Bentheimer`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/heatTransfer/heatTransportFoam/Bentheimer `. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
 3. We first need to define the domain, unpack the image and mesh it by running the `./createMesh.sh` script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 400<sup>3</sup> voxels with resolution 5 microns. A 200<sup>3</sup> is selected. The image is padded by 4 voxels at the inlet and outlet. First a background mesh of size 50<sup>3</sup>+padding is created (resolution 20 microns). The image is read and the field eps for local porosity is created by binning the higher resolution values. Then, the mesh is refined around the interface between solid and pores (maximum resolution 10 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image. If more than 1 processor is used, the mesh is then decomposed. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
 
@@ -38,5 +36,16 @@ Figure 3: Temperature map for Bentheimer micro-CT image (the injection and produ
 10. The `./processHeat.sh` calculate the average temperature in fluid and solid and the transfer coefficient HT between the fluid and solid using the processHeatTransfer utility
 ```
 cat HT.csv
-0 0.00709586
+time Tf Ts coeff
+0 1 1 -0
+0.04 0.898223 0.941145 0.00739813
+0.08 0.861812 0.908224 0.00709689
+0.12 0.843287 0.890536 0.00704551
+0.16 0.833857 0.88127 0.00704161
+0.2 0.829117 0.876525 0.00704679
+0.24 0.826755 0.87413 0.00705179
+0.28 0.825585 0.872933 0.00705508
+0.32 0.825007 0.872339 0.00705699
+0.36 0.824723 0.872045 0.00705802
+0.4 0.824583 0.8719 0.00705856
 ```
