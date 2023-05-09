@@ -16,23 +16,18 @@ This test case is an example of the speed-up that can be obtained when using int
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInitTailpng.png)  
 
+If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
+
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
 
 5. Run `./initCaseTP.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
-6. Run `./runCaseTPFlow.sh' to run the simulation until T=0.01 s. Copy the results into your runs folder `cp -r ../BubbleChannelCa10-5/ $GCFOAM_RUNS/`. 
+7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s. If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
 
-5. Load the results into Paraview and [examine the mesh](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview) and the change in alpha1 with time. 
+![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.giff)  
 
-![Screenshot 2022-09-18 at 11 23 24](https://user-images.githubusercontent.com/42167513/190897420-3e6e8d34-668e-46fb-bd39-52ae36d01ae6.png)
-Figure: Air bubble in a 2D straight channel at t=0.04s.
+8. Run `./processTPFlow.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
 
-Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. 
-
-The number of relaxation steps required for each timestep can be extracted from the log file `steps.out` and plotted using MATLAB or matplotlib. The relaxation steps converge in an average of 27, providing a speed-up of approximatively 30x.
-
-
-![Screenshot 2022-09-18 at 11 32 09](https://user-images.githubusercontent.com/42167513/190897718-a4e3d82a-1203-4e33-80b9-269d2a0ff417.png)
-
+![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleStep.png) 
 
 
