@@ -24,7 +24,7 @@ Figure 2: The meshed pore space of a Ketton micro-CT image.
 
 Figure 3: The velocity streamlines inside the pore space of Ketton.
 
-7. The script `./processFlow.sh` move the results of simpleFoam to the '0' folder and calculate permeability using 'processPoroPerm'.
+7. The script `./processFlow.sh` moves the results of simpleFoam to the '0' folder and calculates the permeability using 'processPoroPerm'.
 
 ```
 cat poroPerm.csv
