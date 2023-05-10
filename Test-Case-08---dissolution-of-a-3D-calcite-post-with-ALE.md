@@ -35,11 +35,11 @@ Fig. 4: Dissolution of a calcite post in acidic water using the ALE method - Con
 ![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE2.png)
 Fig. 5: Dissolution of a calcite post in acidic water using the ALE method - Concentration at t=1600 s
 
-8. The script `./processCase.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
+8. The script `./processCase.sh` calculates the evolution of porosity and solid surface area using the 'processPoroSurf' utility
 ```
-cat solidArea.csv
-time poro A
-0 0.947227 3.31767e-07
-800 0.952656 3.12307e-07
-1600 0.957862 2.94512e-07
+cat poroSurf.csv
+time poro a
+0 0.947316 3.30847e-07
+800 0.952712 3.11456e-07
+1600 0.957928 2.93043e-07
 ```
