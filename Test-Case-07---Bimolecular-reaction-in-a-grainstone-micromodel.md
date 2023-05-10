@@ -9,7 +9,7 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 ![Grainstones STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstonesSTL.png)
 Figure 1: STL image and domain boundaries for a 2D grainstone
 
-3. Run the `./runSnappyHexMesh.sh' script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
+3. Run the `./runSnappyHexMesh.sh` script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
 ![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMesh.png)
 Figure 2: Mesh for a 2D grainstone
@@ -39,4 +39,6 @@ Figure 4: Evolution of concentration of AB during Bimolecular reaction in a 2D m
 
 9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv', and plot them on a graph (e.g., using MatLab)
 
+![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BimoCon.png)
 
+Figure 5: Evolution of average concentrations during Bimolecular reaction in a 2D micromodel
