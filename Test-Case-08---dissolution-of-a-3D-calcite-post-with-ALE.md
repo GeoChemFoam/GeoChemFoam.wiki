@@ -12,7 +12,12 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 Figure 1: STL image and mesh outline of 3DcalcitePost
 
-4. 
+4.
+
+![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMeshALE.png)
+
+Figure 1: STL image and mesh outline of 3DcalcitePost
+ 
 3. The script 'runCase0.sh' initializes flow and concentration fields using a steady-state solver. `./runCase0.sh`
 
 4. Copy the initial velocity field into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Plot your flow streamlines with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview).
