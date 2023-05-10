@@ -31,12 +31,12 @@ time poro perm Lpore Re UD
 7. Run the `./initCaseReactiveTransport.sh` script. This script prepares the case for reactive trasnport simulation by defining the fluid properties and initial condition. Initially, the domain is filled with species A with concentration c0=1 kmol/m^3. At t=0, we
 introduce from the left boundary the species B with concentration c0 and constant velocity u=0.1 mm/s. The diffusion coefficient of all species in the domain is equal to D = 10^-9 m^2/s.
 
-6. `./runCaseFlow.sh`
-
-Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive transport problem from 0 to 4 s, and the average concentration in the domain are calculated and written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv'.
-
-7. `./runCaseReactiveTransport.sh`
+8. Run the script `./runCaseReactiveTransport.sh` to solve the reactive transport problem from 0 to 4 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
 ![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
 
 Figure 4: Evolution of concentration of AB during Bimolecular reaction in a 2D micromodel
+
+9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv', and plot them on a graph (e.g., using MatLab)
+
+
