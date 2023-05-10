@@ -14,11 +14,11 @@ Figure 1: STL image and mesh outline of HM12_2_4 micromodel
 
 ![Micromodel Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMesh.png)
 
-Figure 2: The meshed pore space of HM12_2_4 micromodel
+Figure 2: The meshed pore space of HM12_2_4 micromodel.
 
 ![Micromodel mesh zoom](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMeshZoom.png)
 
-Figure 3: The meshed pore space of HM12_2_4 micromodel
+Figure 3: The meshed pore space of HM12_2_4 micromodel.
 
 5. The next step is to prepare the flow field calculation using the `./initCaseSPFlow.sh` script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
 
@@ -36,20 +36,20 @@ time poro perm Lpore Re UD
 0 0.427063 1.47315e-09 0.00016612 5.01433 0.0128909
 ```
 
-8. The `./initCaseTPFlow.sh` prepares the case for two-phase flow simulation. This script defines the fluid properties and flow conditions. The 'setFields' utility is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. If more than one processor is used, the mesh is decomposed using 'decomposePar'
+8. The `./initCaseTPFlow.sh` prepares the case for two-phase flow simulation. This script defines the fluid properties and flow conditions. The 'setFields' utility is used to fill 25% of the domain from the inlet in the direction of the flow with oil to avoid capillary end effect. If more than one processor is used, the mesh is decomposed using 'decomposePar'.
 
 ![Micromodel 0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodel0.png)
 
-Figure 5: Initial phase volume fraction in HM12_2_4 micromodel
+Figure 5: Initial phase volume fraction in HM12_2_4 micromodel.
 
 9. The script `./runCaseTPFlow.sh` simulate two-phase flow (oil drainage) in the domain with the fluid properties and flow conditions defined in the 'initCaseTPflow.sh' script. The two-phase flow is run using 'interGCFoam'. 
 The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
 ![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelTP.gif)
 
-Figure 6: Multiphase flow in HM12_2_4 micromodel
+Figure 6: Multiphase flow in HM12_2_4 micromodel.
 
-10. Finally, the script `./processTPFlow.sh` calculates the relative permeability using the 'processRelPerm' utility
+10. Finally, the script `./processTPFlow.sh` calculates the relative permeability using the 'processRelPerm' utility.
 ```
 cat relPerm.csv
 poro 0.427063 
@@ -69,6 +69,6 @@ Sw krw kwo
 ```
 ![Micromodel relative permeability](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/relPerm.png)
 
-Figure 7: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3)
+Figure 7: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3).
 
 Note that this relative permeability is strongly viscous dominated due to the large capillary number. Divide the flow rate by a factor 10 or 100 and increase the total time by the same to obtain a less viscous dominated relative permeability.
