@@ -2,14 +2,17 @@
 
 This test case simulates the dissolution of a calcite post by injection of acidic water in a microchannel using the ALE method. The geometry and fluid properties are described in [Maes et al 2022](https://www.frontiersin.org/articles/10.3389/feart.2022.917931/full).
 
-1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportALEFoam/3DcalcitePost/`.
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportALEFoam/3DcalcitePost $GCFOAM_RUNS/.`
 
-2. The script 'initCase.sh' creates the initial mesh from a stl image located in 'constant/triSurface'. Future versions will be updated with the full image initialisation protocol from .raw. Initialise the image with `./initCase.sh`. 
+2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/micromodel`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphase/interFoam/micromodel`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-3. Copy the initial mesh into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Check your mesh with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). 
+3. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is a 536x300x40 voxel raw image with a resolution of 5 microns. First the image is unpacked and converted from a raw file to an stl using the 'raw2stl.py' script. A 134x75x10 background cartesian mesh is created (resolution is then 20 microns) and decomposed if using more than 1 processor. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check that the outline of the blockMesh matches the image boundary (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
-<img width="799" alt="Screenshot 2022-09-19 at 15 26 00" src="https://user-images.githubusercontent.com/42167513/191041164-df1f343d-e1fa-44ff-bc72-4f689918d91f.png">
+![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteSTL.png)
 
+Figure 1: STL image and mesh outline of 3DcalcitePost
+
+4. 
 3. The script 'runCase0.sh' initializes flow and concentration fields using a steady-state solver. `./runCase0.sh`
 
 4. Copy the initial velocity field into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Plot your flow streamlines with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview).
