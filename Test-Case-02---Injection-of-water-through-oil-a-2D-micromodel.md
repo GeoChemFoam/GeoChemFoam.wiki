@@ -20,7 +20,7 @@ Figure 2: The meshed pore space of HM12_2_4 micromodel
 
 Figure 3: The meshed pore space of HM12_2_4 micromodel
 
-5. The next step is to prepare the flow field calculation using the `./initCaseFlow.sh` script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
+5. The next step is to prepare the flow field calculation using the `./initCaseSPFlow.sh` script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
 
 6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation and calculate absolute permeability. SimpleFoam is run to compute the flow in the pore space from the constant flow rate and viscosity defined in the './initCaseFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
 
