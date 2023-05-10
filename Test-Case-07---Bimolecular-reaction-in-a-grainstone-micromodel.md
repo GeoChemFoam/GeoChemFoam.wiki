@@ -10,7 +10,7 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 
 3. Run the `./runSnappyHexMesh.sh' script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
-![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainStoneMesh.png)
+![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMesh.png)
 
 4. Run the `./initCaseFlow.sh` script. This script initialise the flow simualtion by defining the injection velocity and the fluid viscosity
 
