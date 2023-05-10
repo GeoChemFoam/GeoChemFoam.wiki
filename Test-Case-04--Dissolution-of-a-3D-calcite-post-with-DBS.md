@@ -8,15 +8,15 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMesh.png)
 
-Fig. 1: Dissolution of a calcite post in acidic water using the DBS method - Mesh
+Fig. 1: Dissolution of a calcite post in acidic water using the ALE method - Mesh
 
 4. The script `./initCase.sh` prepares the case for reactive transport simulation. The flow rate, fluid properties and reaction constant are defined. The Kozeny-Carman constant to calculate the permeability of each voxel as a function of porosity is also defined.
 
 5. The script `./runCase0.sh` calculates the initial steady-state velocity and concentration in the domain.  One time-step (dt=1e-06) is performed and the velocity and concentration profile are solved with a steady-state solver. This is correct providing that the displacement of the solid surface is slow compared to the flow and transport in the system (see Maes et al., frontier in Earth Science, 2022). If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite0.png)
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE0.png)
 
-Fig. 2: Dissolution of a calcite post in acidic water using the DBS method - Initial concentration
+Fig. 2: Dissolution of a calcite post in acidic water using the ALE method - Initial concentration
 
 6. The script `./runCase.sh` runs the simulation until t=800 s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
@@ -39,8 +39,4 @@ time poro A
 1600 0.957862 2.94512e-07
 ```
 
-9. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post:
-
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcitePost.gif)
-
-Fig. 5: Dissolution of a calcite post in acidic water using the DBS method
+9. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post
