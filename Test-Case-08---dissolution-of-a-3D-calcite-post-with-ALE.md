@@ -12,13 +12,14 @@ This test case simulates the dissolution of a calcite post by injection of acidi
 
 Figure 1: STL image and mesh outline of 3DcalcitePost
 
-4.
+4. Then the `./runSnappyHexMesh.sh` script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase. Then, if nLevel defined in the createMesh script is equal to one, each cell that is in contact with the solid surface is refined once in each direction (resolution is then 10 microns). If nLevel is 2, each cells that are still in contact with the solid are refined once in each direction. And so on and so forth. Then the cells that have between 0-50% of volume in the solid are replaced by cells that latch the solid boundaries as much as possible. Then, the mesh is morpehd to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/3DcalcitePost/.`
 
 ![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALEMesh.png)
 
-Figure 1: STL image and mesh outline of 3DcalcitePost
+Figure 2: Mesh for 3DcalcitePost
  
-3. The script 'runCase0.sh' initializes flow and concentration fields using a steady-state solver. `./runCase0.sh`
+5. The script `./init
+6. The script 'runCase0.sh' initializes flow and concentration fields using a steady-state solver. `./runCase0.sh`
 
 4. Copy the initial velocity field into your runs folder `cp -r ../3DcalcitePost/ $GCFOAM_RUNS/` [Plot your flow streamlines with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Plotting-flow-streamlines-in-Paraview).
 
