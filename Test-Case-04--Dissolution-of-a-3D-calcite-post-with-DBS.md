@@ -20,13 +20,13 @@ Fig. 2: Dissolution of a calcite post in acidic water using the ALE method - Ini
 
 6. The script `./runCase.sh` runs the simulation until t=800 s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite1.png)
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE1.png)
 
 Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=800 s
 
 7. The script `./runCase.sh` can be used to run the simulation until later time. Modify the 'TotalTime' in the script to 'TotalTime=1600' and run the simulation until t=1600 s.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite1.png)
+![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE2.png)
 
 Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
 
