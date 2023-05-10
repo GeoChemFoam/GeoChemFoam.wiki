@@ -14,7 +14,7 @@ Figure 1: STL image and mesh outline of 3DcalcitePost
 
 4.
 
-![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMeshALE.png)
+![STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALEMesh.png)
 
 Figure 1: STL image and mesh outline of 3DcalcitePost
  
