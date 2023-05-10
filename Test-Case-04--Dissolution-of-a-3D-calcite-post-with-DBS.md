@@ -22,15 +22,15 @@ Fig. 2: Dissolution of a calcite post in acidic water using the ALE method - Ini
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE1.png)
 
-Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=800 s
+Fig. 3: Dissolution of a calcite post in acidic water using the ALE method - Concentration at t=800 s
 
 7. The script `./runCase.sh` can be used to run the simulation until later time. Modify the 'TotalTime' in the script to 'TotalTime=1600' and run the simulation until t=1600 s.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePost/* $GCFOAM_RUNS/3DcalcitePost/.`
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteALE2.png)
 
-Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
+Fig. 4: Dissolution of a calcite post in acidic water using the ALE method - Concentration at t=1600 s
 
-8. The script `./processCase.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
+8. The script `./processCase.sh` calculates the evolution of porosity and solid surface area using the 'processPoroSurf' utility
 ```
 cat solidArea.csv
 time poro A
