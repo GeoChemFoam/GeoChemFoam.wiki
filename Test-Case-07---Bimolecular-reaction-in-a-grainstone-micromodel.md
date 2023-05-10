@@ -12,9 +12,13 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 
 ![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMesh.png)
 
-4. Run the `./initCaseFlow.sh` script. This script initialise the flow simualtion by defining the injection velocity and the fluid viscosity
+4. Run the `./initCaseFlow.sh` script. This script initialise the flow simulation by defining the injection velocity and the fluid viscosity
 
-5. Run the ./runCaseFlow.sh
+5. Run the `./runCaseFlow.sh` script. This script runs a single-phase flow simulation. SimpleFoam is run to compute the flow in the pore space from the constant velocity and fluid viscosity defined in the './initCaseFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
+
+![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneU.png)
+
+6. 
 
 Initially, the domain is filled with species A with concentration c0=1 kmol/m^3. At t=0, we
 introduce from the left boundary the species B with concentration c0 and constant velocity u=
