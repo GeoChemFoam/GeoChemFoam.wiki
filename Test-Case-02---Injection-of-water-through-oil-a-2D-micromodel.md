@@ -51,7 +51,7 @@ Figure 6: Multiphase flow in HM12_2_4 micromodel.
 
 10. Finally, the script `./processTPFlow.sh` calculates the relative permeability using the 'processRelPerm' utility.
 ```
-cat relPerm.csv
+cat relperm.csv
 poro 0.427063 
 perm 1.47315e-09 m2
 Ca1 0.0010385 Ca2 0.0148048
