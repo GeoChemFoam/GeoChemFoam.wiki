@@ -4,21 +4,28 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 
 1. Navigate to the correct tutorial `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular/` and copy it into 'runs' `cp -r ../2DGrainstoneBimolecular $GCFOAM_RUNS/`. 
 
-2. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is given in the stl format and it's total size is 1mmx0.6mmx0.1mm. A 1mmx0.5mmx0.01mm subdomain is selected and a cartesian mesh of size 600x300x1 is used to mesh it. If more than 1 processor is used, the mesh is decomposed. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check the outline of the blockMesh (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+2. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is given in the stl format and it's total size is 1mmx0.6mmx0.1mm. A 1mmx0.5mmx0.01mm subdomain is selected and a cartesian mesh of size 600x300x1 is used to mesh it. If more than 1 processor is used, the mesh is decomposed. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check the outline of the blockMesh (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
 ![Grainstones STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstonesSTL.png)
-3. Run the 'initCase.sh' script `./initCase.sh`
+
+3. Run the `./runSnappyHexMesh.sh' script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
+
+![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainStoneMesh.png)
+
+4. Run the `./initCaseFlow.sh` script. This script initialise the flow simualtion by defining the injection velocity and the fluid viscosity
+
+5. Run the ./runCaseFlow.sh
 
 Initially, the domain is filled with species A with concentration c0=1 kmol/m^3. At t=0, we
 introduce from the left boundary the species B with concentration c0 and constant velocity u=
 0.1 mm/s. The diffusion coefficient of all species in the domain is equal to D = 10^-9 m^2/s.
 Then, the script 'runCaseFlow.sh' calculate the flow field using the OpenFOAM simpleFoam solver, and then calculate the porosity and permeability using the processPoroPerm utility. The results are written in a 'poroPerm.csv' file.
 
-4. `./runCaseFlow.sh`
+6. `./runCaseFlow.sh`
 
 Finally, run the script 'runCaseReactiveTransport.sh' to solve the reactive transport problem from 0 to 4 s, and the average concentration in the domain are calculated and written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv'.
 
-5. `./runCaseReactiveTransport.sh`
+7. `./runCaseReactiveTransport.sh`
 
 ![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
 
