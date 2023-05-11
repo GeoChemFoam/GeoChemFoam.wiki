@@ -16,13 +16,51 @@ Figure 2: Mesh for a 2D grainstone multiphase reactive transport
 
 4. Run the `./initCaseRT.sh` script. This script prepares the case for reactive transport simulation by defining the fluid properties and initial condition. 
 
-8. Run the script `./runCaseRT.sh` to solve the reactive transport problem from 0 to 4 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstoneMultiphaseReactiveTransport/.`
+8. Run the script `./runCaseRT.sh` to solve the reactive transport problem from 0 to 1.5e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstoneMultiphaseReactiveTransport/.`
 
-![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase.gif)
+![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase1.5e-3.png)
 
-Figure 3: Evolution of concentration of H+ during multiphase reactive transport in a 2D grainstone model.
+Figure 3: Concentration of H+ at t=1.5e-3 s during multiphase reactive transport in a 2D grainstone model.
 
-9. Run the script `./processRT.sh` this script calculate the concentration of all component. Print the concentration of H+:
+9. Modify the Total time in 'runCaseRT.sh. to 3e-3 and rerun the script `./runCaseRT.sh` to solve the reactive transport problem from 1.5e-3 to 3e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstoneMultiphaseReactiveTransport/.`
+
+![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase3e-3.png)
+
+Figure 34 Concentration of H+ at t=3e-3 s during multiphase reactive transport in a 2D grainstone model.
+
+10. Run the script `./processRT.sh` this script calculate the concentration of all component. Print the concentration of H+:
 ```
 cat H+_phaseConc.csv
+time T1 T2
+0 0 0
+0.0001 9.68904e-08 1.52134e-13
+0.0002 9.02863e-08 3.61204e-13
+0.0003 8.33266e-08 2.69076e-12
+0.0004 7.70675e-08 4.50601e-12
+0.0005 7.15752e-08 3.85998e-12
+0.0006 6.76557e-08 4.25955e-12
+0.0007 6.46637e-08 5.62073e-12
+0.0008 6.24973e-08 5.80588e-12
+0.0009 6.06271e-08 5.39304e-12
+0.001 5.9069e-08 5.94973e-12
+0.0011 5.7727e-08 6.2774e-12
+0.0012 5.63e-08 8.05562e-12
+0.0013 5.49436e-08 6.6295e-12
+0.0014 5.38422e-08 7.17193e-12
+0.0015 5.2967e-08 7.60685e-12
+0.0016 5.52243e-08 8.68354e-12
+0.0017 5.76619e-08 8.66925e-12
+0.0018 5.99441e-08 8.63628e-12
+0.0019 6.20088e-08 7.85512e-12
+0.002 6.38882e-08 8.09512e-12
+0.0021 6.5597e-08 7.16359e-12
+0.0022 6.71441e-08 7.19262e-12
+0.0023 6.85585e-08 7.18893e-12
+0.0024 6.9872e-08 5.87091e-12
+0.0025 7.10642e-08 5.67643e-12
+0.0026 7.21567e-08 5.76765e-12
+0.0027 7.31685e-08 5.92651e-12
+0.0028 7.4117e-08 6.07242e-12
+0.0029 7.50127e-08 6.20675e-12
+0.003 7.58562e-08 5.69859e-12
 ```
