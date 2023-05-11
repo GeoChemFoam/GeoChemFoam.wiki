@@ -1,5 +1,3 @@
-** Not updated for latest version GeoChemFoam-5.0 **
-
 This test case simulate calcite surface complexation in a oil-filled 2D grainstone model. The fluid are oil and water. The solid walls are oil-wet with a contact angle of 135 degrees. The pore space is initially filled with oil and we inject water from the left boundary at a constant flow rate. The surface of the solid has previously been equilibrated with a solution of 1000 mg of CaCl2 in water, and we are injecting a solution with lower concentration of CaCl2. Calcium ions are desorbed from the surface and replaced by hydrogen, which increase the pH near the pore walls.
 
 1. Navigate to the correct tutorial `cd $GCFOAM_TUTORIALS/reactiveTransport/multiphaseReactiveTransportFoam/2DGrainstoneMultiphaseReactiveTransport/` and copy it into 'runs' `cp -r ../2DGrainstoneMultiphaseReactiveTransport $GCFOAM_RUNS/`. 
