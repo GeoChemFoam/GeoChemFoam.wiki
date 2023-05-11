@@ -18,7 +18,7 @@ If you are using docker you must first copy the run into your mounted docker dir
 
 ![Bubble0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
 
-5. Run `./initCaseTP.sh` to initialise the two-phase flow simulation by defining the injection velocity
+5. Run `./initCaseTPFlow.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
 7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s. If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
 
