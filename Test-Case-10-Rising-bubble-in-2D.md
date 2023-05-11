@@ -8,10 +8,13 @@ In this test case, we simulate the dissolution of a rising gas bubble immersed i
 
 2. Run the `./createMesh.sh` script to define the domain and mesh it
 
-2. Run the case with `./runCase.sh`. Then copy the results into your runs directory `cp -r ../risingBubble/ $GCFOAM_RUNS/`
+3. Run the `./initCase0.sh` script to define the fluid properties and initialise the bubble. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../risingBubble2D/ $GCFOAM_RUNS/`
 
-3. Paraview can be used to visualise the evolution of the concentration field. The colours represent the concentration of gas component and the white line the gas/liquid interface. As it dissolves, the bubble slows down and become more circular. The simulation was stopped at t=0.04 s, but can be run for longer to observe the bubble disappearing.
+4. Run the `./runCase0.sh`. This script use interGCFoam with no gravity to set the bubble to capillary equilibrium
 
+5. Run the `./initCaseTransfer.sh` script
+
+6. Run the `./runCase 
 ![RisingBubble](https://user-images.githubusercontent.com/42167513/191073924-f34db3db-4bc3-4898-b19a-b128ac36fa32.gif)
 
 Figure: Numerical simulation of dissolution of a rising gas bubble.
