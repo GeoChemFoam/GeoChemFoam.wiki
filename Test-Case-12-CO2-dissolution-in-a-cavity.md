@@ -28,20 +28,20 @@ Fig. 3 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity
 
 5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is set to 0. The concentration of species in water are defined in the script
 
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.png)
+![cavityRT0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.png)
 Fig. 3 Concentration of CO2 and H+ at T=0 during dissolution of a CO2 bubble in a cavity
 
 6. Run the `./runCaseRT.sh` script to run the transport simulation up to t=0.2s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
  
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
+![cavityRT0.2](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
 Figure 4: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
 
 7. Modify the script 'runCaseRT.sh' to set TotalTime=0.4 and re-run the `./runCaseRT.sh` script to run the transport simulation up to t=0.4s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
  
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
-Figure 4: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
+![cavityRT0.4](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.4.png)
+Figure 4: Concentration of CO2 and H+ at T=0.4s during dissolution of a CO2 bubble in a cavity
 
-7. Run the `./processTransfer.sh` script. This script calculate the phase saturation
+8. Run the `./processTransfer.sh` script. This script calculate the phase saturation
 ```
 cat sat.csv
 time sat1 sat2
