@@ -8,7 +8,7 @@ In this test case, supercritical CO2 is injected through the pores of a Bentheim
 
 ![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bentheimer_Mesh.png)
 
-Figure 1: Mesh and local porosity field for Bentheimer micro-CT image (the injection and production zones have been clipped on paraview). 
+Figure 1: Mesh and local porosity field for Bentheimer micro-CT image (the injection and production zones have been clipped in paraview). 
 
 4. The `./runSmoothSolidSurface.sh` script applies a laplace smoother to smooth the solid surface. Two parameters are defined. 'nSmooth' defines the number of times the smoother is applied and 'cSmooth' the smoothing coefficient applied (0 means no smoothing, 1 means full laplace smoothing).
 
