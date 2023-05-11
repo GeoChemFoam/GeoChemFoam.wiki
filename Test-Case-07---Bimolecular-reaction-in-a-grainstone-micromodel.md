@@ -19,9 +19,9 @@ Figure 2: Mesh for a 2D grainstone
 5. Run the `./runCaseFlow.sh` script. This script runs a single-phase flow simulation. SimpleFoam is run to compute the flow in the pore space from the constant velocity and fluid viscosity defined in the './initCaseFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
 ![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneU.png)
-Figure 3: Velocity field for a 2D grainstone
+Figure 3: Velocity field for a 2D grainstone.
 
-6. Run the `./processFlow.sh' script. This script moves the results of the simpleFoam simulation to the '0' time folder (ready for reactive transport simulation) and calculate the porosity and permeability using the 'processPoroPerm' utility
+6. Run the `./processFlow.sh` script. This script moves the results of the simpleFoam simulation to the '0' time folder (ready for reactive transport simulation) and calculate the porosity and permeability using the 'processPoroPerm' utility.
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
@@ -35,10 +35,10 @@ introduce from the left boundary the species B with concentration c0 and constan
 
 ![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/singlePhaseBimolecularReaction.gif)
 
-Figure 4: Evolution of concentration of AB during Bimolecular reaction in a 2D micromodel
+Figure 4: Evolution of concentration of AB during Bimolecular reaction in a 2D micromodel.
 
-9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv', and plot them on a graph (e.g., using MatLab)
+9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv', and plot them on a graph (e.g., using MatLab).
 
 ![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BimoCon.png)
 
-Figure 5: Evolution of average concentrations during Bimolecular reaction in a 2D micromodel
+Figure 5: Evolution of average concentrations during Bimolecular reaction in a 2D micromodel.
