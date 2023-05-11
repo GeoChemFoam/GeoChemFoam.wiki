@@ -20,11 +20,11 @@ If you are using docker you must first copy the run into your mounted docker dir
 
 5. Run `./initCaseTPFlow.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
-7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s. If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
+7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s then view it in paraview. If you are using docker you must first copy the run into your mounted docker directory `cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/`.
 
 ![Bubble gif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.gif)  
 
-8. Run `./processCase.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge well before that. The relaxation steps converge in an average of 18, providing a speed-up of approximatively 40x.
+8. Run `./processCase.sh` to write in the relaxSteps.csv file the number of relaxation step for each time-step. Each time-step corresponds to 800 capillary relaxation steps. However, they converge will before that. The relaxation steps converge in an average of 18, providing a speed-up of approximatively 40x.
 
 ![Bubble createMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleStep.png) 
 
