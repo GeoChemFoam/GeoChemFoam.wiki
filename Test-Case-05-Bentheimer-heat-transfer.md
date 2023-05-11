@@ -1,4 +1,4 @@
-In this test case, supercritical CO2 is injected through a Bentheimer micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
+In this test case, supercritical CO2 is injected through the pores of a Bentheimer sandstone micro-CT image at a temperature T0, while the rock is heated at a temperature T1 represented by constant boundary condition on all sides apart from the inlet and outlet. The application simpleDBSFoam os used to calculate the velocity field and heatTransportFoam is used to solve the temperature map with convection and conduction in the fluid and conduction in the solid. 
 
 1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/heatTransfer/heatTransportFoam/Bentheimer $GCFOAM_RUNS/.`
 
