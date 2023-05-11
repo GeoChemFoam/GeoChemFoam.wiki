@@ -1,5 +1,3 @@
-** Not updated for latest version GeoChemFoam-5.0 **
-
 This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction  A+B→AB  in  a  2D grainstone micromodel.  The chemical system is described in ’constant/phreeqcReactions’.  The geometry is defined in an stl image in ’constant/triSurface’, and the pore-space is meshed using the OpenFOAM snappyHexMesh utility.
 
 1. Navigate to the correct tutorial `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular/` and copy it into 'runs' `cp -r ../2DGrainstoneBimolecular $GCFOAM_RUNS/`. 
