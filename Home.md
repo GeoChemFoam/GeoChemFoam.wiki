@@ -13,7 +13,7 @@
 ### * [Tutorial 06: Bubble in a straight channel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-06---Bubble-in-a-straight-channel)
 ### * [Tutorial 07: Bimolecular reaction in a grainstone micromodel](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-07---Bimolecular-reaction-in-a-grainstone-micromodel)
 ### * [Tutorial 08: 3D Calcite post dissolution with ALE ](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-08---dissolution-of-a-3D-calcite-post-with-ALE)
-### * [Tutorial 09: 2D channel multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-09-2D-throat-multiphase-transport)
+### * [Tutorial 09: 2D channel multiphase transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-09-2D-channel-multiphase-transport)
 ### * [Tutorial 10: Dissolution of a rising CO2 bubble](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-10-Rising-bubble-in-2D)
 ### * [Tutorial 11:  Pore space reactive transport](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-11-Pore-space-reactive-transport)
 ### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-CO2-dissolution-in-a-cavity)
