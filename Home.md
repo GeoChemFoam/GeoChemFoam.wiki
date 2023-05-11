@@ -19,7 +19,7 @@
 ### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-CO2-dissolution-in-a-cavity)
 ### * [Tutorial 13: Species transport in fracture/matrix system](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-13-Species-transport-in-fractrure-matrix-system-with-4-straight-fractures)
 ### * [Tutorial 14: Calculation of formation factor in Fonatinebleau sandstone](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-14:-Calculation-of-Formation-Factor-in-a-micro-CT-image-of-Fontainebleau-sandstone)
-### * [Tutorial 15: Injection of oil and water through a 2D micromodel using phase-field](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-13-Species-transport-in-fractrure-matrix-system-with-4-straight-fractures)
+### * [Tutorial 15: Injection of oil and water through a 2D micromodel using phase-field](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-15--Injection-of-water-through-oil-a-2D-micromodel-using-the-phase-field-method)
 ### * [Solving permeability on an open access binary image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Solving-permeability-on-an-open-access-binary-image)
 ## Paraview Tutorials
 ### * [Checking your mesh with Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview)
