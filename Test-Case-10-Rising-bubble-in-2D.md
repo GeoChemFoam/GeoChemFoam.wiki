@@ -1,10 +1,12 @@
 ** Not updated for latest version GeoChemFoam-5.0 **
 
-In this test case, we simulate the dissolution of a rising gas bubble immersed in liquid water. We consider a domain of size 1.2 cm x 2.4 cm x 1.2 cm. A gas bubble of radius R = 2 mm is immersed in liquid water. The gas is assumed to be pure, and dissolving in water with Henry's constant H = 2. The bubble is initially at equilibrium with the center positioned at (0 cm, 0.3 cm, 0 cm). As the bubble rises due to buoyancy, interfacial mass transfer occurs and the gas slowly dissolves. The script 'runCase.sh' runs the case for 0.04 s with a report interval of 0.02 s.
+In this test case, we simulate the dissolution of a rising gas bubble immersed in liquid water. We consider a 2D domain of size 1.2 cm x 2.4 cm. The left boundary is defined as a symmetryPlane, so only half of the gas bubble, initialised as a square of size 2mmx2.2mm is considered. The bubble is immersed in liquid water. The gas is assumed to be pure, and dissolving in water with Henry's constant H = 10. As the bubble rises due to buoyancy, interfacial mass transfer occurs and the gas slowly dissolves.
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D/`
 
-2. This case is already initialised. Future releases will include meshing with an initialisation script. 
+2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd $GCFOAM_RUNS/risingBubble2D. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D . You will then need to copy the case in the result in the runs directory after each step for visualisation.
+
+2. Run the `./createMesh.sh` script to define the domain and mesh it
 
 2. Run the case with `./runCase.sh`. Then copy the results into your runs directory `cp -r ../risingBubble/ $GCFOAM_RUNS/`
 
