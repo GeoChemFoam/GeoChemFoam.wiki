@@ -26,7 +26,8 @@ If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.
 ![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavity0.png)
 Fig. 3 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity
 
-5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation.
+5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is et to 0.
+
 
 6. Run the `./runCaseTransfer.sh` script to run the transport simulation. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
  
