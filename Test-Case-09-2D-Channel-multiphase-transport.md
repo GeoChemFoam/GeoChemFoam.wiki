@@ -9,22 +9,22 @@ law proposed h/R = (1.34Ca^(2/3))/(1+3.35Ca^2/3), where R is the radius of the m
 2. Create the mesh using the `./createMesh.sh` script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channelMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channelMesh.png)
-Fig 1. Mesh for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top
+Fig 1. Mesh for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
 3. Initialise the simulation by running the `./initCase.sh` script. This script defines the fluid and flow properties, and initialise the phase volume fraction. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channel0.png)
-Fig 2. Initial phase saturation for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top
+Fig 2. Initial phase saturation for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
 4. Run the case with `./runCase.sh.` If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channelC.png)
-Fig 3. Species concentration at t=0.0025 s for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top
+Fig 3. Species concentration at t=0.0025 s for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
 5. Run the `./processCase.sh` script. This script calculates the concentration of species (kmol/m3) in each phase and the interface flux (kmol/m2/s).
 
 ```
-cat Species_phaseCon.csv
+cat Species_phaseConc.csv
 time T1 T2
 0 0 0
 0.0001 6.68363e-122 9.02861e-37
