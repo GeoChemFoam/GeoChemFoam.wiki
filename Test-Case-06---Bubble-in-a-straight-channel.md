@@ -10,11 +10,11 @@ This test case is an example of the speed-up that can be obtained when using int
 
 ![Bubble Init](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInit.png)
  
-4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out. If the bubble is at equilibrium, the capillary relaxation step will have finished before reaching the maximum iteration
+4. Run `./runCase0.sh` to simulate capillary relaxation. At the end of the simulation, use 'tail' to check the last 20 lines of interOSFoam0.out `tail -n 20 interOSFoam0.out`. If the bubble is at equilibrium, the capillary relaxation step will have finished before reaching the maximum iteration.
 
 ![Bubble tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BubbleInitTailpng.png)  
 
-If you are using docker you must first copy the run into your mounted docker directory cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
+If you are using docker you must first copy the run into your mounted docker directory `cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.`.
 
 ![Bubble0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble0.png)  
 
