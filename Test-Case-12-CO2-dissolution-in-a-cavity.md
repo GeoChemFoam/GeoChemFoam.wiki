@@ -36,6 +36,11 @@ Fig. 3 Concentration of CO2 and H+ at T=0 during dissolution of a CO2 bubble in 
 ![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
 Figure 4: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
 
+7. Modify the script 'runCaseRT.sh' to set TotalTime=0.4 and re-run the `./runCaseRT.sh` script to run the transport simulation up to t=0.4s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
+ 
+![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
+Figure 4: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
+
 7. Run the `./processTransfer.sh` script. This script calculate the phase saturation
 ```
 cat sat.csv
