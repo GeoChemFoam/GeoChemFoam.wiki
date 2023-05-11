@@ -29,12 +29,12 @@ Fig. 3 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity
 5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is set to 0. The concentration of species in water are defined in the script
 
 ![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.png)
-Fig. 3 Concentration of species at T=0 for dissolution of a CO2 bubble in a cavity
+Fig. 3 Concentration of CO2 and H+ at T=0 during dissolution of a CO2 bubble in a cavity
 
-6. Run the `./runCaseTransfer.sh` script to run the transport simulation. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
+6. Run the `./runCaseRT.sh` script to run the transport simulation up to t=0.2s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
  
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/risingBubble.gif)
-Figure 4: Numerical simulation of dissolution of a CO2 bubble in a cavity
+![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
+Figure 4: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
 
 7. Run the `./processTransfer.sh` script. This script calculate the phase saturation
 ```
