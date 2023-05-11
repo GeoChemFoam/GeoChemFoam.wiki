@@ -1,5 +1,3 @@
-** Not updated for latest version GeoChemFoam-5.0 **
-
 In this test case, we simulate the dissolution of a rising gas bubble immersed in liquid water. We consider a 2D domain of size 1.2 cm x 2.4 cm. The left boundary is defined as a symmetryPlane, so only half of the gas bubble, initialised as a square of size 2mmx2.2mm is considered. The bubble is immersed in liquid water. The gas is assumed to be pure, and dissolving in water with Henry's constant H = 10. As the bubble rises due to buoyancy, interfacial mass transfer occurs and the gas slowly dissolves.
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D/`
