@@ -10,16 +10,16 @@ with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-)
 
 2. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
 
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityMesh.png)
+![cavity Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityMesh.png)
 Fig. 1 Mesh for dissolution of a CO2 bubble in a cavity
 
 3. Run the `./initCase0.sh` script to define the fluid properties and initialise the bubble. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
 
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityInit.png)
+![cavity init](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityInit.png)
 Fig. 2 Initialisation for dissolution of a CO2 bubble in a cavity
 
 4. Run the `./runCase0.sh`. This script use interGCFoam to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file. If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4
-![risingBubble tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cacvityTail0.png)
+![cavity tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cacvityTail0.png)
 
 If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.sh unitl it reaches equilibrium. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
 
@@ -28,8 +28,8 @@ Fig. 3 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity
 
 5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is set to 0. The concentration of species in water are defined in the script
 
-![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavity0.png)
-Fig. 3 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity
+![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.png)
+Fig. 3 Concentration of species at T=0 for dissolution of a CO2 bubble in a cavity
 
 6. Run the `./runCaseTransfer.sh` script to run the transport simulation. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
  
