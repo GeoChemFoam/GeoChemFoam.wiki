@@ -1,40 +1,40 @@
 In this example, we investigate interface transfer and chemical reactions during dissolution of a CO2 gas bubble in a pore cavity. The geometry is a 6mm x 1mm x 1mm channel, with a 2mm x 2mm x 1mm x cavity in the middle. The domain is meshed using a 2D uniform
 grid with resolution of 100 microns. Initially, CO2 gas is trapped in the cavity and the rest is filled
-with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-). Each species with the exception of H2O is dilute in the aqueous phase. The gas phase is pure CO2. At t=0, we inject pure water at pH=7 from the left boundary at a flow rate of 1 mL/min. In order to save on computational time, this example is done with diffusion coefficient two orders of magnitude larger than typical for species in water. The script runCase.sh runs the case for 0.5 s with a report interval of 40 microseconds.
+with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-). Each species with the exception of H2O is dilute in the aqueous phase. The gas phase is pure CO2. At t=0, we inject pure water at pH=7 from the left boundary at a flow rate of 1 mL/min. In order to save on computational time, this example is done with diffusion coefficient two orders of magnitude larger than is typical for species in water. The script runCase.sh runs the case for 0.5 s with a report interval of 40 microseconds.
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/` and copy it into 'runs' `cp -r ../2DCavity/ $GCFOAM_RUNS/.`. 
 
-2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/2Dcavity`. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/` . You will then need to copy the case in the result in the runs directory after each step for visualisation.
+2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/2Dcavity`. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/` . You will then need to copy the case and the result to the 'runs' directory after each step for visualisation.
 
 2. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
 
 ![cavity Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityMesh.png)
-Fig. 1 Mesh for dissolution of a CO2 bubble in a cavity
+Fig. 1 Mesh for dissolution of a CO2 bubble in a cavity.
 
-3. Run the `./initCase0.sh` script to define the fluid properties and initialise the bubble. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
+3. Run the `./initCase0.sh` script to define the fluid properties and initialise the bubble. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
 
 ![cavity init](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityInit.png)
-Fig. 2 Initialisation for dissolution of a CO2 bubble in a cavity
+Fig. 2 Initialisation for dissolution of a CO2 bubble in a cavity.
 
-4. Run the `./runCase0.sh`. This script use interGCFoam to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file. If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4
+4. Run the `./runCase0.sh`. This script uses interGCFoam to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file `tail -n 22 interGCFoam0.out`. If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4.
 ![cavity tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cacvityTail0.png)
 
-If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.sh unitl it reaches equilibrium. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
+If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.sh unitl it reaches equilibrium. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
 
 ![cavity0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavity0.png)
 Fig. 4 Equilibrated bubble at T=0 for dissolution of a CO2 bubble in a cavity.
 
-5. Run the `./initCaseRT.sh` script. This script define the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is set to 0. The concentration of species in water are defined in the script.
+5. Run the `./initCaseRT.sh` script. This script defines the fluid and species properties for the transport simulation. The concentration of CO2 in the bubble is set to rhog/Mw. The concentration of all other species is set to 0. The concentration of species in water are defined in the script.
 
 ![cavityRT0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.png)
 Fig. 5 Concentration of CO2 and H+ at T=0 during dissolution of a CO2 bubble in a cavity.
 
-6. Run the `./runCaseRT.sh` script to run the transport simulation up to t=0.2s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
+6. Run the `./runCaseRT.sh` script to run the transport simulation up to t=0.2s. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
  
 ![cavityRT0.2](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.2.png)
-Figure 6: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity
+Figure 6: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubble in a cavity.
 
-7. Modify the script 'runCaseRT.sh' to set TotalTime=0.4 and re-run the `./runCaseRT.sh` script to run the transport simulation up to t=0.4s. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
+7. Modify the script 'runCaseRT.sh' to set TotalTime=0.4 and re-run the `./runCaseRT.sh` script to run the transport simulation up to t=0.4s. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
  
 ![cavityRT0.4](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.4.png)
 Figure 7: Concentration of CO2 and H+ at T=0.4s during dissolution of a CO2 bubble in a cavity.
