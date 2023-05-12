@@ -10,25 +10,28 @@ In this example, we investigate species transport in a fracture-matrix system wi
 
 Fig. 1 Mesh for species transport in a fracture matrix system with 4 straight fractures.
 
-4.  Run the `./initCaseFlow.sh` script to initialise the flow solver with fluid properties and kozeny carmen constant for the permeability of the matrix. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
+4.  Run the `./initCaseFlow.sh` script to initialise the flow solver with pressure drop, fluid properties and kozeny carmen constant for the permeability of the matrix. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
 5. Run the `./runCaseFlow.sh` to run the flow solver to create the velocity field. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
+![FractureMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/FractureStream.png)
 Fig. 2 Velocity fields.
 
-6. Run the `./processFlow.sh` script to calculate flow properties. 
-
+6. Run the `./processFlow.sh` script to move the solution of simpleFoam to the '0' folder (ready for the heat transfer simulation) and calculate flow properties. 
 ```
 cat poroPerm.csv 
 time poro perm Lpore Re UD
 0 0.473187 2.86759e-09 0.000220185 0.00131745 2.83126e-06
 ```
 
-7. Run the `./initCaseTransport.sh` script to initialise the transport solver with diffusion properties and decompose if using multiple processors. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
+7. Run the `./initCaseTransport.sh` script to initialise the transport solver with diffusion coefficient and decompose if using multiple processors. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
 8. Run the `./runCaseTransport.sh` script to run the transport solver. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
-9. Run the `./processTransport.sh` script to calculate transport properties. 
+![FractureMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/4Frac.gif)
+Fig. 3 Transport of species
+
+9. Run the `./processTransport.sh` script to calculate concentration in fracture and matrix as well as the transfer coefficient
 
 ```
 cat ST.csv 
