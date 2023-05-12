@@ -1,4 +1,3 @@
-*** Not done yet ***
 In this test case, we calculate the Formation Factor (FF) of a Fontainebleau sandstone micro-CT image Laplacian equation. The pore/solid boundary is characterised by the local porosity epsilon in each voxel. A two-level mesh is used to refine the cells at the pore/solid interface. The application laplacianGCFoam is used to solve the equation and the formation factor is then calculated. 
 
 1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/basic/laplacianFoam/Fontainebleau $GCFOAM_RUNS/.`
