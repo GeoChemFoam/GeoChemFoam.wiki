@@ -1,6 +1,4 @@
-In this example, we investigate species transport in a fracture-matrix system with 4 straight fractures. The geometry is a 500 x 500 solid grid with four fractures of aperture ... 
-
-The domain is meshed using a 2D uniform grid with resolution of 100 microns.
+In this example, we investigate species transport in a fracture-matrix system with 4 straight fractures. The geometry is a 5 cm x 5 cm solid grid with four fractures of aperture 2mm. The domain is meshed using a 2D uniform grid with resolution of 200 microns. A constant pressure drop is applied between the left and right boundary and transport a species is simulated
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/basic/scalarTransportDBSFoam/4StraightFractures/` and copy it into 'runs' `cp -r ../4StraightFractures/ $GCFOAM_RUNS/.`. 
 
