@@ -24,7 +24,7 @@ Figure 3: Concentration of H+ at t=1.5e-3 s during multiphase reactive transport
 
 ![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase3e-3.png)
 
-Figure 34 Concentration of H+ at t=3e-3 s during multiphase reactive transport in a 2D grainstone model.
+Figure 4: Concentration of H+ at t=3e-3 s during multiphase reactive transport in a 2D grainstone micromodel.
 
 10. Run the script `./processRT.sh` this script calculate the concentration of all component. Print the concentration of H+:
 ```
