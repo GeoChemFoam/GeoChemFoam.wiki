@@ -46,7 +46,7 @@ Figure 5: Initial phase volume fraction in HM12_2_4 micromodel.
 
 9. The script `./runCaseTPFlow.sh` simulate two-phase flow (oil drainage) in the domain with the fluid properties and flow conditions defined in the 'initCaseTPflow.sh' script. The two-phase flow is run using 'diffInterFoam', our diffuse interface simulator based on phase-field. The process can be visualized using paraview.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodelPF/* $GCFOAM_RUNS/micromodelPF/.`
 
-![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelTPPF.gif)
+![Micromodel two-phase flow](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/multiphaseFlowTPPF.gif)
 
 Figure 6: Multiphase flow in HM12_2_4 micromodel.
 
