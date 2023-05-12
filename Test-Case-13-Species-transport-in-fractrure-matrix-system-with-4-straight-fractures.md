@@ -8,6 +8,7 @@ The domain is meshed using a 2D uniform grid with resolution of 100 microns.
 
 3. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
+<img width="745" alt="Screenshot 2023-05-12 at 12 18 07" src="https://github.com/GeoChemFoam/GeoChemFoam/assets/42167513/c8dfe515-cb1b-4bc1-b2b1-231850140e21">
 Fig. 1 Mesh for species transport in a fracture matrix system with 4 straight fractures.
 
 4.  Run the `./initCaseFlow.sh` script to initialise the flow solver with fluid properties and kozeny carmen constant for the permeability of the matrix. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
