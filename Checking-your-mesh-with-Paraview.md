@@ -13,11 +13,15 @@ This tutorial will use the results of running the initCase.sh script in GeoChemF
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 45 05" src="https://user-images.githubusercontent.com/42167513/190844334-ac72f310-cd26-4bf1-8b6b-208824a2001b.png">
 
-5. Select 'Surface with Edges' from the drop down menu.
+5. Select 'decomposed case' if your case has not been reconstructed (in the tutorials the cases have not)
+
+<img width="339" alt="Screenshot 2023-05-12 at 16 31 03" src="https://github.com/GeoChemFoam/GeoChemFoam/assets/42167513/9a49da09-c7e4-4df4-8b58-c259ee19fcb0">
+
+6. Select 'Surface with Edges' from the drop down menu.
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 58 53" src="https://user-images.githubusercontent.com/42167513/190844892-1f0ff249-93b9-41e1-af2a-a87f4359feb2.png">
 
-6. Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
+7. Search for and uncheck 'Decompose Polyhedra' and press 'Apply'.
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 48 02" src="https://user-images.githubusercontent.com/42167513/190844450-c7091b64-fe72-4c2b-abea-d6c7cbea2b2a.png">
 
@@ -25,11 +29,11 @@ You should now see something like this:
 
 <img width="500" alt="Screenshot 2022-09-17 at 07 59 21" src="https://user-images.githubusercontent.com/42167513/190844918-16ffc7e4-a23a-4b9b-9c6a-b1dd1ee9d68c.png">
 
-7. Check that it looks like what you would expect, that it has an inlet and outlet.
+8. Check that it looks like what you would expect, that it has an inlet and outlet.
 
 <img width="400" alt="Screenshot 2022-09-17 at 08 04 24" src="https://user-images.githubusercontent.com/42167513/190845021-9e120f81-792c-4a60-b203-6cc64c10bc05.png">
 
-8. Check that it hasn't cut off bits of the pore-space that were too small to mesh. You can zoom in to examine the individual mesh components:
+9. Check that it hasn't cut off bits of the pore-space that were too small to mesh. You can zoom in to examine the individual mesh components:
 
 <img width="500" alt="Screenshot 2022-09-17 at 08 00 38" src="https://user-images.githubusercontent.com/42167513/190844982-53e0fc46-9ebb-4f05-9767-b01a14367e1b.png">
 
