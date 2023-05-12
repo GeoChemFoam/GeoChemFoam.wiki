@@ -26,7 +26,7 @@ Figure 3: Concentration of H+ at t=1.5e-3 s during multiphase reactive transport
 
 Figure 4: Concentration of H+ at t=3e-3 s during multiphase reactive transport in a 2D grainstone micromodel.
 
-10. Run the script `./processRT.sh` this script calculate the concentration of all component. Print the concentration of H+:
+10. Run the script `./processRT.sh` this script calculate the concentration of all components. Print the concentration of H+:
 ```
 cat H+_phaseConc.csv
 time T1 T2
