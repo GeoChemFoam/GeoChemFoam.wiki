@@ -12,7 +12,7 @@ Figure 1: Mesh and local porosity field for Fontainebleau micro-CT image.
 
 4. The `./runSmoothSolidSurface.sh` script applies a Laplace smoother to smooth the solid surface. Two parameters are defined. 'nSmooth' defines the number of times the smoother is applied and 'cSmooth' the smoothing coefficient applied (0 means no smoothing, 1 means full laplace smoothing).
 
-5. The `./initCase.sh` prepares the case for simulation. This script defines the diffusion constant (1e-6 m<sup>-2</sup>). If more than one processor is used, the scalar filed T is decomposed on the processors.
+5. The `./initCase.sh` prepares the case for simulation. This script defines the diffusion constant (1e-6 m<sup>-2</sup>/s). If more than one processor is used, the scalar filed T is decomposed on the processors.
 
 6. The `./runCase.sh` calculates the velocity field. 'LaplacianGCFoam' is used to solve the Laplacian equation for the scalar field T based on the diffusion coefficient defined in the 'initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Fontainebleau/* $GCFOAM_RUNS/Fountainebleau/.`
 
@@ -22,5 +22,7 @@ Figure 2: Solution of the laplacian equation for Fontainebleau micro-CT image (t
 
 7. The `./processCase.sh` script calculates the formation factor using the 'processFF' utility. 
 ```
-cat FFcsv
+cat FF.csv
+time poro FF
+0 0.0850887 190.378
 ```
