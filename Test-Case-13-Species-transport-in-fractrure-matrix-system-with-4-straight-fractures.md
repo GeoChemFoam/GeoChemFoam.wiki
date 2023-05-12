@@ -1,4 +1,4 @@
-In this example, we investigate species transport in a fracture-matrix system with 4 straight fractures. The geometry is a 5 cm x 5 cm solid grid with four fractures of aperture 2mm. The domain is meshed using a 2D uniform grid with resolution of 200 microns. A constant pressure drop is applied between the left and right boundary and transport a species is simulated
+In this example, we investigate species transport in a fracture-matrix system with 4 straight fractures. The geometry is a 5 cm x 5 cm solid grid with four fractures of aperture 2mm. The image is a 8-bit raw images where the fracture is represented by voxel of value 255, which corresponds to eps=1.0, and the matrix voxels of value 102, which corresponds to eps=0.4. The domain is meshed using a 2D uniform grid with resolution of 200 microns. A constant pressure drop is applied between the left and right boundary and transport a species is simulated
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/basic/scalarTransportDBSFoam/4StraightFractures/` and copy it into 'runs' `cp -r ../4StraightFractures/ $GCFOAM_RUNS/.`. 
 
@@ -6,7 +6,8 @@ In this example, we investigate species transport in a fracture-matrix system wi
 
 3. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
-<img width="745" alt="Screenshot 2023-05-12 at 12 18 07" src="https://github.com/GeoChemFoam/GeoChemFoam/assets/42167513/c8dfe515-cb1b-4bc1-b2b1-231850140e21">
+![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/fractureMesh.png)
+
 Fig. 1 Mesh for species transport in a fracture matrix system with 4 straight fractures.
 
 4.  Run the `./initCaseFlow.sh` script to initialise the flow solver with fluid properties and kozeny carmen constant for the permeability of the matrix. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
