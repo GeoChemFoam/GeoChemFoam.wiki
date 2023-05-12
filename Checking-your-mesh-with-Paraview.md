@@ -13,7 +13,7 @@ This tutorial will use the results of running the initCase.sh script in GeoChemF
 
 <img width="400" alt="Screenshot 2022-09-17 at 07 45 05" src="https://user-images.githubusercontent.com/42167513/190844334-ac72f310-cd26-4bf1-8b6b-208824a2001b.png">
 
-5. Select 'decomposed case' if your case has not been reconstructed (in the tutorials the cases have not)
+5. Select 'decomposed case' if your case has not been reconstructed (in the tutorials the cases have not been reconstructed).
 
 <img width="339" alt="Screenshot 2023-05-12 at 16 31 03" src="https://github.com/GeoChemFoam/GeoChemFoam/assets/42167513/9a49da09-c7e4-4df4-8b58-c259ee19fcb0">
 
