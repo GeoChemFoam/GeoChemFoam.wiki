@@ -6,7 +6,7 @@ In this example, we investigate species transport in a fracture-matrix system wi
 
 3. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../4StraightFractures/* $GCFOAM_RUNS/4StraightFractures/`
 
-![Estaillades Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/fractureMesh.png)
+![FractureMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/fractureMesh.png)
 
 Fig. 1 Mesh for species transport in a fracture matrix system with 4 straight fractures.
 
