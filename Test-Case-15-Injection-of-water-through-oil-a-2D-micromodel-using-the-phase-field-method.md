@@ -8,7 +8,7 @@ This test case considers multiphase flow in a 2D micromodel using a diffuse inte
 
 ![Micromodel STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelSTL.png)
 
-Figure 1: STL image and mesh outline of HM12_2_4 micromodel
+Figure 1: STL image and mesh outline of HM12_2_4 micromodel.
 
 4. Then the `./runSnappyHexMesh.sh` script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodelPF/* $GCFOAM_RUNS/micromodelPF/.`
 
@@ -26,7 +26,7 @@ Figure 3: The meshed pore space of HM12_2_4 micromodel.
 
 ![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
 
-Figure 4: Streamlines in HM12_2_4 micromodel
+Figure 4: Streamlines in HM12_2_4 micromodel.
 
 7. The script `./processSPFlow.sh` move the results of simpleFoam to the '0' folder and calculate permeability using 'processPoroPerm'.
 
