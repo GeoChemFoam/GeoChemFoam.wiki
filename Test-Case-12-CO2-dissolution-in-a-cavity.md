@@ -6,7 +6,7 @@ with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-)
 
 2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/2Dcavity`. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/` . You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-2. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2Dcavity/* $GCFOAM_RUNS/`
+2. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
 
 ![cavity Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityMesh.png)
 Fig. 1 Mesh for dissolution of a CO2 bubble in a cavity
