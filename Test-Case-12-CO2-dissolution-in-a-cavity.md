@@ -2,7 +2,7 @@ In this example, we investigate interface transfer and chemical reactions during
 grid with resolution of 100 microns. Initially, CO2 gas is trapped in the cavity and the rest is filled
 with water. The system contains 6 species (H2O, H+, OH-, CO2, CO3(2-) and HCO3-). Each species with the exception of H2O is dilute in the aqueous phase. The gas phase is pure CO2. At t=0, we inject pure water at pH=7 from the left boundary at a flow rate of 1 mL/min. In order to save on computational time, this example is done with diffusion coefficient two orders of magnitude larger than typical for species in water. The script runCase.sh runs the case for 0.5 s with a report interval of 40 microseconds.
 
-1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/`. 
+1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2DCavity/` and copy it into 'runs' `cp -r ../2DCavity/ $GCFOAM_RUNS/.`. 
 
 2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd $GCFOAM_RUNS/2Dcavity. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransferFoam/2Dcavity . You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
