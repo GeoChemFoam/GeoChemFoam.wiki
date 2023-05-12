@@ -6,13 +6,13 @@ In this test case, we calculate the Formation Factor (FF) of a Fontainebleau san
 
 3. We first need to define the domain, unpack the image and mesh it by running the `./createMesh.sh` script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is 480<sup>3</sup> voxels with resolution 5.7 microns. A 200<sup>3</sup> is selected. First a background mesh of size 100<sup>3</sup> is created (resolution 11.4 microns). The image is read and the field eps for local porosity is created by binning the higher resolution values. Then, the mesh is refined around the interface between solid and pores (maximum resolution 5.7 microns). The centers of each cell is calculated so that the value of eps for the cells that have been refined can be obtained from the higher resolution image. If more than 1 processor is used, the mesh is then decomposed. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Fontainebleau/* $GCFOAM_RUNS/Fontainebleau/.`
 
-![Fontainebleau Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Fontainebleau_Mesh.png)
+![Fontainebleau Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Fontainebleau_mesh.png)
 
 Figure 1: Mesh and local porosity field for Fontainebleau micro-CT image. 
 
 4. The `./runSmoothSolidSurface.sh` script applies a Laplace smoother to smooth the solid surface. Two parameters are defined. 'nSmooth' defines the number of times the smoother is applied and 'cSmooth' the smoothing coefficient applied (0 means no smoothing, 1 means full laplace smoothing).
 
-5. The `./initCase.sh` prepares the case for simulation. This script defines the diffusion constant Kozeny-Carman constant (1.8e12 m^(-2)). If more than one processor is used, the pressure and velocity field are decomposed on the processors.
+5. The `./initCase.sh` prepares the case for simulation. This script defines the diffusion constant (1e-6 m<sup>-<sup>2). If more than one processor is used, the pressure and velocity field are decomposed on the processors.
 
 6. The `./runCase.sh` calculates the velocity field. 'SimpleDBSFoam' is used to solve the Darcy-Stokes-Brinkman equation and calculate the streamlines based on the pressure gradient and boundary conditions defined in the 'initCaseFlow.sh' script.If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
 
