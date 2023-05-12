@@ -39,7 +39,7 @@ Figure 6: Concentration of CO2 and H+ at T=0.2s during dissolution of a CO2 bubb
 ![cavityRT0.4](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cavityRT0.4.png)
 Figure 7: Concentration of CO2 and H+ at T=0.4s during dissolution of a CO2 bubble in a cavity.
 
-8. Run the `./processTransfer.sh` script. This script calculate the phase saturation.
+8. Run the `./processRT.sh` script. This script calculate the phase saturation.
 ```
 cat sat.csv
 time sat1 sat2
