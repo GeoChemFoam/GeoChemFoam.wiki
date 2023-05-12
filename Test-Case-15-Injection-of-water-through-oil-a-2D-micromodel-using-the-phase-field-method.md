@@ -68,7 +68,7 @@ Sw krw kwo
 0.661863 0.340407 0.638144 
 0.62827 0.316294 0.715862 
 ```
-![Micromodel relative permeability](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/relPerm.png)
+![Micromodel relative permeability](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelRelPermPF.png)
 
 Figure 7: Water-oil relative permeability in HM12_2_4 micromodel (Ca~1e-3).
 
