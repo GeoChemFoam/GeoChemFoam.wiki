@@ -20,7 +20,7 @@ Figure 1: Mesh and local porosity field for Bentheimer micro-CT image (the injec
 
 Figure 2: Sreamlines for Bentheimer micro-CT image (the injection and production zones have been clipped in paraview).
 
-7. The `./processFlow.sh` script calculates the permeability using the 'processPoroPerm' utility. 
+7. The `./processFlow.sh` script moves the solution of simpleFoam to the '0' folder (ready for the heat transfer simulation) and calculates the permeability using the 'processPoroPerm' utility. 
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
