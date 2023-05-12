@@ -10,7 +10,7 @@ This test case considers multiphase flow in a 2D micromodel using a diffuse inte
 
 Figure 1: STL image and mesh outline of HM12_2_4 micromodel
 
-4. Then the `./runSnappyHexMesh.sh` script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+4. Then the `./runSnappyHexMesh.sh` script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodelPF/* $GCFOAM_RUNS/micromodelPF/.`
 
 ![Micromodel Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelMesh.png)
 
@@ -22,7 +22,7 @@ Figure 3: The meshed pore space of HM12_2_4 micromodel.
 
 5. The next step is to prepare the flow field calculation using the `./initCaseSPFlow.sh` script. A constant flow rate (3.5e-8 m3/s) and fluid viscosity (1e-6 m^2/s) are defined. If the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors.
 
-6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation. SimpleFoam is run to compute the flow in the pore space from the constant flow rate and viscosity defined in the './initCaseSPFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodel/* $GCFOAM_RUNS/micromodel/.`
+6. The `./runCaseSPFlow.sh` runs a single-phase flow simulation. SimpleFoam is run to compute the flow in the pore space from the constant flow rate and viscosity defined in the './initCaseSPFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../micromodelPF/* $GCFOAM_RUNS/micromodelPF/.`
 
 ![Micromodel velocity](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/micromodelVel.png)
 
