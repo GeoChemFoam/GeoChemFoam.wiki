@@ -1,6 +1,6 @@
 This test case considers multiphase flow in a 2D micromodel using a diffuse interface (phaseField) method. The image can be found in the $GCFOAM_IMG/raw directory with the name HM12_2_4. The domain is of size 1.8cm by 1.8 cm. The two fluids are water (density = 1000 kg/m^3, viscosity = 1 mPa.s) and oil (density = 750 kg/m^3, viscosity=1.5 mPa.s). The surface tension is set to 30 mN/m. The pore walls are set to be oil-wet with a contact angle of 45 degrees. The domain is initially filled with 25% water and 75% oil and we inject water from the left boundary with a flow rate of 3.5e-8 m3/s, which corresponds to a capillary number of ~ 10<sup>-3</sup>.
 
-1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/multiphase/diffInterFoam/micromodelPF $GCFOAM_RUNS/.`
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/multiphase/diffInterFoam/micromodel/ $GCFOAM_RUNS/.`
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/micromodelPF`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphase/diffInterFoam/micromodelPF`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
