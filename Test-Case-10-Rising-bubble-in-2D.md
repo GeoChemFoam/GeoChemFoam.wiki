@@ -14,7 +14,7 @@ Fig. 1 Mesh for dissolution of rising bubble in 2D.
 ![risingBubble Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/risingBubbleInit.png)
 Fig. 2 Initialisation for dissolution of rising bubble in 2D. 
 
-4. Run the `./runCase0.sh`. This script use interGCFoam with no gravity to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file. If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4.
+4. Run the `./runCase0.sh`. This script use interGCFoam with no gravity to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file. `tail -n 22 interGCFoam0.out` If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4.
 ![risingBubble tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/risingBubbleTail0.png)
 
 If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.sh unitl it reaches equilibrium. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../risingBubble2D/* $GCFOAM_RUNS/`
