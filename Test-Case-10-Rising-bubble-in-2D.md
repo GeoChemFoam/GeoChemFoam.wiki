@@ -2,7 +2,7 @@ In this test case, we simulate the dissolution of a rising gas bubble immersed i
 
 1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D/`
 
-2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd $GCFOAM_RUNS/risingBubble2D. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D . You will then need to copy the case in the result in the runs directory after each step for visualisation.
+2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd `$GCFOAM_RUNS/risingBubble2D`. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). cd `$GCFOAM_TUTORIALS/multiphaseTransport/interTransferFoam/risingBubble2D` . You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
 2. Run the `./createMesh.sh` script to define the domain and mesh it. If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../risingBubble2D/* $GCFOAM_RUNS/`
 
