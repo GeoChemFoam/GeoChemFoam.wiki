@@ -14,7 +14,7 @@ Figure 1: Mesh and local porosity field for Fontainebleau micro-CT image.
 
 5. The `./initCase.sh` prepares the case for simulation. This script defines the diffusion constant (1e-6 m<sup>-2</sup>/s). If more than one processor is used, then the scalar filed T is decomposed on the processors.
 
-6. The `./runCase.sh` calculates the velocity field. 'LaplacianGCFoam' is used to solve the Laplacian equation for the scalar field T based on the diffusion coefficient defined in the 'initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Fontainebleau/* $GCFOAM_RUNS/Fountainebleau/.`
+6. The `./runCase.sh` calculates the velocity field. 'LaplacianGCFoam' is used to solve the Laplacian equation for the scalar field T based on the diffusion coefficient defined in the 'initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Fontainebleau/* $GCFOAM_RUNS/Fontainebleau/.`
 
 ![Fontainebleau T](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/FontainebleauT.png)
 
