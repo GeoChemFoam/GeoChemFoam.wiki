@@ -100,12 +100,11 @@ alias tut='cd $GCFOAM_DIR/tutorials'
 
 
 
-### Tutorial 1 on Archer2 using module gcfoam
+## Tutorial 1 on Archer2 using module gcfoam
 
 This Section employs the centrally-installed version of GeoChemFoam-v5.0 via the module commands, and your own PVE.  For Tutorial 1, the following Python libraries must be available via your PVE: “matplotlib”, “scikit-image[optional]”, “numpy-stl”, and “h5py”.
 
-
-#### Configuration
+### Configuration
 
 Before running GeoChemFoam, we must first enable our environment:
 
@@ -141,19 +140,13 @@ Finally, we access the GeoChemFoam wiki at [https://github.com/GeoChemFoam/GeoCh
 ```
 cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
 ```
-
-
-
-#### Then change your directory to your copy of the tutorial 1 directory:
-
+Then change your directory to your copy of the tutorial 1 directory:
 
 ```
 cd $GCFOAM_RUNS/Ketton
 ```
 
-
-
-#### Running
+### Running
 
 Before we progress Tutorial 1, we must first understand that running jobs from the command line, e.g., simply entering the command “./createMesh.sh”, will run the createMesh script on Archer2 “Login Nodes”; however, these nodes are designed for compilation, debugging and visualisation, and should not be used for running jobs.  
 
@@ -162,7 +155,7 @@ All jobs should be run on the Compute Nodes, which are only accessed using the A
 For Tutorial 1, there are a number of jobs which are executed in serial, e.g., createMesh.sh, and there are jobs which are run in parallel, e.g., runCaseFlow.sh.  The following Archer2 examples of both a serial batch script and a parallel batch script are provided with the Tutorial in the files serial.bat and parallel.bat.
 
 
-##### Serial batch script
+### Serial batch script
 
 
 ```
@@ -196,10 +189,7 @@ source /work/y23/y23/gavingcf/myvenv/bin/activate
 #./initCaseTransport.sh
 ```
 
-
-
-##### Parallel batch script
-
+### Parallel batch script
 
 ```
 #!/bin/bash
@@ -246,10 +236,7 @@ echo -e "Run job_name in parallel on $NP processors"
 #./runCaseTransport.sh
 #./processTransport.sh
 ```
-
-
-
-##### Managing Slrum batch jobs
+## Managing Slrum batch jobs
 
 You can now submit your jobs using
 
