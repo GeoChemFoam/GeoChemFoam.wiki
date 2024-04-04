@@ -8,14 +8,6 @@ EPCC, University of Edinburgh
 
 5 February, 2024
 
-
-## Table of Contents
-
-
-[TOC]
-
-
-
 ## Introduction
 
 This document describes how to employ GeoChemFOAM on ARCHER2 using modules and how to install it yourself from scratch.
