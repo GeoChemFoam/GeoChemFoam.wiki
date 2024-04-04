@@ -7,16 +7,10 @@ This document describes how to employ GeoChemFOAM on ARCHER2 using modules and h
 
 NB In all the examples in this document and in the example batch scripts provided here and in the git repositories, take care to <strong> replace my username, <code>gavingcf</code>, with your own username, and replace my project code, <code>y23</code>, with your own project code. </strong>
 
-
 ### Logging in to Archer2
-
-
 ```
 ssh gavingcf@login.archer2.ac.uk
 ```
-
-
-
 ## Python Virtual Environment
 
 The GeoChemFoam tutorials require a number of Python libraries to be available. On Archer2, users are required to maintain their own Python library via a so-called Python Virtual Environment, or PVE.. Your PVE is created as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
@@ -28,20 +22,15 @@ source /work/y23/y23/gavingcf/myvenv/bin/activate
 python -m pip install -U pip setuptools
 python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 ```
-
-
 The first pip install line ensures both pip itself and setuptools are both up-to-date.
 
 Then, to deactivate this environment, simply type:
-
 
 ```
 deactivate
 ```
 
-
 Once installed, you must activate your PVE before use either from the command line or in a batch script, using the two commands:
-
 
 ```
 module load cray-python
