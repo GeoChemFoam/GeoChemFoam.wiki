@@ -155,7 +155,7 @@ All jobs should be run on the Compute Nodes, which are only accessed using the A
 For Tutorial 1, there are a number of jobs which are executed in serial, e.g., createMesh.sh, and there are jobs which are run in parallel, e.g., runCaseFlow.sh.  The following Archer2 examples of both a serial batch script and a parallel batch script are provided with the Tutorial in the files serial.bat and parallel.bat.
 
 
-### Serial batch script
+#### Serial batch script
 
 
 ```
@@ -236,7 +236,7 @@ echo -e "Run job_name in parallel on $NP processors"
 #./runCaseTransport.sh
 #./processTransport.sh
 ```
-## Managing Slrum batch jobs
+### Managing Slrum batch jobs
 
 You can now submit your jobs using
 
@@ -271,7 +271,7 @@ scancel <jobid>
 
 
 
-### Running Tutorial 1 using gcfoam module
+## Running Tutorial 1 using gcfoam module
 
 Here we present how to run Tutorial 01: Flow, Transport, and Permeability in a microCT image, as presented in the wiki: https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport
 
@@ -453,7 +453,7 @@ time C
 0.09 0.782178
 0.1 0.818111
 ```
-### Running Tutorial 1 as a Single Workflow
+## Running Tutorial 1 as a Single Workflow
 
 In the Tutorial 1 directly, namely Ketton, there is a folder named Archer2_workflow which contains 8 batch scripts: workflow_step_1.bat, workflow_step_2.bat, …, workflow_step_8.bat.
 
@@ -472,7 +472,7 @@ sbatch workflow_step_1.bat
 
 ```
 
-### Running other Tutorials
+## Running other Tutorials
 
 Only Tutorial 1 has been adapted to run on Archer2.  All other tutorials require to be adapted by the user.  
 
