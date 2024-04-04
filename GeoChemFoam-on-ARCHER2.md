@@ -146,14 +146,13 @@ Then change your directory to your copy of the tutorial 1 directory:
 cd $GCFOAM_RUNS/Ketton
 ```
 
-### Running
+### How to run GeoChemFoam jobs on Archer2
 
 Before we progress Tutorial 1, we must first understand that running jobs from the command line, e.g., simply entering the command “./createMesh.sh”, will run the createMesh script on Archer2 “Login Nodes”; however, these nodes are designed for compilation, debugging and visualisation, and should not be used for running jobs.  
 
 All jobs should be run on the Compute Nodes, which are only accessed using the Archer2 batch system, Slurm  
 
 For Tutorial 1, there are a number of jobs which are executed in serial, e.g., createMesh.sh, and there are jobs which are run in parallel, e.g., runCaseFlow.sh.  The following Archer2 examples of both a serial batch script and a parallel batch script are provided with the Tutorial in the files serial.bat and parallel.bat.
-
 
 #### Serial batch script
 
@@ -189,7 +188,7 @@ source /work/y23/y23/gavingcf/myvenv/bin/activate
 #./initCaseTransport.sh
 ```
 
-### Parallel batch script
+#### Parallel batch script
 
 ```
 #!/bin/bash
@@ -271,7 +270,7 @@ scancel <jobid>
 
 
 
-## Running Tutorial 1 using gcfoam module
+### Running Tutorial 1 using gcfoam module
 
 Here we present how to run Tutorial 01: Flow, Transport, and Permeability in a microCT image, as presented in the wiki: https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport
 
