@@ -452,7 +452,7 @@ time C
 0.09 0.782178
 0.1 0.818111
 ```
-## Running Tutorial 1 as a Single Workflow
+### Running Tutorial 1 as a Single Workflow
 
 In the Tutorial 1 directly, namely Ketton, there is a folder named Archer2_workflow which contains 8 batch scripts: workflow_step_1.bat, workflow_step_2.bat, …, workflow_step_8.bat.
 
@@ -471,7 +471,7 @@ sbatch workflow_step_1.bat
 
 ```
 
-## Running other Tutorials
+### Running other Tutorials
 
 Only Tutorial 1 has been adapted to run on Archer2.  All other tutorials require to be adapted by the user.  
 
@@ -499,7 +499,7 @@ This new code checks if the platform is Archer2 and, if so, launches the paralle
 
 NB, all scripts, serial or parallel, must be submitted via Archer2’s batch system, where a script akin to parallel_archer2.bat above is used to employ the parallel scripts, and serial_archer2.bat above is used to employ the serial scripts.
 
-## Installing locally from scratch
+## Installing GeoChemFoam on Archer2 from source code
 
 The Sections above describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.0. In this Section, we describe how to install GeoChemFoam-v5.0 in your /work directory and how to get it to employ the centrally-installed version of OpenFOAM.  This work is close to the bare metal and is intended for code developers.
 
@@ -507,7 +507,7 @@ The Sections above describe how to use the modules of ARCHER2 to employ the cent
 
 Usually, users will employ the install the GeoChemFoam native version install instructions found in the GeoChemFoam wiki here: https://github.com/GeoChemFoam/GeoChemFoam/wiki
 
-#### Setup default environment
+### Setup default environment
 
 As stated in the wiki, GeoChemFoam-5.0 uses the ESI OpenCFD Release OpenFOAM-v2212.  This is now loaded via modules on Archer2:
 
@@ -577,7 +577,7 @@ or simply use the alias:
 gf50
 ```
 
-#### Compilation
+### Compilation
 
 Compilation follows as per the wiki:
 
