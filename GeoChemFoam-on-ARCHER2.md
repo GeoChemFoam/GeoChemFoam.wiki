@@ -235,7 +235,7 @@ echo -e "Run job_name in parallel on $NP processors"
 #./runCaseTransport.sh
 #./processTransport.sh
 ```
-### Managing Slrum batch jobs
+### Managing Slurm batch jobs
 
 You can now submit your jobs using
 
