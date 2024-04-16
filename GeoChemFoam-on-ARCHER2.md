@@ -162,7 +162,7 @@ For Tutorial 1, there are a number of jobs which are executed in serial, e.g., c
 #SBATCH --job-name=serial_jobs
 #SBATCH --time=0:20:0
 #SBATCH --ntasks=1
-#SBATCH --account=ecseaj02
+#SBATCH --account=y23
 #SBATCH --partition=serial
 #SBATCH --qos=serial
 
@@ -199,7 +199,7 @@ source /work/y23/y23/gavingcf/myvenv/bin/activate
 #SBATCH --cpus-per-task=1
 
 # Replace [budget code] below with your budget code (e.g. t01)
-#SBATCH --account=ecseaj02
+#SBATCH --account=y23
 #SBATCH --partition=standard
 #SBATCH --qos=standard
 
@@ -503,7 +503,7 @@ NB, all scripts, serial or parallel, must be submitted via Archer2’s batch sys
 
 The Sections above describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.0. In this Section, we describe how to install GeoChemFoam-v5.0 in your /work directory and how to get it to employ the centrally-installed version of OpenFOAM.  This work is close to the bare metal and is intended for code developers.
 
-<strong> NB The following employs the project code <code>y23 </code>and the username <code>gavingcf</code>. Change all occurrences to your own project code and your own username. </strong>
+<strong> NB The following employs the project code <code>y23</code> and the username <code>gavingcf</code>. Change all occurrences to your own project code and your own username. </strong>
 
 Usually, users will employ the install the GeoChemFoam native version install instructions found in the GeoChemFoam wiki here: https://github.com/GeoChemFoam/GeoChemFoam/wiki
 
@@ -518,7 +518,7 @@ module load openfoam/com/v2212
 The wiki then instructs users to create a folder named ‘works’ in their home folder. However, on Archer2, the home folder is not visible to the “compute” nodes.  As such, we must create this ‘works’ folder in our work folder instead, specifically
 
 ```
-cd /work/ecseaja02/y23/gavingcf
+cd /work/y23/y23/gavingcf
 mkdir works
 cd works
 ```
