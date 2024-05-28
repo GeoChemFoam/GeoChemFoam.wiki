@@ -54,7 +54,7 @@ Further details regarding installing python packages on Archer2 can be found via
 
 You can either employ the centrally-installed version via the modules command, or you may install all the components yourself.
 
-Here we describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.0.
+Here we describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.1.
 
 NB in these examples please remember: <strong> replace the username, gavingcf, and project code, y23, with your own username and project code. </strong>
 
@@ -62,7 +62,7 @@ When using the module for the first time, please create a runs directory in your
 
 
 ```
-mkdir -p /work/y23/y23/gavingcf/works/GeoChemFoam-5.0/runs
+mkdir -p /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/runs
 ```
 
 
@@ -74,7 +74,7 @@ To employ the centrally-installed version, and whenever you start a new terminal
 
 ```
 module load other-software
-module load gcfoam/5.0
+module load gcfoam/5.1
 source $GCFOAM_DIR/etc/bashrc_archer2
 ```
 
@@ -83,7 +83,7 @@ For ease of use, we recommend setting the following environment variable, replac
 
 
 ```
-export GCFOAM_RUNS=/work/y23/y23/gavingcf/works/GeoChemFoam-5.0/runs
+export GCFOAM_RUNS=/work/y23/y23/gavingcf/works/GeoChemFoam-5.1/runs
 ```
 
 
@@ -102,7 +102,7 @@ alias tut='cd $GCFOAM_DIR/tutorials'
 
 ## Tutorial 1 on Archer2 using module gcfoam
 
-This Section employs the centrally-installed version of GeoChemFoam-v5.0 via the module commands, and your own PVE.  For Tutorial 1, the following Python libraries must be available via your PVE: “matplotlib”, “scikit-image[optional]”, “numpy-stl”, and “h5py”.
+This Section employs the centrally-installed version of GeoChemFoam-v5.1 via the module commands, and your own PVE.  For Tutorial 1, the following Python libraries must be available via your PVE: “matplotlib”, “scikit-image[optional]”, “numpy-stl”, and “h5py”.
 
 ### Configuration
 
@@ -110,16 +110,16 @@ Before running GeoChemFoam, we must first enable our environment:
 
 
 ```
-# enable GeoChemFoam-v5.0
+# enable GeoChemFoam-v5.1
 module load other-software
-module load gcfoam/5.0
+module load gcfoam/5.1
 source $GCFOAM_DIR/etc/bashrc_archer2
 ```
 
 Replace username, gavingcf, and project code, y23, with your own username and project code.
 
 ```
-export GCFOAM_RUNS=/work/y23/y23/gavingcf/works/GeoChemFoam-5.0/runs
+export GCFOAM_RUNS=/work/y23/y23/gavingcf/works/GeoChemFoam-5.1/runs
 
 # enable your PVE
 module load cray-python
@@ -175,7 +175,7 @@ export OMP_NUM_THREADS=1
 
 # Configure GCF
 module load other-software
-module load gcfoam/5.0
+module load gcfoam/5.1
 source $GCFOAM_DIR/etc/bashrc_archer2
 
 # Enable your PVE
@@ -211,7 +211,7 @@ export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK
 
 # Configure GCF
 module load other-software
-module load gcfoam/5.0
+module load gcfoam/5.1
 source $GCFOAM_DIR/etc/bashrc_archer2
 
 # Enable your PVE
@@ -503,7 +503,7 @@ NB, all scripts, serial or parallel, must be submitted via Archer2’s batch sys
 
 ## Installing GeoChemFoam on Archer2 from source code
 
-The Sections above describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.0. In this Section, we describe how to install GeoChemFoam-v5.0 in your /work directory and how to get it to employ the centrally-installed version of OpenFOAM.  This work is close to the bare metal and is intended for code developers.
+The Sections above describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.1. In this Section, we describe how to install GeoChemFoam-v5.1 in your /work directory and how to get it to employ the centrally-installed version of OpenFOAM.  This work is close to the bare metal and is intended for code developers.
 
 <strong> NB The following employs the project code <code>y23</code> and the username <code>gavingcf</code>. Change all occurrences to your own project code and your own username. </strong>
 
@@ -511,7 +511,7 @@ Usually, users will employ the install the GeoChemFoam native version install in
 
 ### Setup default environment
 
-As stated in the wiki, GeoChemFoam-5.0 uses the ESI OpenCFD Release OpenFOAM-v2212.  This is now loaded via modules on Archer2:
+As stated in the wiki, GeoChemFoam-5.1 uses the ESI OpenCFD Release OpenFOAM-v2212.  This is now loaded via modules on Archer2:
 
 ```
 module load openfoam/com/v2212
@@ -527,7 +527,7 @@ cd works
 As per the wiki, we now clone GeoChemFoam
 
 ```
-git clone https://github.com/GeoChemFoam/GeoChemFoam-5.0
+git clone https://github.com/GeoChemFoam/GeoChemFoam-5.1
 ```
 
 The next stage is to set-up the GeoChemFoam’s own bashrc script, which is located in its ‘etc’ directory. The wiki informs us to change lines #13 and #14. For Archer2, we change these two lines from
@@ -547,30 +547,30 @@ source $FOAM_INSTALL_DIR/etc/bashrc
 For Archer2, we also need to change one further line, namely line #4, from
 
 ```
-GCFOAM_DIR=$HOME/works/GeoChemFoam-5.0
+GCFOAM_DIR=$HOME/works/GeoChemFoam-5.1
 ```
 to read
 
 ```
-GCFOAM_DIR=/work/y23/y23/gavingcf/works/GeoChemFoam-5.0
+GCFOAM_DIR=/work/y23/y23/gavingcf/works/GeoChemFoam-5.1
 ```
 
 The wiki suggests to create an alias for gf50 using
 
 ```
-echo "alias gf50='source $HOME/works/GeoChemFoam-5.0/etc/bashrc'" >> $HOME/.bashrc
+echo "alias gf50='source $HOME/works/GeoChemFoam-5.1/etc/bashrc'" >> $HOME/.bashrc
 ```
 
 However, for our Archer2 installation, this reads
 
 ```
-echo "alias gf50='source /work/y23/y23/gavingcf/works/GeoChemFoam-5.0/etc/bashrc'" >> $HOME/.bashrc
+echo "alias gf50='source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc'" >> $HOME/.bashrc
 ```
 
 NB whenever you start a new terminal window, you must run either
 
 ```
-source /work/y23/y23/gavingcf/works/GeoChemFoam-5.0/etc/bashrc
+source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc
 ```
 
 or simply use the alias:
@@ -610,7 +610,7 @@ For all the example batch scripts, simply locate the lines
 ```
 # Configure GCF using Archer2 module
 module load other-software
-module load gcfoam/5.0
+module load gcfoam/5.1
 source $GCFOAM_DIR/etc/bashrc_archer2
 ```
 
@@ -619,7 +619,7 @@ and replace these lines with the following:
 ```
 # Configure GCF using own installation
 module load openfoam/com/v2212
-source /work/y23/y23/gavingcf/works/GeoChemFoam-5.0/etc/bashrc
+source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc
 ```
 
 <strong> NB replace y23 with your project code, and gavingcf with your username. </strong>
