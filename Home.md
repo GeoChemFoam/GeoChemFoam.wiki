@@ -19,7 +19,7 @@
 ### * [Tutorial 12: CO2 dissolution in a cavity](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-12-CO2-dissolution-in-a-cavity)
 ### * [Tutorial 13: Species transport in fracture/matrix system](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-13-Species-transport-in-fractrure-matrix-system-with-4-straight-fractures)
 ### * [Tutorial 14: Calculation of formation factor in Fontainebleau sandstone](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-14-Calculation-of-Formation-Factor-in-a-micro-CT-image-of-Fontainebleau-sandstone)
-### * [Tutorial 15: Injection of oil and water through a 2D micromodel using phase-field](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-15--Injection-of-water-through-oil-a-2D-micromodel-using-the-phase-field-method)
+### * [Tutorial 15: Injection of oil and water through a 2D micromodel using phase-field](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-15-Injection-of-water-through-oil-a-2D-micromodel-using-the-phase-field-method)
 ### * [Tutorial 16: Calculating dispersion coefficients in Kelvin Cells](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-case-16:-Dispersion-in-Kelvin-Cell)
 ### * [Solving permeability on an open access binary image](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Solving-permeability-on-an-open-access-binary-image)
 ## GeoChemFoam on ARCHER2
