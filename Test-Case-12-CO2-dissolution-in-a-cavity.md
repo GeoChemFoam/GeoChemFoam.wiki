@@ -17,7 +17,6 @@ Fig. 1 Mesh for dissolution of a CO2 bubble in a cavity.
 Fig. 2 Initialisation for dissolution of a CO2 bubble in a cavity.
 
 4. Run the `./runCase0.sh`. This script uses interGCFoam to set the bubble to capillary equilibrium. To check if the bubble is at equilibrium, look up the end of the interGCFoam0.out file `tail -n 22 interGCFoam0.out`. If the bubble is at capillary equilibrium, the last pc Initial Residual will be lower than 1e-4.
-![cavity tail](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/cacvityTail0.png)
 
 If the bubble is not at equilibrium, increase the TotalTime and re-run runCase0.sh until it reaches equilibrium. If you are using Docker, you need to copy the results to the runs folder to visualise them. `cp -r ../2DCavity/* $GCFOAM_RUNS/2DCavity/`
 
