@@ -8,7 +8,7 @@ In this test case, dispersionFoam is used to calculate the dispersion coefficien
 
 ![Kelvin Mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/KelvinCellMesh.png)
 
-4. The `./initCaseFlow.sh` prepares the case for flow simultation. This script defines the pressure gradient (PGRAD=0.0050994 Pa/m) and the fluid viscosity (Visc=1e-6 m^2/s). The permeability of each computational cell is calculated using the Kozeny-Carman model, with constant fitted so that the permeability in the porous foam is 7.6e-15 m<sup>2<\sup>. If more than one processor is used, the pressure and velocity field are decomposed on the processors.
+4. The `./initCaseFlow.sh` prepares the case for flow simultation. This script defines the pressure gradient (PGRAD=0.0050994 Pa/m) and the fluid viscosity (Visc=1e-6 m^2/s). The permeability of each computational cell is calculated using the Kozeny-Carman model, with constant fitted so that the permeability in the porous foam is 7.6e-15 m<sup>2</sup>. If more than one processor is used, the pressure and velocity field are decomposed on the processors.
 
 4. The `./runCaseFlow.sh` calculates the velocity field. 'SimpleDBSFoam' is used to solve the Darcy-Stokes-Brinkman equation and calculate the streamlines based on the pressure gradient and boundary conditions defined in the 'initCaseFlow.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../KelvinCell/* $GCFOAM_RUNS/KelvinCell/.`
 
