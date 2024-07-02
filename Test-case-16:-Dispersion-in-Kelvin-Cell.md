@@ -23,7 +23,7 @@ time poro perm Lpore Re UD
 ```
 6. The `./initCaseDispersion.sh` script is then used to prepare for dispersion calculation. The dispersion coefficient are calculated using a model defined in the script which is a function of the local Peclet number. The dispersion coefficient is defined as an order 2 tensor defined for each computational cell and written in a 0/D field.
 7. The  `./runCaseDispersion.sh` solve the closure problem to calculate the closure variable B using the dispersionFoam solver.
-8. The `./processDispersion.sh` calculate the effective dispersivity tensor and write it in the 'disp.csv' file.
+8. The `./processDispersion.sh` calculate the effective dispersivity tensor and write it in the 'disp.csv' file. `cp -r ../KelvinCell/* $GCFOAM_RUNS/KelvinCell/.` to visualise the results in Paraview. 
 ```
 cat disp.csv
 time Dxx Dxy Dxz Dyx Dyy Dyz Dzx Dzy Dzz
