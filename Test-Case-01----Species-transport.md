@@ -43,7 +43,7 @@ Figure 4: Evolution of species concentration map in a Ketton micro-CT image
 10 Finally, the concentrations are processed using the `./processTransport.sh` script
 
 ```
-cat A_conc.csv B_conc.csv
+cat A_Conc.csv B_Conc.csv
 time C
 0 0
 0.01 0.274137
