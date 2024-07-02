@@ -20,7 +20,7 @@ If you are using docker you must first copy the run into your mounted docker dir
 
 5. Run `./initCaseTPFlow.sh` to initialise the two-phase flow simulation by defining the injection velocity
 
-7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s then view it in paraview. If you are using docker you must first copy the run into your mounted docker directory `cp -r $GCFOAM_TUTORIALS/multiphase/interOSFoam/BubbleChannelCa10-5/ $GCFOAM_RUNS/`.
+7. Run `./runCaseTPFlow.sh` to run the simulation until T=0.01 s then view it in paraview. If you are using docker you must first copy the run into your mounted docker directory `p -r ../BubbleChannelCa10-5/* $GCFOAM_RUNS/BubbleChannelCa10-5/.`.
 
 ![Bubble gif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/Bubble.gif)  
 
