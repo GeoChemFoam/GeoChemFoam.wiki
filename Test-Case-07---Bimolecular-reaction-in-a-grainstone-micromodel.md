@@ -35,7 +35,7 @@ introduce from the left boundary the species B with concentration c0 and constan
 
 Figure 4: Evolution of concentration of AB during Bimolecular reaction in a 2D micromodel.
 
-9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, written in 'A conc.csv', 'B conc.csv' and 'AB conc.csv', and plot them on a graph (e.g., using MatLab).
+9. Finally, run the `./processReactiveTransport.sh` script to calculate the average concentration in the domain, `cat A_Conc.csv B_Conc.csv AB_Conc.csv`, and plot them on a graph (e.g., using MatLab).
 
 ![Bimolecular](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BimoCon.png)
 
