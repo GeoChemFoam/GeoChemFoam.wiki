@@ -16,7 +16,7 @@ Fig 1. Mesh for channel multiphase transport. The paraview filter 'Reflect' was 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channel0.png)
 Fig 2. Initial phase saturation for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
-4. Run the case with `./runCase.sh.` If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
+4. Run the case with `./runCase.sh`. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channelC.png)
 Fig 3. Species concentration at t=0.0025 s for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
