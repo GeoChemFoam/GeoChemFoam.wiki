@@ -21,9 +21,9 @@ cat poroPerm.csv
 time poro perm Lpore Re UD
 0 0.877385 6.90425e-09 0.000250904 0.0100682 3.52075e-5
 ```
-6. The `./initCaseDispersion.sh` script is then used to prepare for dispersion calculation. The dispersion coefficient are calculated using a model defined in the script which is a function of the local Peclet number. The dispersion coefficient is defined as an order 2 tensor defined for each computational cell and written in a 0/D field
-7. The  `./runCaseDispersion.sh` solve the closure problem to calculate the closure variable B using the dispersionFoam solver
-8. The `./processDispersion` calculate the effective dispersivity tensor and write it in the `disp.csv` file
+6. The `./initCaseDispersion.sh` script is then used to prepare for dispersion calculation. The dispersion coefficient are calculated using a model defined in the script which is a function of the local Peclet number. The dispersion coefficient is defined as an order 2 tensor defined for each computational cell and written in a 0/D field.
+7. The  `./runCaseDispersion.sh` solve the closure problem to calculate the closure variable B using the dispersionFoam solver.
+8. The `./processDispersion.sh` calculate the effective dispersivity tensor and write it in the 'disp.csv' file.
 ```
 cat disp.csv
 time Dxx Dxy Dxz Dyx Dyy Dyz Dzx Dzy Dzz
