@@ -2,7 +2,7 @@ This tutorial will use the results of running the initCase.sh script in GeoChemF
 
 1. Download, install, and open [Paraview](https://www.paraview.org). 
 
-2. Run the tutorial 1 createMesh.sh script and copy the results into a local directory by following steps 1-3 in Tutorial 1. 
+2. Run the tutorial 1 createMesh.sh and runSnappyHexMesh.sh scripts and copy the results into a local directory by following steps 1-4 in Tutorial 1. 
 
 3. Load the results into Paraview by dragging the Paraview_loader.foam file from your results directory into Paraview.
 
