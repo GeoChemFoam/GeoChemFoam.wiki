@@ -1,4 +1,4 @@
-In this tutorial we are going to solve permeability with water as the fluid using the on a segmented image downloaded from the digital rocks portal. 
+In this tutorial we are going to solve permeability using the flow solver in Tutorial 1 with water as the fluid using the on a segmented image downloaded from the digital rocks portal. 
 
 1. Download [this image](https://www.digitalrocksportal.org/projects/317/origin_data/1360/) from the digital rocks portal. Note down the resolution. In this case the resolution is 2.25 microns as stated in the image information on the digital rocks portal. Also note down the dimensions of the image. In this case the dimensions are 1000 x 1000 x 1000 voxels as written on the digital rocks portal.
 
