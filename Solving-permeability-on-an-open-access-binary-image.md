@@ -16,7 +16,7 @@ In this tutorial we are going to solve permeability with water as the fluid usin
 
 6. Compress the image into .tar.gz using the command `tar -czf Bentheimer_2d25um_binary.raw.tar.gz Bentheimer_2d25um_binary.raw`. Then copy the tarball into the $GCFOAM_IMG/raw/ directory. `cp Bentheimer_2d25um_binary.raw.tar.gz $GCFOAM_IMG/raw/`
 
-7. Navigate to the tutorial 1 directory. `cd $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton` and open the initCase.sh script `vi initCase.sh`. Here there are several values that we need to change: the image name, dimensions, resolution, and value of the pores and grains. 
+7. Navigate to the tutorial 1 directory. `cd $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton` and open the createMesh.sh script `vi createMesh.sh`. Here there are several values that we need to change: the image name, dimensions, resolution, and value of the pores and grains. 
 
 <img width="512" alt="Screenshot 2022-09-18 at 08 47 43" src="https://user-images.githubusercontent.com/42167513/190891520-845100fe-269e-4428-9809-144232310166.png">
 
@@ -24,7 +24,7 @@ In this tutorial we are going to solve permeability with water as the fluid usin
 
 <img width="551" alt="Screenshot 2022-09-18 at 08 50 39" src="https://user-images.githubusercontent.com/42167513/190891779-92a693f4-234b-4e0b-9f30-17b04f7a3ff5.png">
 
-9. Run `./initCase.sh` to initialise the image mesh. If it ran the output should be: 
+9. Run `./createMesh.sh` to initialise the image mesh. If it ran the output should be: 
 <img width="874" alt="Screenshot 2022-09-18 at 08 54 57" src="https://user-images.githubusercontent.com/42167513/190891831-7f0cbbfa-ee0d-4209-9e87-b9c05e2d4e3d.png">
 
 10. Make a new directory for these simulations in your runs folder `mkdir $GCFOAM_RUNS/Bentheimer/` and then copy in your results  `cp -r ../Ketton/* $GCFOAM_RUNS/Bentheimer/` and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is incorrect or incomplete, the flow will also be incorrect. 
