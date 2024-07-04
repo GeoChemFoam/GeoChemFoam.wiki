@@ -24,7 +24,7 @@ In this tutorial we are going to solve permeability using the flow solver in Tut
 
 <img width="551" alt="Screenshot 2022-09-18 at 08 50 39" src="https://user-images.githubusercontent.com/42167513/190891779-92a693f4-234b-4e0b-9f30-17b04f7a3ff5.png">
 
-9. Run `./createMesh.sh` the `./runSnappyHexMesh.sh` scripts to initialise the image mesh. 
+9. Run `./createMesh.sh` followed by the `./runSnappyHexMesh.sh` scripts to initialise the image mesh. 
 
 10. Make a new directory for these simulations in your runs folder `mkdir $GCFOAM_RUNS/Bentheimer/` and then copy in your results  `cp -r ../Ketton/* $GCFOAM_RUNS/Bentheimer/` and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is incorrect or incomplete, the flow will also be incorrect. 
 
@@ -32,7 +32,7 @@ In this tutorial we are going to solve permeability using the flow solver in Tut
 
 11. Open the initCaseFlow.sh script `vi initCaseFlow.sh`. Here we need to change the viscosity value to that of water. Press `i` to go into insertion mode and edit the Visc value to 1e-6. Then press esc to leave insert mode and `:wq` enter to save the changes and quit the editor. 
 
-12. Run `./initCaseFlow.sh` and `./runCaseFlow.sh` to compute the flow fields and permeability. 
+12. Run `./initCaseFlow.sh` followed by the `./runCaseFlow.sh` to compute the flow fields and permeability. 
 
 13. Check that the flow solver has converged. `tail simpleFoamFlow.out`. In my case, it converged in 373 iterations. 
 
