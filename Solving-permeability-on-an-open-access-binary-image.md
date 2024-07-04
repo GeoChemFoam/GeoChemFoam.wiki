@@ -24,16 +24,16 @@ In this tutorial we are going to solve permeability using the flow solver in Tut
 
 <img width="551" alt="Screenshot 2022-09-18 at 08 50 39" src="https://user-images.githubusercontent.com/42167513/190891779-92a693f4-234b-4e0b-9f30-17b04f7a3ff5.png">
 
-9. Run `./createMesh.sh` to initialise the image mesh. If it ran the output should be: 
+9. Run `./createMesh.sh` the `./runSnappyHexMesh.sh` scripts to initialise the image mesh. If it ran the output should be: 
 <img width="874" alt="Screenshot 2022-09-18 at 08 54 57" src="https://user-images.githubusercontent.com/42167513/190891831-7f0cbbfa-ee0d-4209-9e87-b9c05e2d4e3d.png">
 
 10. Make a new directory for these simulations in your runs folder `mkdir $GCFOAM_RUNS/Bentheimer/` and then copy in your results  `cp -r ../Ketton/* $GCFOAM_RUNS/Bentheimer/` and [open them in Paraview](https://github.com/GeoChemFoam/GeoChemFoam/wiki/Checking-your-mesh-with-Paraview). Do not skip this step! If the mesh is incorrect or incomplete, the flow will also be incorrect. 
 
 <img width="1246" alt="Screenshot 2022-09-18 at 09 06 07" src="https://user-images.githubusercontent.com/42167513/190892250-4cb0d4ce-eb9a-47c7-a568-998ef61f9608.png">
 
-11. Open the runCaseFlow.sh script `vi runCaseFlow.sh`. Here we need to change the viscosity value to that of water. Press `i` to go into insertion mode and edit the Visc value to 1e-6. Then press esc to leave insert mode and `:wq` enter to save the changes and quit the editor. 
+11. Open the initCaseFlow.sh script `vi initCaseFlow.sh`. Here we need to change the viscosity value to that of water. Press `i` to go into insertion mode and edit the Visc value to 1e-6. Then press esc to leave insert mode and `:wq` enter to save the changes and quit the editor. 
 
-12. Run `./runCaseFlow.sh` to compute the flow fields and permeability. 
+12. Run `./initCaseFlow.sh` and `./runCaseFlow.sh` to compute the flow fields and permeability. 
 
 <img width="869" alt="Screenshot 2022-09-18 at 09 17 07" src="https://user-images.githubusercontent.com/42167513/190892656-9ca1a64a-3678-4926-acf8-2da563da92bf.png">
 
@@ -41,13 +41,13 @@ In this tutorial we are going to solve permeability using the flow solver in Tut
 
 <img width="854" alt="Screenshot 2022-09-18 at 09 16 53" src="https://user-images.githubusercontent.com/42167513/190892649-12bf499e-d2ea-4810-80a8-fd9e4c4cdb53.png">
 
-14. Look at the poroPerm.csv results file `cat poroPerm.csv`. Note that the reynolds number is great than 1. This means that the permeability results are invalid! To fix this we must decrease the pressure drop and rerun the flow. 
+14. Run the `./processFlow.sh` script. Then look at the poroPerm.csv results file `cat poroPerm.csv`. Note that the reynolds number is great than 1. This means that the permeability results are invalid! To fix this we must decrease the pressure drop and rerun the flow. 
 
 <img width="814" alt="Screenshot 2022-09-18 at 09 19 11" src="https://user-images.githubusercontent.com/42167513/190892727-79fe35d4-7eed-4fe6-95eb-ce742f6becbc.png">
 
 15. First delete the flow results `./deleteFlow.sh`.
 
-16. Edit runCaseFlow.sh and change the deltaP to a lower value. I have chose 0.1. 
+16. Edit initCaseFlow.sh and change the deltaP to a lower value. I have chose 0.1. 
 
 17. Check that the flow solver has converged `tail simpleFoamFlow.out` and look at the poroPerm file `cat poroPerm.csv`. In this case the flow solver converged in 194 iterations and the Reynolds number is much less than 1. These permeability results are valid. 
 
