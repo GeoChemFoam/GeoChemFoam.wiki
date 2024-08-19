@@ -4,7 +4,7 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 
 # Prerequisite:
 
-GeoChemFoam-5.0 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatible with the previous versions OpenFoam-V2206, OpenFoam-v2112 and OpenFoam-v2106. Compatibility with earlier versions hasn't been tested. Installation instruction can be obtained at:
+GeoChemFoam-5.1 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatible with the previous versions OpenFoam-V2206, OpenFoam-v2112 and OpenFoam-v2106. Compatibility with earlier versions hasn't been tested. Installation instruction can be obtained at:
 
 https://www.openfoam.com
 
@@ -18,7 +18,7 @@ Create a directory in your home folder named 'works':
 
 # Clone GeoChemFoam:
 
-`git clone https://github.com/GeoChemFoam/GeoChemFoam-5.0`
+`git clone https://github.com/GeoChemFoam/GeoChemFoam-5.1`
 
 # Set-up the bashrc script:
 
@@ -30,9 +30,9 @@ The bashrc file gives the path to the openfoam directory, as well as a few alias
 
 `echo "alias gf50='source $HOME/works/GeoChemFoam-5.0/etc/bashrc'" >> $HOME/.bashrc`
 
-This line means that whenever you start a new terminal window or tab, you should run the alias command associated to GeoChemFoam-5.0. In other words, whenever you start a new terminal, you should run:
+This line means that whenever you start a new terminal window or tab, you should run the alias command associated to GeoChemFoam-5.1. In other words, whenever you start a new terminal, you should run:
 
-`gf50`
+`gf51`
 
 # Compiling:
 
