@@ -28,7 +28,7 @@ The bashrc file gives the path to the openfoam directory, as well as a few alias
 
 # Create an alias
 
-`echo "alias gf50='source $HOME/works/GeoChemFoam-5.0/etc/bashrc'" >> $HOME/.bashrc`
+`echo "alias gf51='source $HOME/works/GeoChemFoam-5.1/etc/bashrc'" >> $HOME/.bashrc`
 
 This line means that whenever you start a new terminal window or tab, you should run the alias command associated to GeoChemFoam-5.1. In other words, whenever you start a new terminal, you should run:
 
