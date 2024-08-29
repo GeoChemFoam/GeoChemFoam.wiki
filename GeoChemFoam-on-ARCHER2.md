@@ -152,7 +152,7 @@ Before we progress Tutorial 1, we must first understand that running jobs from t
 
 All jobs should be run on the Compute Nodes, which are only accessed using the Archer2 batch system, Slurm  
 
-For Tutorial 1, there are a number of jobs which are executed in serial, e.g., createMesh.sh, and there are jobs which are run in parallel, e.g., runCaseFlow.sh.  The following Archer2 examples of both a serial batch script and a parallel batch script are provided with the Tutorial in the files serial.bat and parallel.bat.
+For Tutorial 1, there are a number of jobs which are executed in serial, e.g., createMesh.sh, and there are jobs which are run in parallel, e.g., runCaseFlow.sh.  The following Archer2 examples of both a serial batch script and a parallel batch script are provided with the Tutorial in the files serial_archer2.bat and parallel_archer2.bat.
 
 #### Serial batch script
 
@@ -243,7 +243,7 @@ You can now submit your jobs using
 
 
 ```
-sbatch serial.bat
+sbatch serial_archer2.bat
 ```
 
 
@@ -251,7 +251,7 @@ or
 
 
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 
 
@@ -296,7 +296,7 @@ Follow the instructions in the wiki for the ‘Native version’. (The Docker in
 
 * We first need to define the domain, unpack the image and create a mesh, and this is done using createMesh.sh. 
 
-To run this on Archer2, edit the example serial batch script, namely serial.bat, and ensure the createMesh.sh line is the only script file to run, i.e., the last four lines should read as follows.
+To run this on Archer2, edit the example serial batch script, namely serial_archer2.bat, and ensure the createMesh.sh line is the only script file to run, i.e., the last four lines should read as follows.
 
 ```
 # Choose just one of the following serial scripts
@@ -306,13 +306,13 @@ To run this on Archer2, edit the example serial batch script, namely serial.bat,
 ```
 Save then submit this script by using
 ```
-sbatch serial.bat
+sbatch serial_archer2.bat
 ```
 The file createMesh.sh is a shell script that runs various OpenFOAM and Python modules to create/prepare the input image and create a cartesian block mesh of the domain in order to run snappyHexMesh in parallel. For more scientific details, please visit the wiki.
 
 * A mesh of the pore-space is then extracted using the parallel ./runSnappyHexMesh.sh script.
 
-To run this on Archer2, edit the example parallel batch script, namely parallel.bat, and ensure the runSnappyHexMesh.sh line is the only script file to run, i.e., the last fix lines should read as follows.
+To run this on Archer2, edit the example parallel batch script, namely parallel_archer2.bat, and ensure the runSnappyHexMesh.sh line is the only script file to run, i.e., the last fix lines should read as follows.
 ```
 # Choose just one of the following parallel scripts.
 ./runSnappyHexMesh.sh
@@ -323,13 +323,13 @@ To run this on Archer2, edit the example parallel batch script, namely parallel.
 ```
 Save then submit this script by using
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 Note, the wiki recommends employing paraview to check your mesh; however, paraview is not supported at this time.
 
 * The next step is to prepare the flow field calculation using the ./initCaseFlow.sh script. As the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
 
-To run this on Archer2, edit the example serial batch script, namely serial.bat, and ensure the initCaseFlow.sh line is the only script file to run, i.e., the last four lines should read as follows.
+To run this on Archer2, edit the example serial batch script, namely serial_archer2.bat, and ensure the initCaseFlow.sh line is the only script file to run, i.e., the last four lines should read as follows.
 ```
 # Choose just one of the following serial scripts
 #./createMesh.sh
@@ -338,12 +338,12 @@ To run this on Archer2, edit the example serial batch script, namely serial.bat,
 ```
 Then submit this script by using
 ```
-sbatch serial.bat
+sbatch serial_archer2.bat
 ```
 
 * Calculate the flow field in the X direction from left to right using the runCaseFlow.sh script: ./runCaseFlow.sh. Simple foam is run to compute the flow in the pore space from the pressure drop defined in the initCaseFlow.sh script.
 
-To run this on Archer2, edit the example parallel batch script, namely parallel.bat, and ensure the runCaseFlow.sh line is the only script file to run, i.e., the last fix lines should read as follows.
+To run this on Archer2, edit the example parallel batch script, namely parallel_archer2.bat, and ensure the runCaseFlow.sh line is the only script file to run, i.e., the last fix lines should read as follows.
 
 ```
 # Choose just one of the following parallel scripts.
@@ -355,11 +355,11 @@ To run this on Archer2, edit the example parallel batch script, namely parallel.
 ```
 Save then submit this script by using
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 * The script ./processFlow.sh moves the results of simpleFoam to the '0' folder and calculates the permeability using 'processPoroPerm'.
 
-To run this on Archer2, edit the example parallel batch script, namely parallel.bat, and ensure the processFlow.sh line is the only script file to run, i.e., the last fix lines should read as follows.
+To run this on Archer2, edit the example parallel batch script, namely parallel_archer2.bat, and ensure the processFlow.sh line is the only script file to run, i.e., the last fix lines should read as follows.
 
 ```
 # Choose just one of the following parallel scripts.
@@ -372,12 +372,12 @@ To run this on Archer2, edit the example parallel batch script, namely parallel.
 Save then submit this script by using
 
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 
 * The ./initCaseTransport.sh script is then run to prepare the case to run species transport. The initial concentration field for each species is created and decomposed in the processors as the mesh was created in parallel.
 
-To run this on Archer2, edit the example serial batch script, namely serial.bat, and ensure the initCaseTransport.sh line is the only script file to run, i.e., the last four lines should read as follows.
+To run this on Archer2, edit the example serial batch script, namely serial_archer2.bat, and ensure the initCaseTransport.sh line is the only script file to run, i.e., the last four lines should read as follows.
 
 ```
 # Choose just one of the following serial scripts
@@ -387,12 +387,12 @@ To run this on Archer2, edit the example serial batch script, namely serial.bat,
 ```
 Save then submit this script by using
 ```
-sbatch serial.bat
+sbatch serial_archer2.bat
 ```
 
 * Calculate the transport using the runCaseTransport.sh script: ./runCaseTransport.sh. The script uses the 'multiSpeciesTransportFoam' solver.
 
-To run this on Archer2, edit the example parallel batch script, namely parallel.bat, and ensure the runCaseTransport.sh line is the only script file to run, i.e., the last fix lines should read as follows.
+To run this on Archer2, edit the example parallel batch script, namely parallel_archer2.bat, and ensure the runCaseTransport.sh line is the only script file to run, i.e., the last fix lines should read as follows.
 
 ```
 # Choose just one of the following parallel scripts.
@@ -406,11 +406,11 @@ To run this on Archer2, edit the example parallel batch script, namely parallel.
 Save then submit this script by using
 
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 * Finally, the concentrations are processed using the ./processTransport.sh script
 
-To run this on Archer2, edit the example parallel batch script, namely parallel.bat, and ensure the `processTransport`.sh line is the only script file to run, i.e., the last fix lines should read as follows.
+To run this on Archer2, edit the example parallel batch script, namely parallel_archer2.bat, and ensure the `processTransport`.sh line is the only script file to run, i.e., the last fix lines should read as follows.
 
 ```
 # Choose just one of the following parallel scripts.
@@ -423,7 +423,7 @@ To run this on Archer2, edit the example parallel batch script, namely parallel.
 Save then submit this script by using
 
 ```
-sbatch parallel.bat
+sbatch parallel_archer2.bat
 ```
 
 * Check for correctness
