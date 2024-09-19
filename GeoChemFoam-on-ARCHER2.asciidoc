@@ -627,6 +627,9 @@ source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc
 Once complete, simply follow the instructions above for  “Running Tutorial 1 using gcfoam module”, “Running Tutorial 1 as a Single Workflow” and “Running other Tutorials”
 
 ## Running Paraview on Archer2 
+
+You must include your private ssh key to your ~/.ssh directory on Archer2.
+
 Launch a local terminal and log into your archer2 account. On this archer2 terminal, type
 ```
 srun --nodes=1 --exclusive --time=00:20:00 --partition=standard --qos=short --account=ecseaj02 --pty /bin/bash
@@ -649,8 +652,6 @@ Now launch a second local terminal and log into archer2, and on this new arhcer2
 ```
 ssh -L 11111:nid001023:11111 gavingcf@login.archer2.ac.uk 
 ```
-
-NB You must include your private ssh key to your ~/.ssh directory on Archer2
 
 Then first window reports something similar to the following
 ```
