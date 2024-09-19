@@ -6,6 +6,7 @@ This document describes how to employ GeoChemFOAM on ARCHER2 using modules and h
 NB In all the examples in this document and in the example batch scripts provided here and in the git repositories, take care to <strong> replace my username, <code>gavingcf</code>, with your own username, and replace my project code, <code>y23</code>, with your own project code. </strong>
 
 ### Logging in to Archer2
+
 ```
 ssh gavingcf@login.archer2.ac.uk
 ```
@@ -238,6 +239,7 @@ echo -e "Run job_name in parallel on $NP $PLATFORM processors"
 #./runCaseTransport.sh
 #./processTransport.sh
 ```
+
 ### Managing Slurm batch jobs
 
 You can now submit your jobs using
@@ -272,8 +274,7 @@ scancel <jobid>
 ```
 
 
-
-### Running Tutorial 1 using gcfoam module
+## Running Tutorial 1 using gcfoam module
 
 Here we present how to run Tutorial 01: Flow, Transport, and Permeability in a microCT image, as presented in the wiki: https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport
 
@@ -455,6 +456,7 @@ time C
 0.09 0.782178
 0.1 0.818111
 ```
+
 ### Running Tutorial 1 as a Single Workflow
 
 In the Tutorial 1 directly, namely Ketton, there is a folder named Archer2_workflow which contains 8 batch scripts: workflow_step_1.bat, workflow_step_2.bat, …, workflow_step_8.bat.
