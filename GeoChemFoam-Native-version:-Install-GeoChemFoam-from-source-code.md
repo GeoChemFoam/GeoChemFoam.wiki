@@ -49,3 +49,21 @@ To check that the code has correctly compiled, one can run the checkInstall comm
 If the code has compiled correctly, the final line should be:
 
 `Installation successful`
+
+# Python for tutorial scripts:
+
+If you are planning on running the tutorials, python is required. We recommend downloading and installing the latest version of anaconda (https://www.anaconda.com) for your system then:
+
+`conda create --name gcfoam python=3.12`
+
+`conda init`
+
+close and reopen your terminal/cmd
+
+`conda activate gcfoam`
+
+`pip install -r requirements.txt`
+
+The requirements.txt file can be downloaded from https://github.com/GeoChemFoam/GeoChemFoam. 
+
+
