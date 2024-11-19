@@ -327,7 +327,7 @@ Save then submit this script by using
 ```
 sbatch parallel_archer2.bat
 ```
-Note, the wiki recommends employing paraview to check your mesh; however, paraview is not supported at this time.
+Note, the wiki recommends employing paraview to check your mesh. Instructions on how to run paraview on Archer2 can be found at the bottom of this wiki page.
 
 * The next step is to prepare the flow field calculation using the ./initCaseFlow.sh script. As the mesh was created in parallel, the mesh is reconstructed and the velocity and pressure fields are decomposed on the processors. 
 
