@@ -661,7 +661,8 @@ Now launch a second local terminal and log into Archer2, and on this new Arhcer2
 ```
 ssh -L 11111:nid001023:11111 gavingcf@login.archer2.ac.uk 
 ```
-You can then Connect from your local client to the pvserver on Archer2 using the following connection settings:
+
+Now, on your local client ParaView, click "File" then "Connect..." to connect to the pvserver on Archer2 using the following connection settings:
 
 Name:           archer2 
 Server Type:    Client/Server 
@@ -684,4 +685,6 @@ Accepting connection(s): nid001023:11111
 ```
 
 ### Example Usage: view wireframe of decomposition using Paraview
-File -> Open -> Paraview_Loader.foam -> Change “Case Type” from “Reconstructed Case” to “Decomposed Case”, and then change “Surface” to “Outline”.
+
+File -> Open -> Paraview_Loader.foam (ignore "empty file" warning)-> Change “Case Type” from “Reconstructed Case” to “Decomposed Case”, and then change “Surface” to “Outline”.
+
