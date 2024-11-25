@@ -631,18 +631,24 @@ Once complete, simply follow the instructions above for  “Running Tutorial 1 u
 
 ## Running Paraview on Archer2 
 
-You must include your private ssh key to your ~/.ssh directory on Archer2.
+ParaView is a data visualisation and analysis package, and is installed on Archer2 so the visualisation libraries and applications can be used to post-process simulation data. The ParaView server (pvserver), batch application (pvbatch), and the Python interface (pvpython) are all available. Users are able to run the server on the compute nodes and connect to a local ParaView client running on their own computer.
 
-Launch a local terminal and log into your archer2 account. On this archer2 terminal, type
+You should connect to pvserver from a local ParaView client running on your own computer, ensuring the version of ParaView you have installed locally is the same as the one on Archer2, version 5.10.1.
+
+Further, ensure your private ssh key to your ~/.ssh directory on Archer2.
+
+First, launch the ParaView client on your workstation.  
+
+Then, launch a local terminal and log into your Archer2 account. On this Archer2 terminal, type
 ```
 srun --nodes=1 --exclusive --time=00:20:00 --partition=standard --qos=short --account=ecseaj02 --pty /bin/bash
 ```
-wait for a new prompt, and therein type
+remembering to change the account name. Wait for a new prompt and therein type the two lines:
 ```
 module load paraview
 srun --overlap --oversubscribe -n 4 pvserver --mpi --force-offscreen-rendering
 ```
-which will return something similar to the following
+which will return, after a short time, something similar to the following
 ```
 Waiting for client…
 Connection URL: cs://nid001023:11111
@@ -651,10 +657,24 @@ Accepting connection(s): nid001023:11111
 
 Note the digits between nid and the colon (here it's 001023).
 
-Now launch a second local terminal and log into archer2, and on this new arhcer2 terminal, enter the following command, correcting those noted nid digits and your username (keep 11111):
+Now launch a second local terminal and log into Archer2, and on this new Arhcer2 terminal, enter the following command, correcting those noted nid digits and your username (keep 11111):
 ```
 ssh -L 11111:nid001023:11111 gavingcf@login.archer2.ac.uk 
 ```
+You can then Connect from your local client to the pvserver on Archer2 using the following connection settings:
+
+Name:           archer2 
+Server Type:    Client/Server 
+Host:           localhost 
+Port:           11111
+Note
+
+If it has connected correctly, you should see the following:
+
+Waiting for client...
+Connection URL: cs://nid001023:11111
+Accepting connection(s): nid001023:11111
+Client connected.
 
 Then first window reports something similar to the following
 ```
