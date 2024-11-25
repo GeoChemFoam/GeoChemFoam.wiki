@@ -684,4 +684,4 @@ Accepting connection(s): nid001023:11111
 ```
 
 ### Example Usage: view wireframe of decomposition using Paraview
-File -> Open -> All files -> Paraview_Loader.foam -> Change “Case Type” from “Reconstructed Case” to “Decomposed Case”, and then change “Surface” to “Outline”.
+File -> Open -> Paraview_Loader.foam -> Change “Case Type” from “Reconstructed Case” to “Decomposed Case”, and then change “Surface” to “Outline”.
