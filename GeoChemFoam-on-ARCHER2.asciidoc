@@ -657,7 +657,7 @@ Accepting connection(s): nid001023:11111
 
 Note the digits between nid and the colon (here it's 001023).
 
-Now launch a second local terminal and log into Archer2, and on this new Arhcer2 terminal, enter the following command, correcting those noted nid digits and your username (keep 11111):
+Now launch a second local terminal and use it to run the following command to login into Archer2, correcting those noted nid digits and your username (keep 11111):
 ```
 ssh -L 11111:nid001023:11111 gavingcf@login.archer2.ac.uk 
 ```
@@ -686,5 +686,5 @@ Accepting connection(s): nid001023:11111
 
 ### Example Usage: view wireframe of decomposition using Paraview
 
-File -> Open -> Paraview_Loader.foam (ignore "empty file" warning)-> Change “Case Type” from “Reconstructed Case” to “Decomposed Case”, and then change “Surface” to “Outline”.
+"File" -> "Open" -> "Paraview_Loader.foam" (ignore "empty file" warning)-> Under Properties, change “Case Type” from “Reconstructed Case” to “Decomposed Case”.  Once rendered, locate the "Representation Toolbar" and change “Surface” to “Outline”.
 
