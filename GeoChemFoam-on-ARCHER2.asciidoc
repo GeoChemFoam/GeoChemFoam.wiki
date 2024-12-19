@@ -520,14 +520,12 @@ As stated in the wiki, GeoChemFoam-5.1 uses the ESI OpenCFD Release OpenFOAM-v22
 module load openfoam/com/v2212
 ```
 
-To use a 64-bit version of OpenFOAM v2212, replace the line above with the following two lines:
-
+To employ a 64-bit version OpenFOAM v2212, the single module load command above with the following two module lines:
 ```
 module load other-software
 module load openfoam/v2212_64
 ```
-
-NB the suggested alternative to simply add '-WM_LABEL_SIZE=64' to the 'source ${FOAM_INSTALL_DIR}/etc/bashrc' has not been enabled.
+NB the suggested method to simply add '-WM_LABEL_SIZE=64' to the 'source ${FOAM_INSTALL_DIR}/etc/bashrc' has not been enabled.
 
 The wiki then instructs users to create a folder named ‘works’ in their home folder. However, on Archer2, the home folder is not visible to the “compute” nodes.  As such, we must create this ‘works’ folder in our work folder instead, specifically
 
@@ -631,6 +629,16 @@ and replace these lines with the following:
 ```
 # Configure GCF using own installation
 module load openfoam/com/v2212
+source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc
+```
+
+NB replace y23 with your project code, and gavingcf with your username.
+
+Alternatively, if you have installed a 64-bit version, use the following as the replacement lines. 
+```
+# Configure GCF using own installation
+module load other-software
+module load openfoam/v2212_64
 source /work/y23/y23/gavingcf/works/GeoChemFoam-5.1/etc/bashrc
 ```
 
