@@ -521,10 +521,12 @@ module load openfoam/com/v2212
 ```
 
 To employ a 64-bit version OpenFOAM v2212, the single module load command above with the following two module lines:
+
 ```
 module load other-software
 module load openfoam/v2212_64
 ```
+
 NB the suggested method to simply add '-WM_LABEL_SIZE=64' to the 'source ${FOAM_INSTALL_DIR}/etc/bashrc' has not been enabled.
 
 The wiki then instructs users to create a folder named ‘works’ in their home folder. However, on Archer2, the home folder is not visible to the “compute” nodes.  As such, we must create this ‘works’ folder in our work folder instead, specifically
