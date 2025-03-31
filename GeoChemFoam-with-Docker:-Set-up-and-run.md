@@ -5,7 +5,7 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 # Set-up
 1. Download the [docker desktop](https://hub.docker.com) version appropriate for your system. 
 
-2. Open terminal or command prompt and pull the latest version of GeoChemFoam from the docker hub: 
+2. Pull the latest version of GeoChemFoam from the docker hub inside docker desktop: 
 `docker pull jcmaes/geochemfoam-5.1`
 
 3. Choose and create a folder in which to mount the Docker result. Example: C:\Users\Public\Document\Docker\runs (Windows) or $HOME/Docker/runs (linux). We will bind this folder to the $GCFOAM_RUNS folder inside the docker container so you can access the simulation results outside the container. In addition, the results will not be deleted when the container is closed. 
