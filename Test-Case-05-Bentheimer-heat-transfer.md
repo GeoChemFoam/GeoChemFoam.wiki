@@ -18,20 +18,20 @@ Figure 1: Mesh and local porosity field for Bentheimer micro-CT image (the injec
 
 Figure 2: Sreamlines for Bentheimer micro-CT image (the injection and production zones have been clipped in paraview).
 
-7. The `./processFlow.sh` script moves the solution of simpleFoam to the '0' folder (ready for the heat transfer simulation) and calculates the permeability using the 'processPoroPerm' utility. 
+6. The `./processFlow.sh` script moves the solution of simpleFoam to the '0' folder (ready for the heat transfer simulation) and calculates the permeability using the 'processPoroPerm' utility. 
 ```
 cat poroPerm.csv
 time poro perm Lpore Re UD
 0 0.269499 2.14228e-12 7.97453e-06 1.51326 0.00419352
 ```
-8. The `./initCaseHeat.sh` script is then run to prepare the case to run heat transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseHeat.sh'). The solid and fluid heat conductivity kappa (in W/m/K), density rho (in kg/m^3) and specific heat capacity (in J/kg/K) are defined in the script. The initial temperature, with constant dimensionless temperature=0 on the inlet, zero gradient temperature on the outlet and constant dimensionless temperature = 1.0 on the side boundaries (the boundary condition can be changed in the 0_orig/T file) is created and decomposed in the processors if the mesh was created in parallel.
+7. The `./initCaseHeat.sh` script is then run to prepare the case to run heat transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseHeat.sh'). The solid and fluid heat conductivity kappa (in W/m/K), density rho (in kg/m^3) and specific heat capacity (in J/kg/K) are defined in the script. The initial temperature, with constant dimensionless temperature=0 on the inlet, zero gradient temperature on the outlet and constant dimensionless temperature = 1.0 on the side boundaries (the boundary condition can be changed in the 0_orig/T file) is created and decomposed in the processors if the mesh was created in parallel.
 
-9. The `./runCaseHeat.sh` solves the temperature equation based on the velocity field calculated in step 6 and the properties defined in step 7. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
+8. The `./runCaseHeat.sh` solves the temperature equation based on the velocity field calculated in step 6 and the properties defined in step 7. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../Bentheimer/* $GCFOAM_RUNS/Bentheimer/.`
 
 ![Bentheimer temp](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/BentheimerT.gif)
 Figure 3: Temperature map for Bentheimer micro-CT image (the injection and production zones have been clipped in paraview).
 
-10. The `./processHeat.sh` calculate the average temperature in fluid and solid and the transfer coefficient HT between the fluid and solid using the 'processHeatTransfer' utility.
+9. The `./processHeat.sh` calculate the average temperature in fluid and solid and the transfer coefficient HT between the fluid and solid using the 'processHeatTransfer' utility.
 ```
 cat HT.csv
 time Tf Ts coeff
