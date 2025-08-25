@@ -35,8 +35,8 @@ Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Con
 cat solidArea.csv
 time poro A
 0 0.947227 3.31767e-07
-800 0.952656 3.12307e-07
-1600 0.957862 2.94512e-07
+800 0.952781 3.11856e-07
+1600 0.9581 2.93577e-07
 ```
 
 9. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post
