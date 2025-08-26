@@ -21,8 +21,9 @@ Figure 2: Sreamlines for Bentheimer micro-CT image (the injection and production
 6. The `./processFlow.sh` script moves the solution of simpleFoam to the '0' folder (ready for the heat transfer simulation) and calculates the permeability using the 'processPoroPerm' utility. 
 ```
 cat poroPerm.csv
-time poro perm Lpore Re UD
-0 0.269499 2.14228e-12 7.97453e-06 1.51326 0.00419352
+time poro perm Lpore Re UD tau
+0 0.269708 2.08417e-12 3.49484e-05 6.72875 0.0042581 1.48163
+
 ```
 7. The `./initCaseHeat.sh` script is then run to prepare the case to run heat transport. The simulation will use the velocity field that is now in the '0' folder (so you need to run 'processFlow.sh' before 'initCaseHeat.sh'). The solid and fluid heat conductivity kappa (in W/m/K), density rho (in kg/m^3) and specific heat capacity (in J/kg/K) are defined in the script. The initial temperature, with constant dimensionless temperature=0 on the inlet, zero gradient temperature on the outlet and constant dimensionless temperature = 1.0 on the side boundaries (the boundary condition can be changed in the 0_orig/T file) is created and decomposed in the processors if the mesh was created in parallel.
 
