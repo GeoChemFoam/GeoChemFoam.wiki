@@ -22,8 +22,8 @@ Figure 3: Velocity field for a 2D grainstone.
 6. Run the `./processFlow.sh` script. This script moves the results of the simpleFoam simulation to the '0' time folder (ready for reactive transport simulation) and calculate the porosity and permeability using the 'processPoroPerm' utility.
 ```
 cat poroPerm.csv
-time poro perm Lpore Re UD
-0 0.409562 1.51727e-12 5.44398e-06 0.000717353 5.39681e-05
+time poro perm Lpore Re UD tau
+0 0.409562 1.51727e-12 5.44398e-06 0.000717353 5.39681e-05 1.29435
 ```
 
 7. Run the `./initCaseReactiveTransport.sh` script. This script prepares the case for reactive trasnport simulation by defining the fluid properties and initial condition. Initially, the domain is filled with species A with concentration c0=1 kmol/m^3. At t=0, we
