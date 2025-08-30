@@ -23,6 +23,6 @@ Figure 2: Solution of the laplacian equation for Fontainebleau micro-CT image (t
 7. The `./processCase.sh` script calculates the formation factor using the 'processFF' utility. 
 ```
 cat FF.csv
-time poro FF
-0 0.0850887 190.378
+time poro FF tort
+0 0.085007 211.582 4.24099
 ```
