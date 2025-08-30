@@ -24,5 +24,5 @@ Figure 2: Solution of the laplacian equation for Fontainebleau micro-CT image (t
 ```
 cat FF.csv
 time poro FF tort
-0 0.085007 211.582 4.24099
+0 0.085007 200.505 4.12848
 ```
