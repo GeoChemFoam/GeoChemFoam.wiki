@@ -32,8 +32,8 @@ Figure 4: Streamlines in HM12_2_4 micromodel.
 
 ```
 cat poroPerm.csv
-time poro perm Lpore Re UD
-0 0.427063 1.47315e-09 0.00016612 5.01433 0.0128909
+time poro perm Lpore Re UD tau
+0 0.427063 1.47315e-09 0.00016612 5.01433 0.0128909 1.36452
 ```
 
 8. The `./initCaseTPFlow.sh` prepares the case for two-phase flow simulation. This script defines the fluid properties and flow conditions. 25% of the domain from the inlet in the direction of the flow is filled with oil to avoid capillary end effect. The 'system/createCEquil.py' python script is used to set the phase-field C at equilibrium. If more than one processor is used, the mesh is decomposed using 'decomposePar'.
