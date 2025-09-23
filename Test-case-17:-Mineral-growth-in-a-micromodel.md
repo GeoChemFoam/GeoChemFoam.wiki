@@ -18,14 +18,24 @@ Fig. 1: Mineral deposition in micromodel using the DBS method - Mesh
 
 Fig. 2: Mineral deposition in a micromodel using the DBS method - Initial concentration
 
-6. The script `./runCase.sh` runs the simulation until t=5000s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../mineralGrowth/* $GCFOAM_RUNS/mineralGrowth/.`
+6. The script `./runCase.sh` runs the simulation until t=50000s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../mineralGrowth/* $GCFOAM_RUNS/mineralGrowth/.`
 
 ![mineralgrwoth 1](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/mineralGrowth1.png)
 
-Fig. 3: Mineral deposition in a micromodel using the DBS method - Concentration at t=5000 s
+Fig. 3: Mineral deposition in a micromodel using the DBS method - Concentration at t=50000 s
 
 7. The script `./processPoroPerm.sh` calculates the evolution of porosity and solid surface area using the 'processPoroPerm' utility
 ```
-
-
+time poro perm Lpore Re UD tau
+0 0.428482 6.51362e-10 0.000110278 0.0154073 0.000156246 1.3481
+5000 0.425867 4.95007e-10 9.64303e-05 0.0135547 0.000156239 1.36777
+10000 0.4232 4.01033e-10 8.70688e-05 0.0123158 0.000156238 1.39404
+15000 0.420526 3.16051e-10 7.75403e-05 0.0110376 0.000156236 1.41986
+20000 0.417837 2.4529e-10 6.85301e-05 0.00981779 0.000156235 1.44819
+25000 0.415126 1.90624e-10 6.06099e-05 0.00873982 0.000156235 1.48017
+30000 0.412408 1.48609e-10 5.36913e-05 0.00779315 0.000156234 1.50867
+35000 0.409691 1.12474e-10 4.68643e-05 0.00684729 0.000156233 1.5324
+40000 0.406966 7.98331e-11 3.96148e-05 0.00582678 0.000156232 1.55268
+45000 0.404223 5.37193e-11 3.26062e-05 0.00482841 0.00015623 1.56974
+50000 0.40145 3.48194e-11 2.63415e-05 0.0039276 0.000156228 1.58335
 ```
