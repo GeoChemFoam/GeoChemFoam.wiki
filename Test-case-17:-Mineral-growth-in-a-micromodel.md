@@ -4,42 +4,28 @@ This test case simulates the deposition of a mineral by injection of a super-sat
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/mineralGrowth`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/mineralgrowth`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-3. We first need to define the domain, unpack the image and mesh it by running the `./createMesh.sh` script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. A 200x400x5 box is meshed using a 100x200 2D mesh, (making the resolution 60 microns).  The image is read and the field eps for local porosity is created by binning the higher resolution values. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
+3. We first need to define the domain, unpack the image and mesh it by running the `./createMesh.sh` script. This is a shell script that runs various openfoam and python modules to create a mesh from the input image. The image is a A 2000x2000x10 voxel raw image with a resolution of 30 microns. A 200x400x5 box is meshed using a 100x200 2D mesh, (making the resolution 60 microns).  The image is read and the field eps for local porosity is created by binning the higher resolution values. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../mineralGrowth/* $GCFOAM_RUNS/mineralgrowth/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calciteMesh.png)
+![mineralGrowth mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/mineralGrowthMesh.png)
 
-Fig. 1: Dissolution of a calcite post in acidic water using the DBS method - Mesh
+Fig. 1: Mineral deposition in micromodel using the DBS method - Mesh
 
 4. The script `./initCase.sh` prepares the case for reactive transport simulation. The flow rate, fluid properties and reaction constant are defined. The Kozeny-Carman constant to calculate the permeability of each voxel as a function of porosity is also defined.
 
-5. The script `./runCase0.sh` calculates the initial steady-state velocity and concentration in the domain.  One time-step (dt=1e-06) is performed and the velocity and concentration profile are solved with a steady-state solver. This is correct providing that the displacement of the solid surface is slow compared to the flow and transport in the system (see Maes et al., Frontiers in Earth Science, 2022). If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
+5. The script `./runCase0.sh` calculates the initial steady-state velocity and concentration in the domain.  One time-step (dt=1e-06) is performed and the velocity and concentration profile are solved with a steady-state solver. This is correct providing that the displacement of the solid surface is slow compared to the flow and transport in the system (see Maes et al., Frontiers in Earth Science, 2022). If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../mineralGrowth/* $GCFOAM_RUNS/mineralgrowth/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite0.png)
+![mineralGrowth 0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/mineralGrowth0.png)
 
-Fig. 2: Dissolution of a calcite post in acidic water using the DBS method - Initial concentration
+Fig. 2: Mineral deposition in a micromodel using the DBS method - Initial concentration
 
-6. The script `./runCase.sh` runs the simulation until t=800s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
+6. The script `./runCase.sh` runs the simulation until t=5000s with the fluid and flow properties defined in the '/initCase.sh' script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../mineralGrowth/* $GCFOAM_RUNS/mineralGrowth/.`
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite1.png)
+![mineralgrwoth 1](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/mineralGrowth1.png)
 
-Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=800 s
+Fig. 3: Mineral deposition in a micromodel using the DBS method - Concentration at t=5000 s
 
-7. The script `./runCase.sh` can be used to run the simulation until later time. Modify the 'TotalTime' in the script to 'TotalTime=1600' and run the simulation until t=1600 s.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
-
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite2.png)
-
-Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
-
-8. The script `./processSolidArea.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
-```
-cat solidArea.csv
-time poro A
-0 0.947227 3.31641e-07
-800 0.952752 3.11949e-07
-1600 0.958041 2.93777e-07
-
+7. The script `./processPoroPerm.sh` calculates the evolution of porosity and solid surface area using the 'processPoroPerm' utility
 ```
 
-9. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post
 
-![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcitePost.gif)
+```
