@@ -30,7 +30,7 @@ Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Con
 
 Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
 
-8. The script `./processCase.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
+8. The script `./processSolidArea.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
 ```
 cat solidArea.csv
 time poro A
