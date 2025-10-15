@@ -1,6 +1,6 @@
 This test case simulates the deposition of a mineral by injection of a super-saturated solution using the Darcy-Brinkman-Stokes method. The domain is of size 2 mm by 4 mm with injection and production zone on each side.
 
-1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/mineralgrowth $GCFOAM_RUNS/.`
+1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/mineralGrowth $GCFOAM_RUNS/.`
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/mineralGrowth`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportDBSFoam/mineralgrowth`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
