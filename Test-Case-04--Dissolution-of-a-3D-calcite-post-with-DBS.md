@@ -24,13 +24,21 @@ Fig. 2: Dissolution of a calcite post in acidic water using the DBS method - Ini
 
 Fig. 3: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=800 s
 
-7. The script `./runCase.sh` can be used to run the simulation until later time. Modify the 'TotalTime' in the script to 'TotalTime=1600' and run the simulation until t=1600 s.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
+7. `processPoroPerm.sh` can be run to see the porosity and permeability through time
+
+```
+time poro perm Lpore Re UD tau
+0 0.947227 2.50002e-09 0.000145308 0.0685666 0.00116659 1.01695
+800 0.952755 2.54834e-09 0.000146279 0.0686245 0.00116659 1.01603
+```
+
+8. The script `./runCase.sh` can be used to run the simulation until later time. Modify the 'TotalTime' in the script to 'TotalTime=1600' and run the simulation until t=1600 s.  If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../3DcalcitePostDBS/* $GCFOAM_RUNS/3DcalcitePostDBS/.`
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcite2.png)
 
 Fig. 4: Dissolution of a calcite post in acidic water using the DBS method - Concentration at t=1600 s
 
-8. The script `./processSolidArea.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
+9. The script `./processSolidArea.sh` calculates the evolution of porosity and solid surface area using the 'processSolidArea' utility
 ```
 cat solidArea.csv
 time poro A
@@ -40,6 +48,6 @@ time poro A
 
 ```
 
-9. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post
+10. You can modify the script `./runCase.sh` to run it up to 12000 s. You can then use paraview to observe the dissolution of the post
 
 ![3D calcite mesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/calcitePost.gif)
