@@ -53,7 +53,7 @@ Further details regarding installing python packages on Archer2 can be found via
 
 ### 64-bit Python
 
-By default, python on Archer2 is 32-bit.  If you run GeoChemFoam with 64-bit addressing, you wish to use 64-bit python routines. Follow the instructions above, but load a 64-bit python module by replacing
+By default, python on Archer2 is 32-bit.  If you run GeoChemFoam with 64-bit addressing, you may wish to use 64-bit python routines: follow the instructions above, but load a 64-bit python module by replacing
 ```
 module load cray-python
 ```
@@ -61,7 +61,7 @@ with
 ```
 module load cray-python/3.10.10
 ```
-Then employ a different myvenv directory, say myvenv_64 by replacing
+Then employ a different myvenv directory, say myvenv_64, by replacing
 ```
 python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv
 ```
