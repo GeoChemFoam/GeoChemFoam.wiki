@@ -306,23 +306,15 @@ Here we present how to run Tutorial 01: Flow, Transport, and Permeability in a m
 
 Follow the instructions in the wiki for the ‘Native version’. (The Docker instructions can be safely ignored).  NB, all executables must be run using the batch system rather than the command line.
 
-
-
-* Copy the tutorial into the runs directory. 
-
-    ```
-    cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
-    ```
-
-
-* As we are using the Native version of GeoChemFoam, run the test case from your runs directory. 
-
-    ```
-    cd $GCFOAM_RUNS/Ketton
-    ```
-
-
-* We first need to define the domain, unpack the image and create a mesh, and this is done using createMesh.sh. 
+Copy the tutorial into the runs directory. 
+```
+cp -r $GCFOAM_TUTORIALS/transport/multiSpeciesTransportFoam/Ketton $GCFOAM_RUNS/.
+```
+As we are using the Native version of GeoChemFoam, run the test case from your runs directory. 
+```
+cd $GCFOAM_RUNS/Ketton
+```
+We first need to define the domain, unpack the image and create a mesh, and this is done using createMesh.sh. 
 
 To run this on Archer2, edit the example serial batch script, namely serial_archer2.bat, and ensure the createMesh.sh line is the only script file to run, i.e., the last four lines should read as follows.
 
