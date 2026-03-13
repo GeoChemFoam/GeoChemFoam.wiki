@@ -35,6 +35,7 @@ GeoChemFoam-5.2 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatib
 https://www.openfoam.com
 
 To install OpenFOAM through the debian package, add the repository:
+
 `curl -s https://dl.openfoam.com/add-debian-repo.sh | sudo bash`
 
 Then update the repository information
