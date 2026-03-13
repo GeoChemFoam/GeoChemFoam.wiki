@@ -28,7 +28,7 @@ GeoChemFoam requires a list of python packages that are described in a requireme
 
 `pip install -r requirements.txt`
 
-#OpenFOAM
+# OpenFOAM
 
 GeoChemFoam-5.2 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatible with the previous versions OpenFoam-V2206, OpenFoam-v2112 and OpenFoam-v2106. Compatibility with other versions hasn't been tested. Installation instruction can be obtained at:
 
