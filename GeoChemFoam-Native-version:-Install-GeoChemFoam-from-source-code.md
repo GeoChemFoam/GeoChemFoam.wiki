@@ -12,8 +12,8 @@ For full compilation of OpenFOAM and GeoChemFoam, the following packages should 
 
 If you are planning on running the tutorials, python is required. We recommend downloading and installing the latest version of anaconda (https://www.anaconda.com) for your system. To install Anaconda3-2025.12-2, you can use:
 
-`wget https://repo.anaconda.com/archive/Anaconda3-2025.12-2-Linux-x86_64.sh -O anaconda.sh
-bash anaconda.sh`
+`wget https://repo.anaconda.com/archive/Anaconda3-2025.12-2-Linux-x86_64.sh -O anaconda.sh`
+`bash anaconda.sh`
 
 Then, to create your python conda environment:
 `conda create --name gcfoam python=3.12`
