@@ -8,6 +8,30 @@ GeoChemFoam-5.2 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatib
 
 https://www.openfoam.com
 
+For full compilation of OpenFOAM and GeoChemFoam, the following packages should be installed:
+
+`sudo apt-get install -y git-core build-essential binutils-dev cmake flex bear bison zlib1g-dev libncurses5-dev libreadline-dev libxt-dev rpm mercurial graphviz libncurses-dev libxt-dev libboost-system-dev libboost-thread-dev libgmp-dev libmpfr-dev libcgal-dev python3 python3-dev python3-tk python3-pip python3-venv python-is-python3 bc curl wget openmpi-bin libopenmpi-dev default-jdk`
+
+# Python for tutorial scripts:
+
+If you are planning on running the tutorials, python is required. We recommend downloading and installing the latest version of anaconda (https://www.anaconda.com) for your system. To install Anaconda3-2025.12-2, you can use:
+
+`wget https://repo.anaconda.com/archive/Anaconda3-2025.12-2-Linux-x86_64.sh -O anaconda.sh
+bash anaconda.sh`
+
+Then, to create your python conda environment:
+`conda create --name gcfoam python=3.12`
+
+To initialise and ativate your gcfoam conda environmnent from a fresh terminal
+
+`conda init`
+
+`conda activate gcfoam`
+
+GeoChemFoam requires a list of python packages that are described in a requirements.txt file, which can be downloaded from https://github.com/GeoChemFoam/GeoChemFoam. To install all required packages:
+
+`pip install -r requirements.txt`
+
 # Set-up file directory
 
 Create a directory in your home folder named 'works':
@@ -49,21 +73,5 @@ To check that the code has correctly compiled, one can run the checkInstall comm
 If the code has compiled correctly, the final line should be:
 
 `Installation successful`
-
-# Python for tutorial scripts:
-
-If you are planning on running the tutorials, python is required. We recommend downloading and installing the latest version of anaconda (https://www.anaconda.com) for your system then:
-
-`conda create --name gcfoam python=3.12`
-
-`conda init`
-
-close and reopen your terminal/cmd
-
-`conda activate gcfoam`
-
-`pip install -r requirements.txt`
-
-The requirements.txt file can be downloaded from https://github.com/GeoChemFoam/GeoChemFoam. 
 
 
