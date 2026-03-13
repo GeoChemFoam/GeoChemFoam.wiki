@@ -41,9 +41,11 @@ To install OpenFOAM through the debian package, add the repository:
 `curl -s https://dl.openfoam.com/add-debian-repo.sh | sudo bash`
 
 Then update the repository information
+
 `sudo apt-get update`
 
 And finally installed OpenFOAM:
+
 `sudo apt-get install openfoam2212-default`
 
 # Set-up file directory
