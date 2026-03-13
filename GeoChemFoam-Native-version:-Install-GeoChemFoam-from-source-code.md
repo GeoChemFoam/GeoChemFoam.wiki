@@ -4,10 +4,6 @@ First things first, let's get GeoChemFoam working on your system. These instruct
 
 # Prerequisite:
 
-GeoChemFoam-5.2 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatible with the previous versions OpenFoam-V2206, OpenFoam-v2112 and OpenFoam-v2106. Compatibility with earlier versions hasn't been tested. Installation instruction can be obtained at:
-
-https://www.openfoam.com
-
 For full compilation of OpenFOAM and GeoChemFoam, the following packages should be installed:
 
 `sudo apt-get install -y git-core build-essential binutils-dev cmake flex bear bison zlib1g-dev libncurses5-dev libreadline-dev libxt-dev rpm mercurial graphviz libncurses-dev libxt-dev libboost-system-dev libboost-thread-dev libgmp-dev libmpfr-dev libcgal-dev python3 python3-dev python3-tk python3-pip python3-venv python-is-python3 bc curl wget openmpi-bin libopenmpi-dev default-jdk`
@@ -31,6 +27,21 @@ To initialise and ativate your gcfoam conda environmnent from a fresh terminal
 GeoChemFoam requires a list of python packages that are described in a requirements.txt file, which can be downloaded from https://github.com/GeoChemFoam/GeoChemFoam. To install all required packages:
 
 `pip install -r requirements.txt`
+
+#OpenFOAM
+
+GeoChemFoam-5.2 uses the ESI OpenCFD Release OpenFOAM-v2212. It is also compatible with the previous versions OpenFoam-V2206, OpenFoam-v2112 and OpenFoam-v2106. Compatibility with other versions hasn't been tested. Installation instruction can be obtained at:
+
+https://www.openfoam.com
+
+To install OpenFOAM through the debian package, add the repository:
+`curl -s https://dl.openfoam.com/add-debian-repo.sh | sudo bash`
+
+Then update the repository information
+`sudo apt-get update`
+
+And finally installed OpenFOAM:
+`sudo apt-get install openfoam2212-default`
 
 # Set-up file directory
 
