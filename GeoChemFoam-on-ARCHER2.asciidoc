@@ -665,7 +665,7 @@ python -m pip install -U pip setuptools
 python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 module load other-software
 module load openfoam/v2212_64
-source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2/etc/bashrc
+source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2_64/etc/bashrc
 ```
 
 NB replace y23 with your project code, and gavingcf with your username.
