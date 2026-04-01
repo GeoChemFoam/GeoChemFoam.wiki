@@ -108,6 +108,7 @@ source $GCFOAM_DIR/etc/bashrc_archer2
 ```
 
 
+
 For ease of use, we recommend setting the following environment variable, replacing the username, gavingcf, and project code, y23, with your own username and project code.
 
 
@@ -127,7 +128,19 @@ alias app='cd $GCFOAM_DIR/applications'
 alias tut='cd $GCFOAM_DIR/tutorials'
 ```
 
-
+### 64-bit version of v5.2
+```
+module load cray-python/3.10.10
+# create your local 64-bit venv if not already created
+# python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv_64
+source /work/y23/y23/gavingcf/myvenv_64/bin/activate
+python -m pip install -U pip setuptools
+python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
+module load other-software
+module load gcfoam/5.2_64
+source $GCFOAM_DIR/etc/bashrc
+source $GCFOAM_DIR/etc/bashrc_archer2
+```
 
 ## Tutorial 1 on Archer2 using module gcfoam
 
