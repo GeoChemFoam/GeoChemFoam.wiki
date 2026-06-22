@@ -4,24 +4,26 @@ boundaries are wall conditions with a fixed contact angle of 20 degrees. The dom
 The thickness h of the deposited film on the walls is given by the semi-empirical Taylor's
 law proposed h/R = (1.34Ca^(2/3))/(1+3.35Ca^2/3), where R is the radius of the microchannel. This corresponds to h = 4.5 micron. To capture accurately the thin film, we use a grid with constant size  x = 4 micron in the x-direction and local refinement in the y-direction near the wall with  ymin = 0.6 micron on the wall and  ymax = 4 micron at the center of the channel. The full grid includes 200x40 cells.
 
-1. Navigate to the correct tutorial: `cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransportFoam/channelMultiphaseTransport/`. If you are using *Docker* copy the tutorial into the runs directory `cp -r $GCFOAM_TUTORIALS/multiphaseTransport/interTransportFoam/channelMultiphaseTransport/ $GCFOAM_RUNS/.`.
+1. Copy the tutorial into the runs directory. cp -r $GCFOAM_TUTORIALS/multiphaseTransport/interTransportFoam/channelMultiphaseTransport $GCFOAM_RUNS/.
 
-2. Create the mesh using the `./createMesh.sh` script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
+2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd $GCFOAM_RUNS/channelMultiphaseTransport. If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance). cd $GCFOAM_TUTORIALS/multiphaseTransport/interTransportFoam/channelMultiphaseTransport . You will then need to copy the case in the result in the runs directory after each step for visualisation.
+
+3. Create the mesh using the `./createMesh.sh` script. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channelMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channelMesh.png)
 Fig 1. Mesh for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
-3. Initialise the simulation by running the `./initCase.sh` script. This script defines the fluid and flow properties, and initialise the phase volume fraction. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
+4. Initialise the simulation by running the `./initCase.sh` script. This script defines the fluid and flow properties, and initialise the phase volume fraction. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channel0.png)
 Fig 2. Initial phase saturation for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
-4. Run the case with `./runCase.sh`. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
+5. Run the case with `./runCase.sh`. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../channelMultiphaseTransport/* $GCFOAM_RUNS/channelMultiphaseTransport/.`
 
 ![channel0](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/channelC.png)
 Fig 3. Species concentration at t=0.0025 s for channel multiphase transport. The paraview filter 'Reflect' was used to represent the symmetrical boundary condition at the top.
 
-5. Run the `./processCase.sh` script. This script calculates the concentration of species (kmol/m3) in each phase and the interface flux (kmol/m2/s).
+6. Run the `./processCase.sh` script. This script calculates the concentration of species (kmol/m3) in each phase and the interface flux (kmol/m2/s).
 
 ```
 cat Species_phaseConc.csv
