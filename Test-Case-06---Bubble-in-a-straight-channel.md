@@ -2,7 +2,7 @@ This test case is an example of the speed-up that can be obtained when using int
 
 1. Copy the tutorial into the runs directory. `cp -r $GCFOAM_TUTORIALS/multiphase/interOSFoam/BubbleChannelCa10-5 $GCFOAM_RUNS/.`
 
-2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory cd $GCFOAM_RUNS/BubbleChannelCa10-5 . If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance) cd $GCFOAM_TUTORIALS/multiphase/interOSFoam/BubbleChannelCa10-5. You will then need to copy the case in the result in the runs directory after each step for visualisation.
+2. If you are using the Native version of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/BubbleChannelCa10-5` . If you are using Docker, it is recommended that you run the test case directly in its tutorial directory (for performance) `cd $GCFOAM_TUTORIALS/multiphase/interOSFoam/BubbleChannelCa10-5`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
 
 3. Create the mesh using `./createMesh.sh`
