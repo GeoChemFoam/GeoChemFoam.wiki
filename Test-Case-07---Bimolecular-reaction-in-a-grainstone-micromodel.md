@@ -4,7 +4,6 @@ This test case  simulate  the  instantaneous  homogeneous  bimolecular  reaction
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/2DGrainstoneBimolecular`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/reactiveTransport/reactiveTransportFoam/2DGrainstoneBimolecular`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-
 3. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is given in the stl format and it's total size is 1mmx0.6mmx0.1mm. A 1mmx0.5mmx0.01mm subdomain is selected and a cartesian mesh of size 600x300x1 is used to mesh it. If more than 1 processor is used, the mesh is decomposed. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check the outline of the blockMesh (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstoneBimolecular/* $GCFOAM_RUNS/2DGrainstoneBimolecular/.`
 
 ![Grainstones STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstonesSTL.png)
