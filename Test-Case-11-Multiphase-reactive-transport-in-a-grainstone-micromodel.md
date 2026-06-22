@@ -4,31 +4,31 @@ This test case simulate calcite surface complexation in a oil-filled 2D grainsto
 
 2. If you are using the **Native version** of GeoChemFoam, it is recommended that you run the test case from the runs directory `cd $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport`. If you are using **Docker**, it is recommended that you run the test case directly in its tutorial directory (for performance). `cd $GCFOAM_TUTORIALS/multiphaseReactiveTransport/interReactiveTransportFoam/2DGrainstonesMultiphaseReactiveTransport`. You will then need to copy the case in the result in the runs directory after each step for visualisation.
 
-2. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is given in the stl format and it's total size is 1mmx0.6mmx0.1mm. A 0.4mmx0.25mmx0.01mm subdomain is selected and a cartesian mesh of size 200x125x1 is used to mesh it. If more than 1 processor is used (defined as NP), the mesh is decomposed. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check the outline of the blockMesh (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
+3. We first need to define the domain, unpack the image and create a mesh by running the `./createMesh.sh` script. The image is given in the stl format and it's total size is 1mmx0.6mmx0.1mm. A 0.4mmx0.25mmx0.01mm subdomain is selected and a cartesian mesh of size 200x125x1 is used to mesh it. If more than 1 processor is used (defined as NP), the mesh is decomposed. You can visualise the stl image ('constant/triSurface/Image_meshed.stl') using paraview and check the outline of the blockMesh (Fig. 1). If you are using Docker, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
 
 ![Grainstones STL](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstonesMultiphaseSTL.png)
 Figure 1: STL image and domain boundaries for 2D grainstone multiphase reactive transport.
 
-3. Run the `./runSnappyHexMesh.sh` script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
+4. Run the `./runSnappyHexMesh.sh` script. This script is used to extract a mesh of the pore-space. The 'snappyHexMesh' utility is run, which snaps the background mesh to the stl image. First it removes all the cells that have more than 50% of their volume in the solid phase, then replaces the cells that have between 0-50% of volume in the solid by cells that latch the solid boundaries as much as possible, then it morphs the mesh to satisfy threshold quality check. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
 
 ![grainstoneMesh](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphaseMesh.png)
 Figure 2: Mesh for a 2D grainstone micromodel for multiphase reactive transport.
 
-4. Run the `./initCaseRT.sh` script. This script prepares the case for reactive transport simulation by defining the fluid properties and initial conditions. 
+5. Run the `./initCaseRT.sh` script. This script prepares the case for reactive transport simulation by defining the fluid properties and initial conditions. 
 
-8. Run the script `./runCaseRT.sh` to solve the reactive transport problem from 0 to 1.5e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
+6. Run the script `./runCaseRT.sh` to solve the reactive transport problem from 0 to 1.5e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
 
 ![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase1.5e-3.png)
 
 Figure 3: Concentration of H+ at t=1.5e-3 s during multiphase reactive transport in a 2D grainstone model.
 
-9. Modify the Total time in 'runCaseRT.sh. to 3e-3 and rerun the script `./runCaseRT.sh` to solve the reactive transport problem from 1.5e-3 to 3e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
+7. Modify the Total time in 'runCaseRT.sh. to 3e-3 and rerun the script `./runCaseRT.sh` to solve the reactive transport problem from 1.5e-3 to 3e-3 s. If you are using **Docker**, you need to copy the results in the runs folder to visualise them. `cp -r ../2DGrainstonesMultiphaseReactiveTransport/* $GCFOAM_RUNS/2DGrainstonesMultiphaseReactiveTransport/.`
 
 ![grainstoneGif](https://github.com/GeoChemFoam/GeoChemFoam/blob/main/wikiImages/grainstoneMultiphase3e-3.png)
 
 Figure 4: Concentration of H+ at t=3e-3 s during multiphase reactive transport in a 2D grainstone micromodel.
 
-10. Run the script `./processRT.sh` this script calculate the concentration of all components. Print the concentration of H+:
+8. Run the script `./processRT.sh` this script calculate the concentration of all components. Print the concentration of H+:
 ```
 cat H+_phaseConc.csv
 time T1 T2
