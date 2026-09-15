@@ -3,7 +3,7 @@
 
 This document describes how to employ GeoChemFOAM on ARCHER2 using modules and how to install it yourself from scratch.
 
-NB In all the examples in this document and in the example batch scripts provided here and in the git repositories, take care to replace my username, <code>gavingcf</code>, with your own username, and replace my project code, <code>y23</code>, with your own project code.
+NB In all the examples in this document and in the example batch scripts provided here and in the git repositories, take care to replace my username, gavingcf, with your own username, and replace my project code, y23, with your own project code.
 
 
 ### Overview
@@ -552,7 +552,7 @@ NB, all scripts, serial or parallel, must be submitted via Archer2’s batch sys
 
 The Sections above describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.2. In this Section, we describe how to install GeoChemFoam-v5.2 in your /work directory and how to get it to employ the centrally-installed version of OpenFOAM.  This work is close to the bare metal and is intended for code developers.
 
-NB The following employs the project code <code>y23</code> and the username <code>gavingcf</code>. Change all occurrences to your own project code and your own username.
+NB The following employs the project code y23 and the username gavingcf. Change all occurrences to your own project code and your own username.
 
 Usually, users will employ the install the GeoChemFoam native version install instructions found in the GeoChemFoam wiki here: https://github.com/GeoChemFoam/GeoChemFoam/wiki
 
