@@ -704,7 +704,7 @@ Once complete, simply follow the instructions above for  “Running Tutorial 1 u
 
 ParaView is a data visualisation and analysis package, and is installed on Archer2 so the visualisation libraries and applications can be used to post-process simulation data. The ParaView server (pvserver), batch application (pvbatch), and the Python interface (pvpython) are all available. Users are able to run the server on the compute nodes and connect to a local ParaView client running on their own computer.
 
-You should connect to pvserver from a local ParaView client running on your own computer, ensuring the version of ParaView you have installed locally is the same as the one on Archer2, e.g., version 5.10.1.
+You should connect to pvserver from a local ParaView client running on your own computer, ensuring the version of ParaView you have installed locally is the same as the one on Archer2, e.g., version 5.13.0.
 
 Further, ensure your private ssh key to your ~/.ssh directory on Archer2.
 
