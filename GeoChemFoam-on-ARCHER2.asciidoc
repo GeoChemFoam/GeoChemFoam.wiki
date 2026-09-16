@@ -8,11 +8,11 @@ NB In all the examples in this document and in the example batch scripts provide
 
 ### Overview
 
-This document is structured as follows. The "Python Virtual Environment" section describes how to create and manage a Python virtual environment on ARCHER2, which is required by the GeoChemFoam tutorials to provide the necessary Python libraries. The "Accessing GeoChemFoam using centrally-installed modules" section then explains how to load and configure the centrally-installed version of GeoChemFoam-v5.2 via the ARCHER2 modules system, including how to use the 64-bit variant.
+This document is structured as follows. The "Python Virtual Environment" section describes how to create and manage a Python virtual environment on ARCHER2, which is required by the GeoChemFoam tutorials to provide the necessary Python libraries. The "Accessing GeoChemFoam using centrally-installed modules" section then explains how to load and configure the centrally-installed version of GeoChemFoam-v5.2 via the ARCHER2 modules system, including how to use the 64-bit variant.   This includes a subsection entitled "Python Virtual Environment", which describes how to create and manage a Python virtual environment on ARCHER2, which is required by the GeoChemFoam tutorials to provide the necessary Python libraries. 
 
 The "Tutorial 1 on ARCHER2 using module gcfoam" section walks through the environment configuration and explains how to run jobs correctly on ARCHER2 using the Slurm batch system rather than the command line, covering both serial and parallel batch scripts. The "Running Tutorial 1 using gcfoam module" section then provides full step-by-step instructions for executing Tutorial 1 (species transport in a microCT image) through to completion, including an automated single-workflow option. Guidance on adapting other tutorials for ARCHER2 is also provided.
 
-For users who wish to build GeoChemFoam themselves rather than rely on the central installation, the "Installing GeoChemFoam on ARCHER2 from source code" section covers cloning the repository, configuring the environment, and compiling the code. Finally, the "Running Paraview on ARCHER2" section explains how to connect a local ParaView client to the ARCHER2 compute nodes for post-processing and visualisation of simulation results.
+For users who wish to build GeoChemFoam themselves rather than rely on the central installation, the "Installing GeoChemFoam on ARCHER2 from source code" section covers cloning the repository, configuring the environment, creating the python virtual environment, and compiling the code. Finally, the "Running Paraview on ARCHER2" section explains how to connect a local ParaView client to the ARCHER2 compute nodes for post-processing and visualisation of simulation results.
 
 ### Logging in to Archer2
 
@@ -24,7 +24,7 @@ ssh gavingcf@login.archer2.ac.uk
 
 You can either employ the centrally-installed version via the modules command, or you may install all the components yourself.
 
-Here we describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.2.
+In this Section we describe how to use the modules of ARCHER2 to employ the centrally-installed version of GeoChemFoam-v5.2.
 
 NB in these examples please remember: replace the username, gavingcf, and project code, y23, with your own username and project code.
 
@@ -71,14 +71,13 @@ alias tut='cd $GCFOAM_DIR/tutorials'
 ```
 
 
-## Python Virtual Environment
+### Python Virtual Environment
 
 The GeoChemFoam tutorials require a number of Python libraries to be available. On Archer2, users are required to maintain their own Python library via a so-called Python Virtual Environment, or PVE. Your PVE is created as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
 
-NB GeoChemFoam is built on a particular version of OPenFOAM, namely v2212, built using GNU compilers. We first load this version to switch from the default compiler to its particular GNU compiler as subsequent pip installs may involve source code compilation and it is better that this be done using the GNU compilers to maintain consistency with how some base Python packages have been built.
+NB GeoChemFoam is built using a particular compiler suite based on GNU. We build the venv *after* loading our gcfom module to ensure the subsequent pip installs that involve source code compilation will be done using this particular GNU compiler to maintain consistency with how some base Python packages have been built.
 
 ```
-module load openfoam/com/v2212
 module load cray-python
 python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv
 source /work/y23/y23/gavingcf/myvenv/bin/activate
@@ -114,7 +113,7 @@ And it can then be deactivated as above, using `deactivate`.
 
 Further details regarding installing python packages on Archer2 can be found via [https://docs.archer2.ac.uk/user-guide/python/](https://docs.archer2.ac.uk/user-guide/python/).
 
-### 64-bit Python
+#### 64-bit Python
 
 By default, python on Archer2 is 32-bit.  If you run GeoChemFoam with 64-bit addressing, you may wish to use 64-bit python routines: follow the instructions above, but load a 64-bit python module by replacing
 ```
@@ -143,7 +142,7 @@ python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 
 
 
-### 64-bit version of v5.2
+#### 64-bit version of v5.2
 ```
 module load other-software
 module load gcfoam/5.2_64
@@ -579,79 +578,20 @@ module load openfoam/v2212_64
 
 NB the suggested method to simply add '-WM_LABEL_SIZE=64' to the 'source ${FOAM_INSTALL_DIR}/etc/bashrc' has not been enabled.
 
+### Python Virtual Environment
 
-
-## Python Virtual Environment
-
-The GeoChemFoam tutorials require a number of Python libraries to be available. On Archer2, users are required to maintain their own Python library via a so-called Python Virtual Environment, or PVE. Your PVE is created as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
-
-NB GeoChemFoam is built on a particular version of OPenFOAM, namely v2212, built using GNU compilers. We first load this version to switch from the default compiler to its particular GNU compiler as subsequent pip installs may involve source code compilation and it is better that this be done using the GNU compilers to maintain consistency with how some base Python packages have been built.
+As described above in the subsection entitled Python Virtual Environment, we must create our own PVE which created only after 'module load openfoam', and then as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
 
 ```
-module load openfoam/com/v2212
 module load cray-python
 python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv
 source /work/y23/y23/gavingcf/myvenv/bin/activate
 python -m pip install -U pip setuptools
 python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 ```
-The first pip install line ensures both pip itself and setuptools are both up-to-date.
+For more information on PVE management, please see the subsection above.
 
-Then, to deactivate this environment, simply type:
-
-```
-deactivate
-```
-
-Once installed, you must activate your PVE before use either from the command line or in a batch script, using the two commands:
-
-```
-module load cray-python
-source /work/y23/y23/gavingcf/myvenv/bin/activate
-```
-
-
-It is a good idea to ensure your PVE and its contents are up-to-date. This can be done by simply running the two install commands above, namely:
-
-
-```
-python -m pip install -U pip setuptools
-python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
-```
-
-
-And it can then be deactivated as above, using `deactivate`.
-
-Further details regarding installing python packages on Archer2 can be found via [https://docs.archer2.ac.uk/user-guide/python/](https://docs.archer2.ac.uk/user-guide/python/).
-
-### 64-bit Python
-
-By default, python on Archer2 is 32-bit.  If you run GeoChemFoam with 64-bit addressing, you may wish to use 64-bit python routines: follow the instructions above, but load a 64-bit python module by replacing
-```
-module load cray-python
-```
-with
-```
-module load cray-python/3.10.10
-```
-Then employ a different myvenv directory, say myvenv_64, by replacing
-```
-python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv
-```
-with
-```
-python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv_64
-```
-As an example, the following 5 lines create your own 64-bit PVE.
-```
-module load cray-python/3.10.10
-python -m venv --system-site-packages /work/y23/y23/gavingcf/myvenv_64
-source /work/y23/y23/gavingcf/myvenv_64/bin/activate
-python -m pip install -U pip setuptools
-python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
-```
-
-
+### Installing gcfoam from github
 
 The wiki then instructs users to create a folder named ‘works’ in their home folder. However, on Archer2, the home folder is not visible to the “compute” nodes.  As such, we must create this ‘works’ folder in our work folder instead, specifically
 
