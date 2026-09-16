@@ -162,7 +162,7 @@ python -m pip install -U pip setuptools
 python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 ```
 
-## Tutorial 1 on Archer2 using module gcfoam
+## Running the GeoChemFoam Tutorials on Archer2 using module gcfoam
 
 This Section employs the centrally-installed version of GeoChemFoam-v5.2 via the module commands, and your own PVE.  For Tutorial 1, the following Python libraries must be available via your PVE: “matplotlib”, “scikit-image[optional]”, “numpy-stl”, and “h5py”.
 
@@ -337,7 +337,7 @@ scancel <jobid>
 ```
 
 
-## Running Tutorial 1 using gcfoam module
+### Running Tutorial 1 using gcfoam module
 
 Here we present how to run Tutorial 01: Flow, Transport, and Permeability in a microCT image, as presented in the wiki: https://github.com/GeoChemFoam/GeoChemFoam/wiki/Test-Case-01----Species-transport
 
