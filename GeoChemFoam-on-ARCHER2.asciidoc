@@ -578,9 +578,9 @@ module load openfoam/v2212_64
 
 NB the suggested method to simply add '-WM_LABEL_SIZE=64' to the 'source ${FOAM_INSTALL_DIR}/etc/bashrc' has not been enabled.
 
-### Python Virtual Environment
+### Building the Python Virtual Environment
 
-As described above in the subsection entitled [Python Virtual Environment](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-on-ARCHER2#python-virtual-environment), we must create our own PVE which created only after 'module load openfoam', and then as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
+As described above in the subsection entitled https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-on-ARCHER2#python-virtual-environment[Python Virtual Environment], we must create our own PVE which created only after 'module load openfoam', and then as follows (remembering to replacing y23 with your project code and gavingcf with your own username).
 
 ```
 module load cray-python
@@ -589,7 +589,7 @@ source /work/y23/y23/gavingcf/myvenv/bin/activate
 python -m pip install -U pip setuptools
 python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 ```
-For more information on PVE management, please see the subsection [Python Virtual Environment](https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-on-ARCHER2#python-virtual-environment).
+For more information on PVE management, please see the subsection above https://github.com/GeoChemFoam/GeoChemFoam/wiki/GeoChemFoam-on-ARCHER2#python-virtual-environment[Python Virtual Environment].
 
 ### Installing gcfoam from github
 
