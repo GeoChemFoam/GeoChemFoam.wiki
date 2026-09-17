@@ -637,28 +637,9 @@ to read
 GCFOAM_DIR=/work/y23/y23/gavingcf/works/GeoChemFoam-5.2
 ```
 
-The wiki suggests to create an alias for gf50 using
-
-```
-echo "alias gf50='source $HOME/works/GeoChemFoam-5.2/etc/bashrc'" >> $HOME/.bashrc
-```
-
-However, for our Archer2 installation, this reads
-
-```
-echo "alias gf50='source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2/etc/bashrc'" >> $HOME/.bashrc
-```
-
-NB whenever you start a new terminal window, you must run either
-
+Then at this point it is important to remember to source this newly updated bashrc file using
 ```
 source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2/etc/bashrc
-```
-
-or simply use the alias:
-
-```
-gf50
 ```
 
 ### Compilation
@@ -712,14 +693,14 @@ Alternatively, if you have installed a 64-bit versions of both GeoChemFoam and P
 # Configure GCF using own installation
 
 cd /work/y23/y23/gavingcf
-module load cray-python/3.10.10
-source myvenv_64/bin/activate
-python -m pip install -U pip setuptools
-python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 module load other-software
 module load openfoam/v2212_64
 source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2_64/etc/bashrc
 source /work/y23/y23/gavingcf/works/GeoChemFoam-5.2_64/etc/bashrc_archer2
+module load cray-python/3.10.10
+source myvenv_64/bin/activate
+python -m pip install -U pip setuptools
+python -m pip install -U matplotlib scikit-image[optional] numpy-stl h5py
 ```
 
 NB replace y23 with your project code, and gavingcf with your username.
